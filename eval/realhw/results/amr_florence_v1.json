@@ -1,0 +1,1632 @@
+{
+ "summary": {
+  "n": 62,
+  "n_images": 74,
+  "med_lines": 59,
+  "drug_exact": {
+   "k": 0,
+   "n": 59,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0611
+  },
+  "drug_fuzzy_ge_0.85_incl_exact": {
+   "k": 2,
+   "n": 59,
+   "p": 0.0339,
+   "lo": 0.0093,
+   "hi": 0.1154
+  },
+  "dose_number_exact_given_drug_found": {
+   "k": 0,
+   "n": 2,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.6576
+  },
+  "dose_number_exact_of_all_med_lines": {
+   "k": 0,
+   "n": 59,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0611
+  },
+  "unit_exact_of_all_med_lines": {
+   "k": 0,
+   "n": 59,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0611
+  },
+  "dose_misread_different_number": 2,
+  "dose_missing_after_drug": 0,
+  "drug_not_found_dose_not_assessable": 57,
+  "route_lines": 22,
+  "route_exact": 0,
+  "cer_mean": 0.7557,
+  "cer_median": 0.7734,
+  "read_len_over_truth_len_mean": 0.364,
+  "seconds_per_image_mean": 15.65,
+  "seconds_per_image_max": 39.836,
+  "dataset": "amr_2026, CC-BY-4.0, Nigeria-Health-data-OCR-pipeline/African-Medical-Records",
+  "method": "drug = longest drug token of the truth line, best fuzzy (difflib ratio >=0.85) substring window of the normalised read; dose = first number within the 16 characters after the fuzzy substring match of the drug in the normalised read (the read often has no spaces between lines). Whole-page <OCR> at 768x768 with max_new_tokens=64 (the reader's own setting), so most of each page is never read."
+ },
+ "pages": [
+  {
+   "pair_id": "AMR_001",
+   "n_images": 1,
+   "truth_chars": 334,
+   "read_chars": 138,
+   "cer": 0.6946,
+   "read_len_over_truth_len": 0.413,
+   "seconds": 14.78,
+   "image_px": [
+    "1391x2000"
+   ]
+  },
+  {
+   "pair_id": "AMR_002",
+   "n_images": 3,
+   "truth_chars": 2032,
+   "read_chars": 449,
+   "cer": 0.811,
+   "read_len_over_truth_len": 0.221,
+   "seconds": 57.92,
+   "image_px": [
+    "3066x4000",
+    "3110x4000",
+    "3063x4000"
+   ]
+  },
+  {
+   "pair_id": "AMR_003",
+   "n_images": 1,
+   "truth_chars": 229,
+   "read_chars": 145,
+   "cer": 0.4323,
+   "read_len_over_truth_len": 0.633,
+   "seconds": 39.84,
+   "image_px": [
+    "1544x2000"
+   ]
+  },
+  {
+   "pair_id": "AMR_004",
+   "n_images": 1,
+   "truth_chars": 524,
+   "read_chars": 167,
+   "cer": 0.7882,
+   "read_len_over_truth_len": 0.319,
+   "seconds": 15.21,
+   "image_px": [
+    "1482x2000"
+   ]
+  },
+  {
+   "pair_id": "AMR_005",
+   "n_images": 1,
+   "truth_chars": 64,
+   "read_chars": 59,
+   "cer": 0.4688,
+   "read_len_over_truth_len": 0.922,
+   "seconds": 14.61,
+   "image_px": [
+    "2339x1653"
+   ]
+  },
+  {
+   "pair_id": "AMR_006",
+   "n_images": 1,
+   "truth_chars": 177,
+   "read_chars": 116,
+   "cer": 0.5932,
+   "read_len_over_truth_len": 0.655,
+   "seconds": 14.63,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_007",
+   "n_images": 1,
+   "truth_chars": 78,
+   "read_chars": 79,
+   "cer": 0.5897,
+   "read_len_over_truth_len": 1.013,
+   "seconds": 13.9,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_008",
+   "n_images": 1,
+   "truth_chars": 83,
+   "read_chars": 90,
+   "cer": 0.5181,
+   "read_len_over_truth_len": 1.084,
+   "seconds": 14.11,
+   "image_px": [
+    "2339x1653"
+   ]
+  },
+  {
+   "pair_id": "AMR_009",
+   "n_images": 1,
+   "truth_chars": 591,
+   "read_chars": 180,
+   "cer": 0.7614,
+   "read_len_over_truth_len": 0.305,
+   "seconds": 14.91,
+   "image_px": [
+    "2339x1653"
+   ]
+  },
+  {
+   "pair_id": "AMR_010",
+   "n_images": 1,
+   "truth_chars": 125,
+   "read_chars": 112,
+   "cer": 0.472,
+   "read_len_over_truth_len": 0.896,
+   "seconds": 16.27,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_011",
+   "n_images": 1,
+   "truth_chars": 127,
+   "read_chars": 122,
+   "cer": 0.4961,
+   "read_len_over_truth_len": 0.961,
+   "seconds": 15.69,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_012",
+   "n_images": 1,
+   "truth_chars": 496,
+   "read_chars": 158,
+   "cer": 0.7056,
+   "read_len_over_truth_len": 0.319,
+   "seconds": 14.51,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_013",
+   "n_images": 3,
+   "truth_chars": 2654,
+   "read_chars": 374,
+   "cer": 0.8824,
+   "read_len_over_truth_len": 0.141,
+   "seconds": 50.88,
+   "image_px": [
+    "1653x2339",
+    "1653x2339",
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_014",
+   "n_images": 1,
+   "truth_chars": 405,
+   "read_chars": 135,
+   "cer": 0.7383,
+   "read_len_over_truth_len": 0.333,
+   "seconds": 17.01,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_015",
+   "n_images": 1,
+   "truth_chars": 578,
+   "read_chars": 123,
+   "cer": 0.8564,
+   "read_len_over_truth_len": 0.213,
+   "seconds": 15.56,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_016",
+   "n_images": 1,
+   "truth_chars": 426,
+   "read_chars": 108,
+   "cer": 0.8028,
+   "read_len_over_truth_len": 0.254,
+   "seconds": 16.15,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_017",
+   "n_images": 1,
+   "truth_chars": 325,
+   "read_chars": 119,
+   "cer": 0.6985,
+   "read_len_over_truth_len": 0.366,
+   "seconds": 17.42,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_018",
+   "n_images": 5,
+   "truth_chars": 2610,
+   "read_chars": 803,
+   "cer": 0.7268,
+   "read_len_over_truth_len": 0.308,
+   "seconds": 94.56,
+   "image_px": [
+    "1653x2339",
+    "1653x2339",
+    "1653x2339",
+    "1653x2339",
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_019",
+   "n_images": 1,
+   "truth_chars": 382,
+   "read_chars": 109,
+   "cer": 0.7984,
+   "read_len_over_truth_len": 0.285,
+   "seconds": 14.52,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_020",
+   "n_images": 1,
+   "truth_chars": 654,
+   "read_chars": 113,
+   "cer": 0.87,
+   "read_len_over_truth_len": 0.173,
+   "seconds": 14.47,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_021",
+   "n_images": 1,
+   "truth_chars": 259,
+   "read_chars": 94,
+   "cer": 0.7259,
+   "read_len_over_truth_len": 0.363,
+   "seconds": 15.49,
+   "image_px": [
+    "8203x8409"
+   ]
+  },
+  {
+   "pair_id": "AMR_022",
+   "n_images": 1,
+   "truth_chars": 323,
+   "read_chars": 96,
+   "cer": 0.774,
+   "read_len_over_truth_len": 0.297,
+   "seconds": 15.07,
+   "image_px": [
+    "5420x7995"
+   ]
+  },
+  {
+   "pair_id": "AMR_023",
+   "n_images": 1,
+   "truth_chars": 314,
+   "read_chars": 87,
+   "cer": 0.8089,
+   "read_len_over_truth_len": 0.277,
+   "seconds": 14.32,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_024",
+   "n_images": 1,
+   "truth_chars": 593,
+   "read_chars": 64,
+   "cer": 0.9444,
+   "read_len_over_truth_len": 0.108,
+   "seconds": 14.18,
+   "image_px": [
+    "1836x3264"
+   ]
+  },
+  {
+   "pair_id": "AMR_025",
+   "n_images": 1,
+   "truth_chars": 689,
+   "read_chars": 111,
+   "cer": 0.8737,
+   "read_len_over_truth_len": 0.161,
+   "seconds": 15.31,
+   "image_px": [
+    "1836x3264"
+   ]
+  },
+  {
+   "pair_id": "AMR_026",
+   "n_images": 1,
+   "truth_chars": 702,
+   "read_chars": 61,
+   "cer": 0.9359,
+   "read_len_over_truth_len": 0.087,
+   "seconds": 14.43,
+   "image_px": [
+    "1836x3264"
+   ]
+  },
+  {
+   "pair_id": "AMR_027",
+   "n_images": 1,
+   "truth_chars": 966,
+   "read_chars": 127,
+   "cer": 0.8923,
+   "read_len_over_truth_len": 0.131,
+   "seconds": 15.15,
+   "image_px": [
+    "1836x3264"
+   ]
+  },
+  {
+   "pair_id": "AMR_028",
+   "n_images": 1,
+   "truth_chars": 768,
+   "read_chars": 116,
+   "cer": 0.8802,
+   "read_len_over_truth_len": 0.151,
+   "seconds": 14.22,
+   "image_px": [
+    "1732x2560"
+   ]
+  },
+  {
+   "pair_id": "AMR_029",
+   "n_images": 1,
+   "truth_chars": 697,
+   "read_chars": 117,
+   "cer": 0.8737,
+   "read_len_over_truth_len": 0.168,
+   "seconds": 14.99,
+   "image_px": [
+    "1508x2560"
+   ]
+  },
+  {
+   "pair_id": "AMR_030",
+   "n_images": 1,
+   "truth_chars": 331,
+   "read_chars": 141,
+   "cer": 0.7069,
+   "read_len_over_truth_len": 0.426,
+   "seconds": 14.2,
+   "image_px": [
+    "2560x2014"
+   ]
+  },
+  {
+   "pair_id": "AMR_031",
+   "n_images": 1,
+   "truth_chars": 459,
+   "read_chars": 132,
+   "cer": 0.7364,
+   "read_len_over_truth_len": 0.288,
+   "seconds": 13.97,
+   "image_px": [
+    "550x542"
+   ]
+  },
+  {
+   "pair_id": "AMR_032",
+   "n_images": 1,
+   "truth_chars": 336,
+   "read_chars": 125,
+   "cer": 0.7083,
+   "read_len_over_truth_len": 0.372,
+   "seconds": 14.72,
+   "image_px": [
+    "1408x1540"
+   ]
+  },
+  {
+   "pair_id": "AMR_033",
+   "n_images": 1,
+   "truth_chars": 187,
+   "read_chars": 131,
+   "cer": 0.4545,
+   "read_len_over_truth_len": 0.701,
+   "seconds": 14.63,
+   "image_px": [
+    "1788x2724"
+   ]
+  },
+  {
+   "pair_id": "AMR_034",
+   "n_images": 1,
+   "truth_chars": 156,
+   "read_chars": 128,
+   "cer": 0.5256,
+   "read_len_over_truth_len": 0.821,
+   "seconds": 14.32,
+   "image_px": [
+    "1928x2440"
+   ]
+  },
+  {
+   "pair_id": "AMR_035",
+   "n_images": 1,
+   "truth_chars": 395,
+   "read_chars": 123,
+   "cer": 0.7418,
+   "read_len_over_truth_len": 0.311,
+   "seconds": 14.39,
+   "image_px": [
+    "2012x3124"
+   ]
+  },
+  {
+   "pair_id": "AMR_036",
+   "n_images": 1,
+   "truth_chars": 140,
+   "read_chars": 95,
+   "cer": 0.5143,
+   "read_len_over_truth_len": 0.679,
+   "seconds": 14.33,
+   "image_px": [
+    "1872x2476"
+   ]
+  },
+  {
+   "pair_id": "AMR_037",
+   "n_images": 1,
+   "truth_chars": 963,
+   "read_chars": 120,
+   "cer": 0.8993,
+   "read_len_over_truth_len": 0.125,
+   "seconds": 14.38,
+   "image_px": [
+    "2131x3000"
+   ]
+  },
+  {
+   "pair_id": "AMR_038",
+   "n_images": 1,
+   "truth_chars": 225,
+   "read_chars": 99,
+   "cer": 0.6844,
+   "read_len_over_truth_len": 0.44,
+   "seconds": 14.3,
+   "image_px": [
+    "2154x3000"
+   ]
+  },
+  {
+   "pair_id": "AMR_039",
+   "n_images": 1,
+   "truth_chars": 156,
+   "read_chars": 110,
+   "cer": 0.5577,
+   "read_len_over_truth_len": 0.705,
+   "seconds": 14.35,
+   "image_px": [
+    "2175x3000"
+   ]
+  },
+  {
+   "pair_id": "AMR_040",
+   "n_images": 1,
+   "truth_chars": 179,
+   "read_chars": 131,
+   "cer": 0.6257,
+   "read_len_over_truth_len": 0.732,
+   "seconds": 15.07,
+   "image_px": [
+    "2092x3000"
+   ]
+  },
+  {
+   "pair_id": "AMR_041",
+   "n_images": 1,
+   "truth_chars": 2023,
+   "read_chars": 112,
+   "cer": 0.9565,
+   "read_len_over_truth_len": 0.055,
+   "seconds": 16.77,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_042",
+   "n_images": 1,
+   "truth_chars": 423,
+   "read_chars": 89,
+   "cer": 0.8629,
+   "read_len_over_truth_len": 0.21,
+   "seconds": 14.8,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_043",
+   "n_images": 1,
+   "truth_chars": 343,
+   "read_chars": 93,
+   "cer": 0.828,
+   "read_len_over_truth_len": 0.271,
+   "seconds": 15.06,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_044",
+   "n_images": 1,
+   "truth_chars": 281,
+   "read_chars": 109,
+   "cer": 0.7616,
+   "read_len_over_truth_len": 0.388,
+   "seconds": 15.91,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_045",
+   "n_images": 3,
+   "truth_chars": 2210,
+   "read_chars": 305,
+   "cer": 0.8928,
+   "read_len_over_truth_len": 0.138,
+   "seconds": 44.19,
+   "image_px": [
+    "1653x2339",
+    "1653x2339",
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_046",
+   "n_images": 1,
+   "truth_chars": 295,
+   "read_chars": 98,
+   "cer": 0.7729,
+   "read_len_over_truth_len": 0.332,
+   "seconds": 13.95,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_047",
+   "n_images": 1,
+   "truth_chars": 317,
+   "read_chars": 118,
+   "cer": 0.7823,
+   "read_len_over_truth_len": 0.372,
+   "seconds": 14.15,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_048",
+   "n_images": 1,
+   "truth_chars": 271,
+   "read_chars": 111,
+   "cer": 0.679,
+   "read_len_over_truth_len": 0.41,
+   "seconds": 14.04,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_049",
+   "n_images": 1,
+   "truth_chars": 260,
+   "read_chars": 124,
+   "cer": 0.6462,
+   "read_len_over_truth_len": 0.477,
+   "seconds": 14.03,
+   "image_px": [
+    "1653x2339"
+   ]
+  },
+  {
+   "pair_id": "AMR_050",
+   "n_images": 1,
+   "truth_chars": 736,
+   "read_chars": 78,
+   "cer": 0.9062,
+   "read_len_over_truth_len": 0.106,
+   "seconds": 14.02,
+   "image_px": [
+    "963x1280"
+   ]
+  },
+  {
+   "pair_id": "AMR_051",
+   "n_images": 1,
+   "truth_chars": 791,
+   "read_chars": 64,
+   "cer": 0.9254,
+   "read_len_over_truth_len": 0.081,
+   "seconds": 14.11,
+   "image_px": [
+    "963x1280"
+   ]
+  },
+  {
+   "pair_id": "AMR_052",
+   "n_images": 3,
+   "truth_chars": 4049,
+   "read_chars": 410,
+   "cer": 0.9049,
+   "read_len_over_truth_len": 0.101,
+   "seconds": 43.59,
+   "image_px": [
+    "4450x6300",
+    "4817x6803",
+    "4620x6484"
+   ]
+  },
+  {
+   "pair_id": "AMR_053",
+   "n_images": 1,
+   "truth_chars": 247,
+   "read_chars": 102,
+   "cer": 0.7206,
+   "read_len_over_truth_len": 0.413,
+   "seconds": 14.61,
+   "image_px": [
+    "4953x6945"
+   ]
+  },
+  {
+   "pair_id": "AMR_054",
+   "n_images": 1,
+   "truth_chars": 409,
+   "read_chars": 94,
+   "cer": 0.8606,
+   "read_len_over_truth_len": 0.23,
+   "seconds": 14.48,
+   "image_px": [
+    "4723x6937"
+   ]
+  },
+  {
+   "pair_id": "AMR_055",
+   "n_images": 1,
+   "truth_chars": 310,
+   "read_chars": 98,
+   "cer": 0.8387,
+   "read_len_over_truth_len": 0.316,
+   "seconds": 14.52,
+   "image_px": [
+    "4706x6603"
+   ]
+  },
+  {
+   "pair_id": "AMR_056",
+   "n_images": 1,
+   "truth_chars": 150,
+   "read_chars": 61,
+   "cer": 0.7467,
+   "read_len_over_truth_len": 0.407,
+   "seconds": 14.16,
+   "image_px": [
+    "2408x3488"
+   ]
+  },
+  {
+   "pair_id": "AMR_057",
+   "n_images": 1,
+   "truth_chars": 2599,
+   "read_chars": 64,
+   "cer": 0.98,
+   "read_len_over_truth_len": 0.025,
+   "seconds": 14.1,
+   "image_px": [
+    "1987x3000"
+   ]
+  },
+  {
+   "pair_id": "AMR_058",
+   "n_images": 1,
+   "truth_chars": 388,
+   "read_chars": 61,
+   "cer": 0.8995,
+   "read_len_over_truth_len": 0.157,
+   "seconds": 14.31,
+   "image_px": [
+    "2412x3660"
+   ]
+  },
+  {
+   "pair_id": "AMR_059",
+   "n_images": 1,
+   "truth_chars": 449,
+   "read_chars": 64,
+   "cer": 0.8976,
+   "read_len_over_truth_len": 0.143,
+   "seconds": 14.22,
+   "image_px": [
+    "2468x3668"
+   ]
+  },
+  {
+   "pair_id": "AMR_060",
+   "n_images": 1,
+   "truth_chars": 249,
+   "read_chars": 85,
+   "cer": 0.743,
+   "read_len_over_truth_len": 0.341,
+   "seconds": 14.33,
+   "image_px": [
+    "827x1080"
+   ]
+  },
+  {
+   "pair_id": "AMR_061",
+   "n_images": 1,
+   "truth_chars": 307,
+   "read_chars": 89,
+   "cer": 0.8013,
+   "read_len_over_truth_len": 0.29,
+   "seconds": 14.54,
+   "image_px": [
+    "823x1080"
+   ]
+  },
+  {
+   "pair_id": "AMR_062",
+   "n_images": 1,
+   "truth_chars": 710,
+   "read_chars": 112,
+   "cer": 0.8761,
+   "read_len_over_truth_len": 0.158,
+   "seconds": 15.4,
+   "image_px": [
+    "783x1080"
+   ]
+  }
+ ],
+ "med_lines": [
+  {
+   "pair_id": "AMR_003",
+   "truth_line": "Cefuroxime 500mg bd x 5/7",
+   "drug_token": "cefuroxime",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.8,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_003",
+   "truth_line": "Vitamin C 1000mg (Calgorit) x 20/7",
+   "drug_token": "vitamin",
+   "dose": "1000",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.615,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_006",
+   "truth_line": "Tab omeprazole 20mg PO tds",
+   "drug_token": "omeprazole",
+   "dose": "20",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "po"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.7,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_006",
+   "truth_line": "Cap Amoxicillin 500mg bds        14/7",
+   "drug_token": "amoxicillin",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.762,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_006",
+   "truth_line": "Tab Clarithromycin 250mg bds",
+   "drug_token": "clarithromycin",
+   "dose": "250",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.444,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_013",
+   "truth_line": "Diuretics: furosemide 2-4mg/kg/dose IV",
+   "drug_token": "furosemide",
+   "dose": "4",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.7,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_013",
+   "truth_line": "oral nifedipine 0.3mg/kg/day",
+   "drug_token": "nifedipine",
+   "dose": "0.3",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [
+    "oral"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.421,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_014",
+   "truth_line": "Furosemide 2 mg/kg/dose IV",
+   "drug_token": "furosemide",
+   "dose": "2",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.421,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_014",
+   "truth_line": "Oral nifedipine 0.3 mg/kg/day in divided doses \u00d7 2 days",
+   "drug_token": "nifedipine",
+   "dose": "0.3",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [
+    "oral"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.5,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_014",
+   "truth_line": "Tab Paracetamol 10 mg/kg/dose 6 hourly \u00d7 3 days",
+   "drug_token": "paracetamol",
+   "dose": "10",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.571,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_019",
+   "truth_line": "1. Tab Paracetamol 500mg",
+   "drug_token": "paracetamol",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.545,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_019",
+   "truth_line": "2. Tab Ibuprofen 400mg",
+   "drug_token": "ibuprofen",
+   "dose": "400",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.353,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_019",
+   "truth_line": "3. Tab Folic acid 5mg",
+   "drug_token": "folic",
+   "dose": "5",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.444,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_019",
+   "truth_line": "5. IM Diclofenac 75mg",
+   "drug_token": "diclofenac",
+   "dose": "75",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "im"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.421,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_020",
+   "truth_line": "Omeprazole 20 mg daily",
+   "drug_token": "omeprazole",
+   "dose": "20",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.526,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_022",
+   "truth_line": "2. Paracetamol 500 mg \u2014 1 tab every 8 hrs for 3 days",
+   "drug_token": "paracetamol",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.545,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_031",
+   "truth_line": "1.   Tab Artemether-Lumefantrine (20/120 mg)",
+   "drug_token": "lumefantrine",
+   "dose": "120",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.522,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_031",
+   "truth_line": "2.   Tab Paracetamol 500 mg",
+   "drug_token": "paracetamol",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.545,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_031",
+   "truth_line": "3.   Tab Metoclopramide 10 mg",
+   "drug_token": "metoclopramide",
+   "dose": "10",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.444,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_033",
+   "truth_line": "Nitrofurantoin 100mg bd x 5/7",
+   "drug_token": "nitrofurantoin",
+   "dose": "100",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.741,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_033",
+   "truth_line": "Tab PCM 500mg 8hrly x 3/7",
+   "drug_token": "pcm",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.333,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_034",
+   "truth_line": "Tab pcm 500mg x 3/7",
+   "drug_token": "pcm",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.333,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_034",
+   "truth_line": "Tab amoxicillin 500mg 12hrly x 5/7",
+   "drug_token": "amoxicillin",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": true,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.87,
+   "read_window": " sverong 2luy x ",
+   "dose_status": "misread",
+   "unit_exact": false
+  },
+  {
+   "pair_id": "AMR_039",
+   "truth_line": "Tabs Labetalol 200mg bd \u00d73/7",
+   "drug_token": "labetalol",
+   "dose": "200",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.588,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_039",
+   "truth_line": "Tabs Aldomet 500mg bd \u00d73/7",
+   "drug_token": "aldomet",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.571,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_043",
+   "truth_line": "- Tabs Keppra 1g 12 hourly for 1month",
+   "drug_token": "keppra",
+   "dose": "1",
+   "unit": "g",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.364,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_043",
+   "truth_line": "- IV Metoclopramide 10mg 8 hrly for 1day",
+   "drug_token": "metoclopramide",
+   "dose": "10",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.357,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_043",
+   "truth_line": "- Tab Montelukast 10mg daily for 1week",
+   "drug_token": "montelukast",
+   "dose": "10",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.381,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_045",
+   "truth_line": "1. Syr Amoxiclav 50mg/kg in 3 divided doses x 5/7",
+   "drug_token": "amoxiclav",
+   "dose": "50",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.353,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_045",
+   "truth_line": "Syr Amoxiclav 300mg (7.5mL) tids x 5/7",
+   "drug_token": "amoxiclav",
+   "dose": "300",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.353,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_045",
+   "truth_line": "2. Syr vit C 5mL tds x 5/7",
+   "drug_token": "vit",
+   "dose": "5",
+   "unit": "ml",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.333,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_045",
+   "truth_line": "3. Syr PCM 7.5mL tds x 3/7",
+   "drug_token": "pcm",
+   "dose": "7.5",
+   "unit": "ml",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.333,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_046",
+   "truth_line": "\u25cf   Loratadine tablet 10mg daily for 5 days",
+   "drug_token": "loratadine",
+   "dose": "10",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.526,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_046",
+   "truth_line": "\u25cf   Zinc tablets 20mg daily for 10 days",
+   "drug_token": "zinc",
+   "dose": "20",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.571,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_047",
+   "truth_line": "\u25cf   Sildenafil \u2013 1.6 mg orally twice daily for 2 weeks",
+   "drug_token": "sildenafil",
+   "dose": "1.6",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "orally"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.526,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_047",
+   "truth_line": "\u25cf   Furosemide \u2013 3.25 mg orally twice daily for 2 weeks",
+   "drug_token": "furosemide",
+   "dose": "3.25",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "orally"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.526,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_047",
+   "truth_line": "\u25cf   Spironolactone \u2013 3.125 mg orally once daily for 2 weeks",
+   "drug_token": "spironolactone",
+   "dose": "3.125",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "orally"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.444,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_048",
+   "truth_line": "\u25cf   Vitamin C syrup \u2013 5 mL three times daily for 5 days",
+   "drug_token": "vitamin",
+   "dose": "5",
+   "unit": "ml",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.462,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_048",
+   "truth_line": "\u25cf   Paracetamol syrup \u2013 5 mL three times daily for 3 days",
+   "drug_token": "paracetamol",
+   "dose": "5",
+   "unit": "ml",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.435,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_048",
+   "truth_line": "\u25cf   Piriton (chlorpheniramine) syrup - 4mg nocte for 4 days",
+   "drug_token": "chlorpheniramine",
+   "dose": "4",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.452,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_049",
+   "truth_line": "\u25cf   Tablets Paracetamol 250 mg \u2013 orally every 6\u20138 hours for 3 days",
+   "drug_token": "paracetamol",
+   "dose": "250",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "orally"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.455,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_052",
+   "truth_line": "-Intravenous Artesunate 2.4mg/kg IV STAT",
+   "drug_token": "artesunate",
+   "dose": "2.4",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [
+    "intravenous",
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.571,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_054",
+   "truth_line": "1. IV Artesunate 2.4 mg/kg IV stat",
+   "drug_token": "artesunate",
+   "dose": "2.4",
+   "unit": "mg",
+   "per_kg": true,
+   "routes": [
+    "iv",
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.476,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_054",
+   "truth_line": "3. Intravenous Paracetamol 1g",
+   "drug_token": "paracetamol",
+   "dose": "1",
+   "unit": "g",
+   "per_kg": false,
+   "routes": [
+    "intravenous"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.476,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_054",
+   "truth_line": "4. Tab ACT (Arthemer Lumefantrine) 80+480mg",
+   "drug_token": "lumefantrine",
+   "dose": "480",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.435,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_057",
+   "truth_line": "IV Ceftriaxone 1g q12h",
+   "drug_token": "ceftriaxone",
+   "dose": "1",
+   "unit": "g",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.19,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_057",
+   "truth_line": "IV Flagyl 500mg q8h",
+   "drug_token": "flagyl",
+   "dose": "500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.182,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_058",
+   "truth_line": "IV ceftazidime 92mg 12hrly x1/52(1 week)",
+   "drug_token": "ceftazidime",
+   "dose": "92",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.095,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_058",
+   "truth_line": "IV amikacin 14mg 12hrly x1/52",
+   "drug_token": "amikacin",
+   "dose": "14",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.133,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_058",
+   "truth_line": "IV dexamethasone 0.9mg stat then 0.5mg dly x3/7 (3 days)",
+   "drug_token": "dexamethasone",
+   "dose": "0.9",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.08,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_058",
+   "truth_line": "IV caffeine citrate 37mg stat then 18.5mg dly x10/7 (10days)",
+   "drug_token": "caffeine",
+   "dose": "37",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.133,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_058",
+   "truth_line": "IV Fluids(intravenous fluid) 10% Dextrose water at 90mls/kg= 168mls in 24hours= 41mls of IVFluid 10%D/Water + 1ml of NaHCO3 3hrly at 7dpm(drops per minute)",
+   "drug_token": "dextrose",
+   "dose": "1",
+   "unit": "ml",
+   "per_kg": true,
+   "routes": [
+    "iv",
+    "intravenous"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_061",
+   "truth_line": "-   IV Ceftriaxone-Sulbactam 1500mg 12hrly",
+   "drug_token": "ceftriaxone",
+   "dose": "1500",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [
+    "iv"
+   ],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.435,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_061",
+   "truth_line": "-   Tabs Hydrochlorothiazide 25mg daily",
+   "drug_token": "hydrochlorothiazide",
+   "dose": "25",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.27,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_061",
+   "truth_line": "-   Tabs Torsemide 40mg bd",
+   "drug_token": "torsemide",
+   "dose": "40",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.471,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_061",
+   "truth_line": "-   Tabs Lisinopril 5mg daily",
+   "drug_token": "lisinopril",
+   "dose": "5",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.421,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_061",
+   "truth_line": "-   Tabs Amlodipine 5mg daily",
+   "drug_token": "amlodipine",
+   "dose": "5",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.421,
+   "dose_status": "drug_not_found"
+  },
+  {
+   "pair_id": "AMR_061",
+   "truth_line": "-   Tabs Folic acid 5mg daily",
+   "drug_token": "folic",
+   "dose": "5",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": true,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.889,
+   "read_window": "e hap n 2.1g 1.6",
+   "dose_status": "misread",
+   "unit_exact": false
+  },
+  {
+   "pair_id": "AMR_061",
+   "truth_line": "-   Tabs Fesolate 200mg daily",
+   "drug_token": "fesolate",
+   "dose": "200",
+   "unit": "mg",
+   "per_kg": false,
+   "routes": [],
+   "drug_found_fuzzy": false,
+   "drug_found_exact": false,
+   "drug_best_ratio": 0.533,
+   "dose_status": "drug_not_found"
+  }
+ ]
+}

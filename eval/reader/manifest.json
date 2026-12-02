@@ -1,0 +1,7459 @@
+{
+ "cases": [
+  {
+   "case_id": "A001",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "lidocaine 100mg iv @ 12:27pm",
+   "image": "images/A001.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.22,
+    "paper": [
+     240,
+     249,
+     221
+    ],
+    "rotation_deg": 1.48,
+    "size": 64,
+    "width": 720,
+    "wobble_amp": 2.58,
+    "wobble_freq": 0.402,
+    "wobble_phase": 4.409
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A002",
+   "font": "ReenieBeanie",
+   "ground_truth": "2134-06-05 22:22 metoprolol 25mg po",
+   "image": "images/A002.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.29,
+    "paper": [
+     240,
+     240,
+     233
+    ],
+    "rotation_deg": -2.03,
+    "size": 62,
+    "width": 794,
+    "wobble_amp": 2.23,
+    "wobble_freq": 0.238,
+    "wobble_phase": 0.001
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A003",
+   "font": "IndieFlower",
+   "ground_truth": "vancomycin 1000mg iv 15:28",
+   "image": "images/A003.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.5,
+    "paper": [
+     241,
+     238,
+     240
+    ],
+    "rotation_deg": -1.99,
+    "size": 55,
+    "width": 645,
+    "wobble_amp": 1.18,
+    "wobble_freq": 0.208,
+    "wobble_phase": 2.489
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A004",
+   "font": "Caveat",
+   "ground_truth": "lactulose 30ml po 13:05",
+   "image": "images/A004.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 4.64,
+    "paper": [
+     248,
+     242,
+     230
+    ],
+    "rotation_deg": -1.18,
+    "size": 60,
+    "width": 525,
+    "wobble_amp": 3.43,
+    "wobble_freq": 0.444,
+    "wobble_phase": 5.851
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A005",
+   "font": "Caveat",
+   "ground_truth": "morphine 4mg iv 07:56",
+   "image": "images/A005.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.24,
+    "paper": [
+     239,
+     236,
+     223
+    ],
+    "rotation_deg": -2.41,
+    "size": 62,
+    "width": 525,
+    "wobble_amp": 1.67,
+    "wobble_freq": 0.184,
+    "wobble_phase": 3.806
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A006",
+   "font": "Kalam",
+   "ground_truth": "02:32 vancomycin 1000 mg iv",
+   "image": "images/A006.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.59,
+    "paper": [
+     239,
+     243,
+     224
+    ],
+    "rotation_deg": -1.62,
+    "size": 63,
+    "width": 849,
+    "wobble_amp": 1.36,
+    "wobble_freq": 0.164,
+    "wobble_phase": 2.066
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A007",
+   "font": "Kalam",
+   "ground_truth": "lorazepam 1mg iv @ 6:10am",
+   "image": "images/A007.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.93,
+    "paper": [
+     251,
+     240,
+     226
+    ],
+    "rotation_deg": -1.6,
+    "size": 60,
+    "width": 758,
+    "wobble_amp": 3.01,
+    "wobble_freq": 0.265,
+    "wobble_phase": 0.31
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A008",
+   "font": "ReenieBeanie",
+   "ground_truth": "midazolam 2 mg IV 0727",
+   "image": "images/A008.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.43,
+    "paper": [
+     238,
+     240,
+     239
+    ],
+    "rotation_deg": 1.04,
+    "size": 62,
+    "width": 585,
+    "wobble_amp": 3.5,
+    "wobble_freq": 0.298,
+    "wobble_phase": 2.69
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A009",
+   "font": "ReenieBeanie",
+   "ground_truth": "lidocaine 100 mg iv 0833",
+   "image": "images/A009.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.55,
+    "paper": [
+     240,
+     248,
+     222
+    ],
+    "rotation_deg": -2.25,
+    "size": 66,
+    "width": 586,
+    "wobble_amp": 3.92,
+    "wobble_freq": 0.174,
+    "wobble_phase": 4.95
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A010",
+   "font": "Caveat",
+   "ground_truth": "hydromorphone 1mg IV @ 5:40pm",
+   "image": "images/A010.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 3.26,
+    "paper": [
+     238,
+     238,
+     235
+    ],
+    "rotation_deg": -0.83,
+    "size": 60,
+    "width": 745,
+    "wobble_amp": 1.96,
+    "wobble_freq": 0.249,
+    "wobble_phase": 3.142
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A011",
+   "font": "Kalam",
+   "ground_truth": "2153-03-27 23:29 cefepime 1000mg iv",
+   "image": "images/A011.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.26,
+    "paper": [
+     252,
+     238,
+     235
+    ],
+    "rotation_deg": -1.35,
+    "size": 57,
+    "width": 994,
+    "wobble_amp": 3.8,
+    "wobble_freq": 0.365,
+    "wobble_phase": 6.136
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A012",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "acetaminophen 650mg po @ 4:55pm",
+   "image": "images/A012.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.65,
+    "paper": [
+     240,
+     248,
+     220
+    ],
+    "rotation_deg": -0.01,
+    "size": 59,
+    "width": 848,
+    "wobble_amp": 3.0,
+    "wobble_freq": 0.401,
+    "wobble_phase": 0.405
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A013",
+   "font": "Kalam",
+   "ground_truth": "2125-06-16 22:12 oxycodone 5mg po",
+   "image": "images/A013.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 4.12,
+    "paper": [
+     239,
+     241,
+     221
+    ],
+    "rotation_deg": 1.77,
+    "size": 56,
+    "width": 928,
+    "wobble_amp": 1.23,
+    "wobble_freq": 0.181,
+    "wobble_phase": 0.924
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A014",
+   "font": "ReenieBeanie",
+   "ground_truth": "2169-01-14 23:50 labetalol 20mg IV",
+   "image": "images/A014.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.04,
+    "paper": [
+     248,
+     248,
+     223
+    ],
+    "rotation_deg": 0.24,
+    "size": 65,
+    "width": 822,
+    "wobble_amp": 1.88,
+    "wobble_freq": 0.296,
+    "wobble_phase": 1.914
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A015",
+   "font": "Kalam",
+   "ground_truth": "13:38 vancomycin 1000 mg iv",
+   "image": "images/A015.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.52,
+    "paper": [
+     249,
+     250,
+     229
+    ],
+    "rotation_deg": 0.24,
+    "size": 65,
+    "width": 856,
+    "wobble_amp": 1.84,
+    "wobble_freq": 0.366,
+    "wobble_phase": 5.008
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A016",
+   "font": "Caveat",
+   "ground_truth": "midazolam 2mg IV @ 5:58pm",
+   "image": "images/A016.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.22,
+    "paper": [
+     238,
+     239,
+     235
+    ],
+    "rotation_deg": 0.65,
+    "size": 64,
+    "width": 668,
+    "wobble_amp": 3.42,
+    "wobble_freq": 0.331,
+    "wobble_phase": 3.056
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "exact"
+  },
+  {
+   "case_id": "A017",
+   "font": "ReenieBeanie",
+   "ground_truth": "ativan 1mg IV @ 6:23pm",
+   "image": "images/A017.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.08,
+    "paper": [
+     250,
+     248,
+     223
+    ],
+    "rotation_deg": -0.29,
+    "size": 65,
+    "width": 598,
+    "wobble_amp": 2.75,
+    "wobble_freq": 0.352,
+    "wobble_phase": 1.925
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A018",
+   "font": "Caveat",
+   "ground_truth": "sublimaze 50mcg iv @ 4:33am",
+   "image": "images/A018.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.8,
+    "paper": [
+     248,
+     236,
+     222
+    ],
+    "rotation_deg": -1.03,
+    "size": 62,
+    "width": 672,
+    "wobble_amp": 2.8,
+    "wobble_freq": 0.299,
+    "wobble_phase": 3.465
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A019",
+   "font": "Caveat",
+   "ground_truth": "dilaudid 1 mg iv 0929",
+   "image": "images/A019.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 4.64,
+    "paper": [
+     249,
+     247,
+     229
+    ],
+    "rotation_deg": -1.65,
+    "size": 60,
+    "width": 481,
+    "wobble_amp": 1.92,
+    "wobble_freq": 0.171,
+    "wobble_phase": 0.666
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A020",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "vancocin 1000 mg IV 1417",
+   "image": "images/A020.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 4.5,
+    "paper": [
+     243,
+     246,
+     230
+    ],
+    "rotation_deg": 0.52,
+    "size": 62,
+    "width": 581,
+    "wobble_amp": 1.1,
+    "wobble_freq": 0.404,
+    "wobble_phase": 2.614
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A021",
+   "font": "IndieFlower",
+   "ground_truth": "toprol 25 mg po 1720",
+   "image": "images/A021.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.08,
+    "paper": [
+     248,
+     236,
+     240
+    ],
+    "rotation_deg": -2.13,
+    "size": 58,
+    "width": 538,
+    "wobble_amp": 3.21,
+    "wobble_freq": 0.195,
+    "wobble_phase": 1.013
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A022",
+   "font": "Kalam",
+   "ground_truth": "tylenol 650mg PO @ 9:45pm",
+   "image": "images/A022.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 3.27,
+    "paper": [
+     249,
+     243,
+     234
+    ],
+    "rotation_deg": 1.61,
+    "size": 58,
+    "width": 769,
+    "wobble_amp": 2.93,
+    "wobble_freq": 0.233,
+    "wobble_phase": 2.423
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A023",
+   "font": "Kalam",
+   "ground_truth": "zofran 4mg iv @ 8:39pm",
+   "image": "images/A023.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.57,
+    "paper": [
+     241,
+     247,
+     231
+    ],
+    "rotation_deg": -0.85,
+    "size": 58,
+    "width": 675,
+    "wobble_amp": 3.68,
+    "wobble_freq": 0.313,
+    "wobble_phase": 2.548
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A024",
+   "font": "IndieFlower",
+   "ground_truth": "11:44 benadryl 25 mg IV",
+   "image": "images/A024.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.09,
+    "paper": [
+     244,
+     242,
+     222
+    ],
+    "rotation_deg": -1.73,
+    "size": 56,
+    "width": 559,
+    "wobble_amp": 2.01,
+    "wobble_freq": 0.258,
+    "wobble_phase": 2.707
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A025",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "toradol 15mg iv @ 1:52pm",
+   "image": "images/A025.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.38,
+    "paper": [
+     239,
+     241,
+     229
+    ],
+    "rotation_deg": 2.17,
+    "size": 59,
+    "width": 590,
+    "wobble_amp": 2.94,
+    "wobble_freq": 0.286,
+    "wobble_phase": 1.432
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A026",
+   "font": "ReenieBeanie",
+   "ground_truth": "valium 5 mg iv 0003",
+   "image": "images/A026.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.69,
+    "paper": [
+     249,
+     249,
+     231
+    ],
+    "rotation_deg": -2.41,
+    "size": 64,
+    "width": 485,
+    "wobble_amp": 3.1,
+    "wobble_freq": 0.442,
+    "wobble_phase": 0.823
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A027",
+   "font": "Kalam",
+   "ground_truth": "dilaudid 1mg IV 15:01",
+   "image": "images/A027.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.54,
+    "paper": [
+     241,
+     249,
+     221
+    ],
+    "rotation_deg": 2.15,
+    "size": 64,
+    "width": 606,
+    "wobble_amp": 1.58,
+    "wobble_freq": 0.223,
+    "wobble_phase": 2.629
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A028",
+   "font": "Caveat",
+   "ground_truth": "2192-05-11 22:48 zofran 4mg IV",
+   "image": "images/A028.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.27,
+    "paper": [
+     242,
+     245,
+     238
+    ],
+    "rotation_deg": 0.78,
+    "size": 65,
+    "width": 806,
+    "wobble_amp": 1.65,
+    "wobble_freq": 0.254,
+    "wobble_phase": 3.212
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A029",
+   "font": "Kalam",
+   "ground_truth": "01:34 cipro 400 mg iv",
+   "image": "images/A029.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.31,
+    "paper": [
+     247,
+     248,
+     222
+    ],
+    "rotation_deg": -0.75,
+    "size": 61,
+    "width": 612,
+    "wobble_amp": 1.27,
+    "wobble_freq": 0.384,
+    "wobble_phase": 2.252
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A030",
+   "font": "Kalam",
+   "ground_truth": "duramorph 4mg IV 16:00",
+   "image": "images/A030.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.85,
+    "paper": [
+     245,
+     247,
+     237
+    ],
+    "rotation_deg": 1.23,
+    "size": 60,
+    "width": 671,
+    "wobble_amp": 3.55,
+    "wobble_freq": 0.433,
+    "wobble_phase": 0.225
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A031",
+   "font": "ReenieBeanie",
+   "ground_truth": "vancocin 1000mg IV @ 2:23pm",
+   "image": "images/A031.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.89,
+    "paper": [
+     249,
+     241,
+     229
+    ],
+    "rotation_deg": -1.05,
+    "size": 65,
+    "width": 707,
+    "wobble_amp": 1.18,
+    "wobble_freq": 0.439,
+    "wobble_phase": 3.888
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A032",
+   "font": "IndieFlower",
+   "ground_truth": "duramorph 4 mg iv 0828",
+   "image": "images/A032.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.6,
+    "paper": [
+     248,
+     240,
+     230
+    ],
+    "rotation_deg": 0.01,
+    "size": 57,
+    "width": 587,
+    "wobble_amp": 1.82,
+    "wobble_freq": 0.368,
+    "wobble_phase": 5.082
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "brand"
+  },
+  {
+   "case_id": "A033",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "asa 325mg PO @ 4:56pm",
+   "image": "images/A033.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.73,
+    "paper": [
+     243,
+     243,
+     225
+    ],
+    "rotation_deg": -2.39,
+    "size": 54,
+    "width": 573,
+    "wobble_amp": 3.51,
+    "wobble_freq": 0.155,
+    "wobble_phase": 1.268
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A034",
+   "font": "Caveat",
+   "ground_truth": "mso4 4mg IV @ 1:14am",
+   "image": "images/A034.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.23,
+    "paper": [
+     247,
+     245,
+     227
+    ],
+    "rotation_deg": 0.86,
+    "size": 61,
+    "width": 540,
+    "wobble_amp": 1.22,
+    "wobble_freq": 0.263,
+    "wobble_phase": 2.121
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A035",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "mso4 4 mg iv 1705",
+   "image": "images/A035.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.47,
+    "paper": [
+     251,
+     239,
+     229
+    ],
+    "rotation_deg": 0.34,
+    "size": 54,
+    "width": 418,
+    "wobble_amp": 3.6,
+    "wobble_freq": 0.335,
+    "wobble_phase": 1.817
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A036",
+   "font": "ReenieBeanie",
+   "ground_truth": "mso4 4mg iv 03:15",
+   "image": "images/A036.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.45,
+    "paper": [
+     248,
+     242,
+     232
+    ],
+    "rotation_deg": 1.6,
+    "size": 65,
+    "width": 439,
+    "wobble_amp": 3.01,
+    "wobble_freq": 0.242,
+    "wobble_phase": 5.14
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A037",
+   "font": "ReenieBeanie",
+   "ground_truth": "vanc 1000 mg IV 1734",
+   "image": "images/A037.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.28,
+    "paper": [
+     248,
+     239,
+     227
+    ],
+    "rotation_deg": 0.13,
+    "size": 56,
+    "width": 477,
+    "wobble_amp": 3.52,
+    "wobble_freq": 0.186,
+    "wobble_phase": 4.747
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A038",
+   "font": "IndieFlower",
+   "ground_truth": "kcl 20meq PO 23:48",
+   "image": "images/A038.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.49,
+    "paper": [
+     251,
+     250,
+     228
+    ],
+    "rotation_deg": 0.04,
+    "size": 59,
+    "width": 480,
+    "wobble_amp": 2.6,
+    "wobble_freq": 0.426,
+    "wobble_phase": 2.083
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A039",
+   "font": "IndieFlower",
+   "ground_truth": "apap 650 mg PO 2140",
+   "image": "images/A039.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.79,
+    "paper": [
+     250,
+     239,
+     223
+    ],
+    "rotation_deg": -0.82,
+    "size": 65,
+    "width": 610,
+    "wobble_amp": 1.68,
+    "wobble_freq": 0.287,
+    "wobble_phase": 1.084
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A040",
+   "font": "Kalam",
+   "ground_truth": "16:27 vanc 1000 mg iv",
+   "image": "images/A040.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.25,
+    "paper": [
+     248,
+     249,
+     221
+    ],
+    "rotation_deg": -0.85,
+    "size": 61,
+    "width": 621,
+    "wobble_amp": 1.68,
+    "wobble_freq": 0.292,
+    "wobble_phase": 1.072
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A041",
+   "font": "Kalam",
+   "ground_truth": "vanc 1000mg iv @ 12:31pm",
+   "image": "images/A041.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.82,
+    "paper": [
+     242,
+     238,
+     226
+    ],
+    "rotation_deg": 1.84,
+    "size": 57,
+    "width": 704,
+    "wobble_amp": 3.7,
+    "wobble_freq": 0.355,
+    "wobble_phase": 5.661
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A042",
+   "font": "Caveat",
+   "ground_truth": "2153-02-12 22:52 vanc 1000mg iv",
+   "image": "images/A042.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.26,
+    "paper": [
+     238,
+     239,
+     223
+    ],
+    "rotation_deg": 0.24,
+    "size": 63,
+    "width": 800,
+    "wobble_amp": 2.09,
+    "wobble_freq": 0.178,
+    "wobble_phase": 2.88
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A043",
+   "font": "Caveat",
+   "ground_truth": "d50 25 g IV 0821",
+   "image": "images/A043.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 5.98,
+    "paper": [
+     240,
+     236,
+     235
+    ],
+    "rotation_deg": 0.22,
+    "size": 60,
+    "width": 423,
+    "wobble_amp": 2.27,
+    "wobble_freq": 0.414,
+    "wobble_phase": 1.076
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A044",
+   "font": "Caveat",
+   "ground_truth": "mso4 4mg IV 03:29",
+   "image": "images/A044.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.91,
+    "paper": [
+     244,
+     242,
+     237
+    ],
+    "rotation_deg": 2.45,
+    "size": 55,
+    "width": 418,
+    "wobble_amp": 2.2,
+    "wobble_freq": 0.246,
+    "wobble_phase": 5.364
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A045",
+   "font": "Kalam",
+   "ground_truth": "kcl 20meq PO 20:04",
+   "image": "images/A045.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.61,
+    "paper": [
+     247,
+     247,
+     236
+    ],
+    "rotation_deg": 1.74,
+    "size": 54,
+    "width": 517,
+    "wobble_amp": 3.66,
+    "wobble_freq": 0.332,
+    "wobble_phase": 5.612
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A046",
+   "font": "Caveat",
+   "ground_truth": "vanc 1000 mg IV 1407",
+   "image": "images/A046.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.63,
+    "paper": [
+     245,
+     237,
+     236
+    ],
+    "rotation_deg": 0.55,
+    "size": 55,
+    "width": 488,
+    "wobble_amp": 2.95,
+    "wobble_freq": 0.397,
+    "wobble_phase": 3.566
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A047",
+   "font": "ReenieBeanie",
+   "ground_truth": "2148-01-22 19:37 vanc 1000mg IV",
+   "image": "images/A047.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.23,
+    "paper": [
+     243,
+     238,
+     234
+    ],
+    "rotation_deg": 0.42,
+    "size": 64,
+    "width": 768,
+    "wobble_amp": 1.49,
+    "wobble_freq": 0.22,
+    "wobble_phase": 5.784
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A048",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "08:15 ntg 0.4 mg SL",
+   "image": "images/A048.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.75,
+    "paper": [
+     239,
+     239,
+     239
+    ],
+    "rotation_deg": -2.13,
+    "size": 66,
+    "width": 536,
+    "wobble_amp": 1.69,
+    "wobble_freq": 0.415,
+    "wobble_phase": 2.21
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "abbrev"
+  },
+  {
+   "case_id": "A049",
+   "font": "IndieFlower",
+   "ground_truth": "ceftiraxone 1000mg IV @ 6:45pm",
+   "image": "images/A049.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.88,
+    "paper": [
+     247,
+     239,
+     237
+    ],
+    "rotation_deg": -0.3,
+    "size": 63,
+    "width": 855,
+    "wobble_amp": 3.63,
+    "wobble_freq": 0.316,
+    "wobble_phase": 2.858
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A050",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "lidocaie 100mg IV 08:37",
+   "image": "images/A050.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.45,
+    "paper": [
+     251,
+     243,
+     229
+    ],
+    "rotation_deg": 0.7,
+    "size": 55,
+    "width": 468,
+    "wobble_amp": 3.33,
+    "wobble_freq": 0.419,
+    "wobble_phase": 3.582
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A051",
+   "font": "ReenieBeanie",
+   "ground_truth": "insluin 6units sq @ 12:04am",
+   "image": "images/A051.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.96,
+    "paper": [
+     252,
+     246,
+     240
+    ],
+    "rotation_deg": 0.69,
+    "size": 64,
+    "width": 636,
+    "wobble_amp": 3.45,
+    "wobble_freq": 0.298,
+    "wobble_phase": 6.135
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A052",
+   "font": "ReenieBeanie",
+   "ground_truth": "18:29 ceftiraxone 1000 mg iv",
+   "image": "images/A052.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.7,
+    "paper": [
+     246,
+     242,
+     240
+    ],
+    "rotation_deg": 0.56,
+    "size": 59,
+    "width": 624,
+    "wobble_amp": 1.16,
+    "wobble_freq": 0.235,
+    "wobble_phase": 3.934
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A053",
+   "font": "Caveat",
+   "ground_truth": "2150-04-09 22:35 morphne 4mg iv",
+   "image": "images/A053.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.2,
+    "paper": [
+     249,
+     241,
+     233
+    ],
+    "rotation_deg": -1.53,
+    "size": 57,
+    "width": 739,
+    "wobble_amp": 1.24,
+    "wobble_freq": 0.208,
+    "wobble_phase": 0.066
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A054",
+   "font": "Caveat",
+   "ground_truth": "fenatnyl 50mcg IV 11:15",
+   "image": "images/A054.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.5,
+    "paper": [
+     250,
+     237,
+     236
+    ],
+    "rotation_deg": -0.8,
+    "size": 62,
+    "width": 583,
+    "wobble_amp": 3.31,
+    "wobble_freq": 0.435,
+    "wobble_phase": 1.846
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A055",
+   "font": "ReenieBeanie",
+   "ground_truth": "hdromorphone 1 mg IV 1419",
+   "image": "images/A055.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.38,
+    "paper": [
+     244,
+     250,
+     228
+    ],
+    "rotation_deg": 1.04,
+    "size": 64,
+    "width": 643,
+    "wobble_amp": 1.85,
+    "wobble_freq": 0.209,
+    "wobble_phase": 2.645
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A056",
+   "font": "IndieFlower",
+   "ground_truth": "10:32 inulin 6 units sq",
+   "image": "images/A056.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.57,
+    "paper": [
+     241,
+     248,
+     230
+    ],
+    "rotation_deg": 1.22,
+    "size": 65,
+    "width": 587,
+    "wobble_amp": 3.88,
+    "wobble_freq": 0.386,
+    "wobble_phase": 0.763
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A057",
+   "font": "Caveat",
+   "ground_truth": "2193-05-03 22:53 pantopraozle 40mg iv",
+   "image": "images/A057.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.55,
+    "paper": [
+     249,
+     241,
+     236
+    ],
+    "rotation_deg": -2.33,
+    "size": 66,
+    "width": 969,
+    "wobble_amp": 1.25,
+    "wobble_freq": 0.352,
+    "wobble_phase": 3.42
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A058",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "ondanseton 4mg IV @ 9:07pm",
+   "image": "images/A058.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.75,
+    "paper": [
+     246,
+     246,
+     222
+    ],
+    "rotation_deg": 2.12,
+    "size": 57,
+    "width": 686,
+    "wobble_amp": 3.96,
+    "wobble_freq": 0.244,
+    "wobble_phase": 5.261
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A059",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "2134-09-05 19:47 vxcomycin 1000mg IV",
+   "image": "images/A059.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.54,
+    "paper": [
+     252,
+     247,
+     223
+    ],
+    "rotation_deg": -1.83,
+    "size": 63,
+    "width": 900,
+    "wobble_amp": 2.12,
+    "wobble_freq": 0.312,
+    "wobble_phase": 4.848
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A060",
+   "font": "IndieFlower",
+   "ground_truth": "midazolm 2 mg iv 0032",
+   "image": "images/A060.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.42,
+    "paper": [
+     251,
+     236,
+     233
+    ],
+    "rotation_deg": -0.13,
+    "size": 62,
+    "width": 608,
+    "wobble_amp": 3.83,
+    "wobble_freq": 0.223,
+    "wobble_phase": 3.636
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A061",
+   "font": "IndieFlower",
+   "ground_truth": "hydromorphoe 1mg IV 15:48",
+   "image": "images/A061.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.0,
+    "paper": [
+     248,
+     236,
+     236
+    ],
+    "rotation_deg": -0.79,
+    "size": 65,
+    "width": 748,
+    "wobble_amp": 2.33,
+    "wobble_freq": 0.169,
+    "wobble_phase": 5.653
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A062",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "cefrtiaxone 1000 mg IV 1349",
+   "image": "images/A062.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.55,
+    "paper": [
+     243,
+     240,
+     226
+    ],
+    "rotation_deg": 2.11,
+    "size": 63,
+    "width": 683,
+    "wobble_amp": 3.33,
+    "wobble_freq": 0.28,
+    "wobble_phase": 2.762
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A063",
+   "font": "Caveat",
+   "ground_truth": "ondansxron 4mg IV 15:58",
+   "image": "images/A063.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.78,
+    "paper": [
+     245,
+     244,
+     236
+    ],
+    "rotation_deg": 2.3,
+    "size": 62,
+    "width": 603,
+    "wobble_amp": 2.02,
+    "wobble_freq": 0.247,
+    "wobble_phase": 3.49
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A064",
+   "font": "Caveat",
+   "ground_truth": "2149-06-19 18:46 oxcyodone 5mg PO",
+   "image": "images/A064.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.75,
+    "paper": [
+     249,
+     244,
+     231
+    ],
+    "rotation_deg": -1.09,
+    "size": 59,
+    "width": 808,
+    "wobble_amp": 3.67,
+    "wobble_freq": 0.362,
+    "wobble_phase": 5.135
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "typo"
+  },
+  {
+   "case_id": "A065",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "2137-01-01 06:15 ceftriaxone 1000mg iv",
+   "image": "images/A065.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.61,
+    "paper": [
+     243,
+     246,
+     235
+    ],
+    "rotation_deg": -2.21,
+    "size": 61,
+    "width": 835,
+    "wobble_amp": 3.58,
+    "wobble_freq": 0.272,
+    "wobble_phase": 1.405
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A066",
+   "font": "Kalam",
+   "ground_truth": "labetalol 20mg iv 01:15",
+   "image": "images/A066.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.53,
+    "paper": [
+     243,
+     249,
+     234
+    ],
+    "rotation_deg": 1.17,
+    "size": 57,
+    "width": 599,
+    "wobble_amp": 1.3,
+    "wobble_freq": 0.346,
+    "wobble_phase": 0.709
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A067",
+   "font": "IndieFlower",
+   "ground_truth": "2136-08-05 07:52 vancomycin 1000mg iv",
+   "image": "images/A067.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.61,
+    "paper": [
+     239,
+     248,
+     229
+    ],
+    "rotation_deg": 1.82,
+    "size": 55,
+    "width": 901,
+    "wobble_amp": 3.62,
+    "wobble_freq": 0.442,
+    "wobble_phase": 2.33
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A068",
+   "font": "Kalam",
+   "ground_truth": "haloperidol 5mg IM @ 6:43pm",
+   "image": "images/A068.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.89,
+    "paper": [
+     250,
+     242,
+     240
+    ],
+    "rotation_deg": 2.37,
+    "size": 65,
+    "width": 896,
+    "wobble_amp": 3.45,
+    "wobble_freq": 0.164,
+    "wobble_phase": 3.155
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A069",
+   "font": "Caveat",
+   "ground_truth": "fentanyl 50mcg iv @ 6:25pm",
+   "image": "images/A069.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.59,
+    "paper": [
+     243,
+     241,
+     239
+    ],
+    "rotation_deg": 1.55,
+    "size": 60,
+    "width": 627,
+    "wobble_amp": 2.88,
+    "wobble_freq": 0.175,
+    "wobble_phase": 3.992
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A070",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "metoprolol 25 mg po 2006",
+   "image": "images/A070.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.41,
+    "paper": [
+     246,
+     240,
+     224
+    ],
+    "rotation_deg": -1.36,
+    "size": 57,
+    "width": 581,
+    "wobble_amp": 3.11,
+    "wobble_freq": 0.309,
+    "wobble_phase": 0.389
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A071",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "omeprazole 20mg po 21:58",
+   "image": "images/A071.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.58,
+    "paper": [
+     248,
+     236,
+     220
+    ],
+    "rotation_deg": 1.76,
+    "size": 59,
+    "width": 610,
+    "wobble_amp": 1.46,
+    "wobble_freq": 0.22,
+    "wobble_phase": 4.562
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A072",
+   "font": "ReenieBeanie",
+   "ground_truth": "diazepam 5mg iv 16:10",
+   "image": "images/A072.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.99,
+    "paper": [
+     246,
+     248,
+     226
+    ],
+    "rotation_deg": 1.98,
+    "size": 59,
+    "width": 489,
+    "wobble_amp": 1.58,
+    "wobble_freq": 0.417,
+    "wobble_phase": 2.944
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A073",
+   "font": "ReenieBeanie",
+   "ground_truth": "2143-09-20 02:36 octreotide 100mcg IV",
+   "image": "images/A073.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.37,
+    "paper": [
+     243,
+     245,
+     238
+    ],
+    "rotation_deg": -0.14,
+    "size": 57,
+    "width": 781,
+    "wobble_amp": 3.33,
+    "wobble_freq": 0.252,
+    "wobble_phase": 4.369
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A074",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "fentanyl 50mcg iv @ 1:23am",
+   "image": "images/A074.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.26,
+    "paper": [
+     239,
+     236,
+     235
+    ],
+    "rotation_deg": -2.4,
+    "size": 54,
+    "width": 614,
+    "wobble_amp": 2.65,
+    "wobble_freq": 0.441,
+    "wobble_phase": 0.756
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A075",
+   "font": "IndieFlower",
+   "ground_truth": "furosemide 40mg IV @ 6:20pm",
+   "image": "images/A075.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.61,
+    "paper": [
+     247,
+     239,
+     226
+    ],
+    "rotation_deg": -2.42,
+    "size": 60,
+    "width": 780,
+    "wobble_amp": 2.95,
+    "wobble_freq": 0.401,
+    "wobble_phase": 4.762
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A076",
+   "font": "IndieFlower",
+   "ground_truth": "diazepam 5mg iv @ 7:11am",
+   "image": "images/A076.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.07,
+    "paper": [
+     243,
+     246,
+     220
+    ],
+    "rotation_deg": -1.52,
+    "size": 60,
+    "width": 687,
+    "wobble_amp": 1.85,
+    "wobble_freq": 0.428,
+    "wobble_phase": 2.544
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A077",
+   "font": "IndieFlower",
+   "ground_truth": "furosemide 40mg iv @ 10:25pm",
+   "image": "images/A077.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.9,
+    "paper": [
+     241,
+     236,
+     220
+    ],
+    "rotation_deg": 0.6,
+    "size": 64,
+    "width": 849,
+    "wobble_amp": 2.79,
+    "wobble_freq": 0.313,
+    "wobble_phase": 3.983
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A078",
+   "font": "Kalam",
+   "ground_truth": "2156-04-13 00:15 ciprofloxacin 400mg IV",
+   "image": "images/A078.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.36,
+    "paper": [
+     238,
+     245,
+     228
+    ],
+    "rotation_deg": -1.05,
+    "size": 55,
+    "width": 1001,
+    "wobble_amp": 3.03,
+    "wobble_freq": 0.172,
+    "wobble_phase": 2.412
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A079",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "morphine 4mg iv 12:21",
+   "image": "images/A079.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.98,
+    "paper": [
+     250,
+     244,
+     240
+    ],
+    "rotation_deg": 0.71,
+    "size": 63,
+    "width": 548,
+    "wobble_amp": 3.12,
+    "wobble_freq": 0.405,
+    "wobble_phase": 6.088
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A080",
+   "font": "IndieFlower",
+   "ground_truth": "piperacillin tazobactam 3375 mg iv 0817",
+   "image": "images/A080.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.03,
+    "paper": [
+     247,
+     247,
+     240
+    ],
+    "rotation_deg": -0.25,
+    "size": 55,
+    "width": 907,
+    "wobble_amp": 1.78,
+    "wobble_freq": 0.391,
+    "wobble_phase": 5.096
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "skew"
+  },
+  {
+   "case_id": "A081",
+   "font": "Kalam",
+   "ground_truth": "oxycontin 5mg PO @ 4:44am",
+   "image": "images/A081.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.38,
+    "paper": [
+     243,
+     247,
+     235
+    ],
+    "rotation_deg": 0.43,
+    "size": 61,
+    "width": 822,
+    "wobble_amp": 2.7,
+    "wobble_freq": 0.239,
+    "wobble_phase": 2.779
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A082",
+   "font": "Caveat",
+   "ground_truth": "20:18 norco 5 mg po",
+   "image": "images/A082.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.57,
+    "paper": [
+     244,
+     248,
+     226
+    ],
+    "rotation_deg": 0.61,
+    "size": 57,
+    "width": 446,
+    "wobble_amp": 3.74,
+    "wobble_freq": 0.213,
+    "wobble_phase": 4.82
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A083",
+   "font": "Kalam",
+   "ground_truth": "lovenox 40mg SQ @ 10:04pm",
+   "image": "images/A083.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.29,
+    "paper": [
+     244,
+     247,
+     231
+    ],
+    "rotation_deg": -2.12,
+    "size": 61,
+    "width": 808,
+    "wobble_amp": 3.66,
+    "wobble_freq": 0.259,
+    "wobble_phase": 1.116
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A084",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "warfarin 5mg po 20:11",
+   "image": "images/A084.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.5,
+    "paper": [
+     247,
+     239,
+     240
+    ],
+    "rotation_deg": -1.95,
+    "size": 65,
+    "width": 554,
+    "wobble_amp": 3.47,
+    "wobble_freq": 0.412,
+    "wobble_phase": 1.192
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A085",
+   "font": "Caveat",
+   "ground_truth": "dilaudid 1mg iv @ 9:12am",
+   "image": "images/A085.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.34,
+    "paper": [
+     242,
+     244,
+     233
+    ],
+    "rotation_deg": 1.08,
+    "size": 55,
+    "width": 520,
+    "wobble_amp": 1.94,
+    "wobble_freq": 0.433,
+    "wobble_phase": 3.194
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A086",
+   "font": "ReenieBeanie",
+   "ground_truth": "fentanyl 50mcg iv @ 12:33am",
+   "image": "images/A086.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.21,
+    "paper": [
+     241,
+     236,
+     233
+    ],
+    "rotation_deg": 0.01,
+    "size": 56,
+    "width": 605,
+    "wobble_amp": 1.42,
+    "wobble_freq": 0.429,
+    "wobble_phase": 3.337
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A087",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "oxycontin 5mg po 14:05",
+   "image": "images/A087.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.98,
+    "paper": [
+     241,
+     238,
+     235
+    ],
+    "rotation_deg": -1.6,
+    "size": 65,
+    "width": 580,
+    "wobble_amp": 2.2,
+    "wobble_freq": 0.241,
+    "wobble_phase": 3.38
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A088",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "oxycontin 5 mg PO 2132",
+   "image": "images/A088.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.66,
+    "paper": [
+     243,
+     238,
+     224
+    ],
+    "rotation_deg": 0.95,
+    "size": 54,
+    "width": 528,
+    "wobble_amp": 1.88,
+    "wobble_freq": 0.352,
+    "wobble_phase": 3.652
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A089",
+   "font": "IndieFlower",
+   "ground_truth": "00:31 dilaudid 1 mg IV",
+   "image": "images/A089.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.2,
+    "paper": [
+     241,
+     249,
+     222
+    ],
+    "rotation_deg": 1.11,
+    "size": 54,
+    "width": 494,
+    "wobble_amp": 2.65,
+    "wobble_freq": 0.211,
+    "wobble_phase": 0.518
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A090",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "19:51 coumadin 5 mg PO",
+   "image": "images/A090.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.07,
+    "paper": [
+     244,
+     237,
+     222
+    ],
+    "rotation_deg": -1.13,
+    "size": 54,
+    "width": 500,
+    "wobble_amp": 3.56,
+    "wobble_freq": 0.412,
+    "wobble_phase": 2.073
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A091",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "02:06 vicodin 5 mg PO",
+   "image": "images/A091.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.94,
+    "paper": [
+     249,
+     242,
+     224
+    ],
+    "rotation_deg": 2.18,
+    "size": 62,
+    "width": 538,
+    "wobble_amp": 1.19,
+    "wobble_freq": 0.429,
+    "wobble_phase": 0.236
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A092",
+   "font": "IndieFlower",
+   "ground_truth": "oxycontin 5 mg po 0933",
+   "image": "images/A092.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.78,
+    "paper": [
+     249,
+     249,
+     230
+    ],
+    "rotation_deg": -1.16,
+    "size": 65,
+    "width": 659,
+    "wobble_amp": 2.85,
+    "wobble_freq": 0.225,
+    "wobble_phase": 1.615
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "class_overlap"
+  },
+  {
+   "case_id": "A093",
+   "font": "Caveat",
+   "ground_truth": "diazepam 5mg iv @ 3:37am",
+   "image": "images/A093.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.64,
+    "paper": [
+     243,
+     247,
+     233
+    ],
+    "rotation_deg": 2.29,
+    "size": 54,
+    "width": 541,
+    "wobble_amp": 1.5,
+    "wobble_freq": 0.218,
+    "wobble_phase": 1.758
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "A094",
+   "font": "ReenieBeanie",
+   "ground_truth": "diazepam 5mg iv @ 6:51pm",
+   "image": "images/A094.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.19,
+    "paper": [
+     248,
+     241,
+     233
+    ],
+    "rotation_deg": -0.02,
+    "size": 62,
+    "width": 607,
+    "wobble_amp": 3.88,
+    "wobble_freq": 0.354,
+    "wobble_phase": 5.379
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "A095",
+   "font": "Kalam",
+   "ground_truth": "versed 2mg IV @ 10:11am",
+   "image": "images/A095.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.12,
+    "paper": [
+     250,
+     238,
+     239
+    ],
+    "rotation_deg": 0.06,
+    "size": 58,
+    "width": 672,
+    "wobble_amp": 2.71,
+    "wobble_freq": 0.369,
+    "wobble_phase": 2.816
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "A096",
+   "font": "Kalam",
+   "ground_truth": "diazepam 5mg IV 22:15",
+   "image": "images/A096.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.92,
+    "paper": [
+     244,
+     243,
+     237
+    ],
+    "rotation_deg": 0.38,
+    "size": 63,
+    "width": 677,
+    "wobble_amp": 1.84,
+    "wobble_freq": 0.355,
+    "wobble_phase": 1.125
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "A097",
+   "font": "Caveat",
+   "ground_truth": "midazolam 2mg IV 05:08",
+   "image": "images/A097.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.77,
+    "paper": [
+     246,
+     240,
+     228
+    ],
+    "rotation_deg": -0.99,
+    "size": 58,
+    "width": 531,
+    "wobble_amp": 3.8,
+    "wobble_freq": 0.282,
+    "wobble_phase": 2.743
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "A098",
+   "font": "IndieFlower",
+   "ground_truth": "diazepam 5mg IV @ 1:10pm",
+   "image": "images/A098.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.78,
+    "paper": [
+     245,
+     243,
+     231
+    ],
+    "rotation_deg": -0.52,
+    "size": 54,
+    "width": 632,
+    "wobble_amp": 1.33,
+    "wobble_freq": 0.259,
+    "wobble_phase": 5.619
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "A099",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "valium 5mg IV @ 3:10pm",
+   "image": "images/A099.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.76,
+    "paper": [
+     239,
+     247,
+     226
+    ],
+    "rotation_deg": -1.79,
+    "size": 56,
+    "width": 548,
+    "wobble_amp": 2.36,
+    "wobble_freq": 0.383,
+    "wobble_phase": 0.174
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "A100",
+   "font": "ReenieBeanie",
+   "ground_truth": "midazolam 2 mg iv 2308",
+   "image": "images/A100.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.78,
+    "paper": [
+     244,
+     250,
+     240
+    ],
+    "rotation_deg": 0.85,
+    "size": 63,
+    "width": 569,
+    "wobble_amp": 1.85,
+    "wobble_freq": 0.309,
+    "wobble_phase": 0.695
+   },
+   "seed": 42,
+   "stratum": "A",
+   "subtype": "benzo_class_review"
+  },
+  {
+   "case_id": "B101",
+   "font": "Kalam",
+   "ground_truth": "morphine 4mg iv 22:39",
+   "image": "images/B101.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.56,
+    "paper": [
+     247,
+     249,
+     235
+    ],
+    "rotation_deg": 0.04,
+    "size": 59,
+    "width": 639,
+    "wobble_amp": 2.06,
+    "wobble_freq": 0.189,
+    "wobble_phase": 2.953
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B102",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "morphine 4 mg iv 1740",
+   "image": "images/B102.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.19,
+    "paper": [
+     242,
+     245,
+     231
+    ],
+    "rotation_deg": -0.43,
+    "size": 59,
+    "width": 550,
+    "wobble_amp": 3.32,
+    "wobble_freq": 0.296,
+    "wobble_phase": 0.708
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B103",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "warfarin 5mg po @ 5:09pm",
+   "image": "images/B103.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.14,
+    "paper": [
+     247,
+     242,
+     224
+    ],
+    "rotation_deg": 1.85,
+    "size": 59,
+    "width": 667,
+    "wobble_amp": 2.89,
+    "wobble_freq": 0.213,
+    "wobble_phase": 5.82
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B104",
+   "font": "Kalam",
+   "ground_truth": "vicodin 5 mg PO 1111",
+   "image": "images/B104.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.97,
+    "paper": [
+     250,
+     247,
+     227
+    ],
+    "rotation_deg": -1.42,
+    "size": 65,
+    "width": 607,
+    "wobble_amp": 3.53,
+    "wobble_freq": 0.254,
+    "wobble_phase": 0.948
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B105",
+   "font": "IndieFlower",
+   "ground_truth": "jantoven 5 mg po 2057",
+   "image": "images/B105.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.83,
+    "paper": [
+     247,
+     240,
+     237
+    ],
+    "rotation_deg": 0.91,
+    "size": 60,
+    "width": 600,
+    "wobble_amp": 3.42,
+    "wobble_freq": 0.226,
+    "wobble_phase": 2.341
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B106",
+   "font": "ReenieBeanie",
+   "ground_truth": "protonix 40mg iv 04:29",
+   "image": "images/B106.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.82,
+    "paper": [
+     238,
+     241,
+     240
+    ],
+    "rotation_deg": -0.05,
+    "size": 55,
+    "width": 460,
+    "wobble_amp": 3.32,
+    "wobble_freq": 0.283,
+    "wobble_phase": 2.836
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B107",
+   "font": "Caveat",
+   "ground_truth": "23:06 rocephin 1000 mg iv",
+   "image": "images/B107.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.39,
+    "paper": [
+     241,
+     249,
+     220
+    ],
+    "rotation_deg": -1.92,
+    "size": 65,
+    "width": 638,
+    "wobble_amp": 3.16,
+    "wobble_freq": 0.246,
+    "wobble_phase": 4.763
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B108",
+   "font": "IndieFlower",
+   "ground_truth": "rocephin 1000mg IV @ 3:31pm",
+   "image": "images/B108.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 4.39,
+    "paper": [
+     242,
+     240,
+     229
+    ],
+    "rotation_deg": -0.87,
+    "size": 56,
+    "width": 680,
+    "wobble_amp": 2.38,
+    "wobble_freq": 0.243,
+    "wobble_phase": 4.479
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B109",
+   "font": "Kalam",
+   "ground_truth": "23:49 prinivil 10 mg PO",
+   "image": "images/B109.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.53,
+    "paper": [
+     238,
+     243,
+     237
+    ],
+    "rotation_deg": -0.64,
+    "size": 66,
+    "width": 707,
+    "wobble_amp": 3.23,
+    "wobble_freq": 0.251,
+    "wobble_phase": 0.495
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B110",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "ondansetron 4mg IV @ 6:05am",
+   "image": "images/B110.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.43,
+    "paper": [
+     241,
+     242,
+     222
+    ],
+    "rotation_deg": -2.33,
+    "size": 57,
+    "width": 697,
+    "wobble_amp": 1.0,
+    "wobble_freq": 0.295,
+    "wobble_phase": 2.13
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B111",
+   "font": "IndieFlower",
+   "ground_truth": "ketorolac 15mg iv @ 1:35pm",
+   "image": "images/B111.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.71,
+    "paper": [
+     239,
+     250,
+     230
+    ],
+    "rotation_deg": -0.41,
+    "size": 54,
+    "width": 640,
+    "wobble_amp": 2.78,
+    "wobble_freq": 0.253,
+    "wobble_phase": 1.097
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B112",
+   "font": "ReenieBeanie",
+   "ground_truth": "20:07 magnesium sulfate 2 g iv",
+   "image": "images/B112.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.67,
+    "paper": [
+     252,
+     243,
+     240
+    ],
+    "rotation_deg": 2.36,
+    "size": 65,
+    "width": 746,
+    "wobble_amp": 2.82,
+    "wobble_freq": 0.299,
+    "wobble_phase": 3.362
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B113",
+   "font": "Caveat",
+   "ground_truth": "20:23 hydromorphone 1 mg iv",
+   "image": "images/B113.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.97,
+    "paper": [
+     250,
+     244,
+     223
+    ],
+    "rotation_deg": 0.49,
+    "size": 62,
+    "width": 667,
+    "wobble_amp": 2.77,
+    "wobble_freq": 0.218,
+    "wobble_phase": 5.941
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B114",
+   "font": "Caveat",
+   "ground_truth": "04:38 duramorph 4 mg IV",
+   "image": "images/B114.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.15,
+    "paper": [
+     242,
+     237,
+     224
+    ],
+    "rotation_deg": -0.65,
+    "size": 59,
+    "width": 574,
+    "wobble_amp": 2.57,
+    "wobble_freq": 0.446,
+    "wobble_phase": 4.842
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B115",
+   "font": "ReenieBeanie",
+   "ground_truth": "2148-05-11 00:15 magnesium sulfate 2g IV",
+   "image": "images/B115.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.11,
+    "paper": [
+     249,
+     241,
+     228
+    ],
+    "rotation_deg": -1.45,
+    "size": 57,
+    "width": 864,
+    "wobble_amp": 2.79,
+    "wobble_freq": 0.355,
+    "wobble_phase": 4.163
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B116",
+   "font": "IndieFlower",
+   "ground_truth": "23:34 haldol 5 mg im",
+   "image": "images/B116.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.21,
+    "paper": [
+     238,
+     247,
+     223
+    ],
+    "rotation_deg": -2.32,
+    "size": 60,
+    "width": 530,
+    "wobble_amp": 2.76,
+    "wobble_freq": 0.256,
+    "wobble_phase": 3.014
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B117",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "vancocin 1000 mg IV 2148",
+   "image": "images/B117.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 5.52,
+    "paper": [
+     246,
+     242,
+     224
+    ],
+    "rotation_deg": -0.11,
+    "size": 61,
+    "width": 586,
+    "wobble_amp": 2.92,
+    "wobble_freq": 0.413,
+    "wobble_phase": 1.643
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B118",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "flagyl 500 mg IV 1459",
+   "image": "images/B118.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.46,
+    "paper": [
+     248,
+     244,
+     238
+    ],
+    "rotation_deg": 2.44,
+    "size": 61,
+    "width": 530,
+    "wobble_amp": 2.86,
+    "wobble_freq": 0.411,
+    "wobble_phase": 1.488
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B119",
+   "font": "ReenieBeanie",
+   "ground_truth": "tridil 0.4mg sl @ 6:36pm",
+   "image": "images/B119.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.95,
+    "paper": [
+     252,
+     240,
+     239
+    ],
+    "rotation_deg": -1.06,
+    "size": 60,
+    "width": 531,
+    "wobble_amp": 2.99,
+    "wobble_freq": 0.166,
+    "wobble_phase": 5.385
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B120",
+   "font": "Caveat",
+   "ground_truth": "toprol 25mg po 16:12",
+   "image": "images/B120.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.99,
+    "paper": [
+     252,
+     243,
+     228
+    ],
+    "rotation_deg": -1.37,
+    "size": 58,
+    "width": 464,
+    "wobble_amp": 3.82,
+    "wobble_freq": 0.313,
+    "wobble_phase": 3.589
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B121",
+   "font": "Kalam",
+   "ground_truth": "roxicodone 5mg po 13:22",
+   "image": "images/B121.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.81,
+    "paper": [
+     238,
+     237,
+     224
+    ],
+    "rotation_deg": -0.84,
+    "size": 60,
+    "width": 680,
+    "wobble_amp": 1.43,
+    "wobble_freq": 0.418,
+    "wobble_phase": 5.956
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B122",
+   "font": "Kalam",
+   "ground_truth": "lovenox 40 mg SQ 2224",
+   "image": "images/B122.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.45,
+    "paper": [
+     243,
+     246,
+     236
+    ],
+    "rotation_deg": -2.07,
+    "size": 62,
+    "width": 690,
+    "wobble_amp": 2.36,
+    "wobble_freq": 0.283,
+    "wobble_phase": 1.693
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B123",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "hydromorphone 1mg IV @ 5:31pm",
+   "image": "images/B123.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.2,
+    "paper": [
+     247,
+     245,
+     231
+    ],
+    "rotation_deg": -1.25,
+    "size": 63,
+    "width": 801,
+    "wobble_amp": 1.55,
+    "wobble_freq": 0.202,
+    "wobble_phase": 5.775
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B124",
+   "font": "ReenieBeanie",
+   "ground_truth": "ceftriaxone 1000mg iv 03:52",
+   "image": "images/B124.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.16,
+    "paper": [
+     245,
+     244,
+     228
+    ],
+    "rotation_deg": -2.12,
+    "size": 65,
+    "width": 652,
+    "wobble_amp": 1.0,
+    "wobble_freq": 0.411,
+    "wobble_phase": 1.249
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B125",
+   "font": "IndieFlower",
+   "ground_truth": "metoprolol 25 mg po 1401",
+   "image": "images/B125.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.37,
+    "paper": [
+     248,
+     239,
+     228
+    ],
+    "rotation_deg": 1.99,
+    "size": 55,
+    "width": 608,
+    "wobble_amp": 3.24,
+    "wobble_freq": 0.305,
+    "wobble_phase": 2.76
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B126",
+   "font": "Caveat",
+   "ground_truth": "lactulose 30ml PO @ 10:41pm",
+   "image": "images/B126.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.93,
+    "paper": [
+     242,
+     249,
+     236
+    ],
+    "rotation_deg": 2.36,
+    "size": 60,
+    "width": 650,
+    "wobble_amp": 3.86,
+    "wobble_freq": 0.267,
+    "wobble_phase": 4.307
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B127",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "novolin 6units SQ 15:37",
+   "image": "images/B127.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.43,
+    "paper": [
+     245,
+     241,
+     231
+    ],
+    "rotation_deg": -1.36,
+    "size": 60,
+    "width": 538,
+    "wobble_amp": 3.67,
+    "wobble_freq": 0.18,
+    "wobble_phase": 4.78
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B128",
+   "font": "Kalam",
+   "ground_truth": "2145-10-20 00:28 ceftriaxone 1000mg IV",
+   "image": "images/B128.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.7,
+    "paper": [
+     239,
+     244,
+     236
+    ],
+    "rotation_deg": 2.32,
+    "size": 55,
+    "width": 1002,
+    "wobble_amp": 3.43,
+    "wobble_freq": 0.251,
+    "wobble_phase": 5.446
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "distinct"
+  },
+  {
+   "case_id": "B129",
+   "font": "Kalam",
+   "ground_truth": "2147-08-08 04:40 zofran 4mg iv",
+   "image": "images/B129.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.49,
+    "paper": [
+     248,
+     247,
+     226
+    ],
+    "rotation_deg": 1.23,
+    "size": 62,
+    "width": 917,
+    "wobble_amp": 1.94,
+    "wobble_freq": 0.322,
+    "wobble_phase": 3.857
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B130",
+   "font": "Kalam",
+   "ground_truth": "2176-12-17 06:49 metoprolol 25mg po",
+   "image": "images/B130.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.89,
+    "paper": [
+     243,
+     247,
+     228
+    ],
+    "rotation_deg": -1.33,
+    "size": 57,
+    "width": 964,
+    "wobble_amp": 2.07,
+    "wobble_freq": 0.415,
+    "wobble_phase": 3.894
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B131",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "amoxicillin 500mg po @ 9:30am",
+   "image": "images/B131.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.97,
+    "paper": [
+     240,
+     237,
+     236
+    ],
+    "rotation_deg": -0.04,
+    "size": 61,
+    "width": 722,
+    "wobble_amp": 2.3,
+    "wobble_freq": 0.321,
+    "wobble_phase": 5.383
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B132",
+   "font": "IndieFlower",
+   "ground_truth": "2146-06-06 12:09 rocephin 1000mg IV",
+   "image": "images/B132.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.01,
+    "paper": [
+     250,
+     241,
+     221
+    ],
+    "rotation_deg": -0.6,
+    "size": 61,
+    "width": 881,
+    "wobble_amp": 1.6,
+    "wobble_freq": 0.44,
+    "wobble_phase": 5.367
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B133",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "ketorolac 15 mg IV 1527",
+   "image": "images/B133.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.06,
+    "paper": [
+     252,
+     238,
+     240
+    ],
+    "rotation_deg": -2.28,
+    "size": 63,
+    "width": 591,
+    "wobble_amp": 1.58,
+    "wobble_freq": 0.247,
+    "wobble_phase": 3.762
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B134",
+   "font": "IndieFlower",
+   "ground_truth": "23:47 acetaminophen 650 mg po",
+   "image": "images/B134.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.91,
+    "paper": [
+     252,
+     246,
+     223
+    ],
+    "rotation_deg": 1.33,
+    "size": 55,
+    "width": 755,
+    "wobble_amp": 3.07,
+    "wobble_freq": 0.447,
+    "wobble_phase": 1.382
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B135",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "vancocin 1000mg iv @ 8:31am",
+   "image": "images/B135.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.34,
+    "paper": [
+     241,
+     237,
+     240
+    ],
+    "rotation_deg": 1.06,
+    "size": 66,
+    "width": 715,
+    "wobble_amp": 2.24,
+    "wobble_freq": 0.229,
+    "wobble_phase": 2.277
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B136",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "2193-11-24 02:53 vancomycin 1000mg iv",
+   "image": "images/B136.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.84,
+    "paper": [
+     240,
+     248,
+     228
+    ],
+    "rotation_deg": -1.0,
+    "size": 64,
+    "width": 925,
+    "wobble_amp": 3.89,
+    "wobble_freq": 0.423,
+    "wobble_phase": 0.672
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B137",
+   "font": "ReenieBeanie",
+   "ground_truth": "zofran 4 mg IV 0215",
+   "image": "images/B137.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.44,
+    "paper": [
+     243,
+     244,
+     222
+    ],
+    "rotation_deg": -0.59,
+    "size": 55,
+    "width": 453,
+    "wobble_amp": 3.75,
+    "wobble_freq": 0.265,
+    "wobble_phase": 3.211
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B138",
+   "font": "Caveat",
+   "ground_truth": "06:57 duramorph 4 mg IV",
+   "image": "images/B138.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.8,
+    "paper": [
+     239,
+     240,
+     229
+    ],
+    "rotation_deg": -1.43,
+    "size": 54,
+    "width": 527,
+    "wobble_amp": 2.94,
+    "wobble_freq": 0.206,
+    "wobble_phase": 1.803
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B139",
+   "font": "IndieFlower",
+   "ground_truth": "20:04 calcium gluconate 1 g IV",
+   "image": "images/B139.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.56,
+    "paper": [
+     245,
+     244,
+     231
+    ],
+    "rotation_deg": -0.41,
+    "size": 61,
+    "width": 756,
+    "wobble_amp": 2.92,
+    "wobble_freq": 0.223,
+    "wobble_phase": 3.98
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B140",
+   "font": "ReenieBeanie",
+   "ground_truth": "2178-09-29 03:15 humalog 6units sq",
+   "image": "images/B140.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 5.82,
+    "paper": [
+     252,
+     241,
+     225
+    ],
+    "rotation_deg": 1.37,
+    "size": 54,
+    "width": 680,
+    "wobble_amp": 3.96,
+    "wobble_freq": 0.363,
+    "wobble_phase": 2.127
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B141",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "2156-05-01 04:52 vancomycin 1000mg IV",
+   "image": "images/B141.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.62,
+    "paper": [
+     243,
+     238,
+     230
+    ],
+    "rotation_deg": 1.56,
+    "size": 62,
+    "width": 903,
+    "wobble_amp": 2.75,
+    "wobble_freq": 0.21,
+    "wobble_phase": 4.869
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B142",
+   "font": "Kalam",
+   "ground_truth": "2138-10-31 22:56 folic acid 1mg po",
+   "image": "images/B142.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.05,
+    "paper": [
+     248,
+     240,
+     224
+    ],
+    "rotation_deg": 1.3,
+    "size": 63,
+    "width": 1003,
+    "wobble_amp": 3.26,
+    "wobble_freq": 0.158,
+    "wobble_phase": 3.913
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B143",
+   "font": "ReenieBeanie",
+   "ground_truth": "cefepime 1000mg iv @ 11:27am",
+   "image": "images/B143.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 3.67,
+    "paper": [
+     245,
+     246,
+     231
+    ],
+    "rotation_deg": 0.16,
+    "size": 56,
+    "width": 623,
+    "wobble_amp": 3.4,
+    "wobble_freq": 0.428,
+    "wobble_phase": 1.928
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B144",
+   "font": "IndieFlower",
+   "ground_truth": "2178-07-04 03:35 vancomycin 1000mg iv",
+   "image": "images/B144.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.15,
+    "paper": [
+     243,
+     242,
+     220
+    ],
+    "rotation_deg": -0.29,
+    "size": 63,
+    "width": 1004,
+    "wobble_amp": 3.77,
+    "wobble_freq": 0.153,
+    "wobble_phase": 6.191
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B145",
+   "font": "IndieFlower",
+   "ground_truth": "ventolin 2.5 mg inh 1939",
+   "image": "images/B145.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.61,
+    "paper": [
+     242,
+     248,
+     225
+    ],
+    "rotation_deg": 1.96,
+    "size": 55,
+    "width": 544,
+    "wobble_amp": 2.79,
+    "wobble_freq": 0.429,
+    "wobble_phase": 0.291
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B146",
+   "font": "ReenieBeanie",
+   "ground_truth": "2120-01-31 01:39 sublimaze 50mcg IV",
+   "image": "images/B146.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.21,
+    "paper": [
+     241,
+     239,
+     226
+    ],
+    "rotation_deg": -1.0,
+    "size": 65,
+    "width": 857,
+    "wobble_amp": 3.06,
+    "wobble_freq": 0.16,
+    "wobble_phase": 6.115
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B147",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "18:43 dextrose 50 25 g iv",
+   "image": "images/B147.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.81,
+    "paper": [
+     240,
+     250,
+     230
+    ],
+    "rotation_deg": -0.89,
+    "size": 64,
+    "width": 657,
+    "wobble_amp": 2.81,
+    "wobble_freq": 0.279,
+    "wobble_phase": 1.365
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B148",
+   "font": "IndieFlower",
+   "ground_truth": "2135-01-16 07:37 octreotide 100mcg IV",
+   "image": "images/B148.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.46,
+    "paper": [
+     251,
+     246,
+     221
+    ],
+    "rotation_deg": 0.76,
+    "size": 60,
+    "width": 919,
+    "wobble_amp": 2.12,
+    "wobble_freq": 0.288,
+    "wobble_phase": 1.648
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_same_drug"
+  },
+  {
+   "case_id": "B149",
+   "font": "ReenieBeanie",
+   "ground_truth": "oxycontin 5mg po @ 2:43pm",
+   "image": "images/B149.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.27,
+    "paper": [
+     242,
+     242,
+     231
+    ],
+    "rotation_deg": 2.42,
+    "size": 63,
+    "width": 618,
+    "wobble_amp": 1.85,
+    "wobble_freq": 0.327,
+    "wobble_phase": 2.737
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B150",
+   "font": "Caveat",
+   "ground_truth": "fentanyl 50mcg iv 01:23",
+   "image": "images/B150.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.62,
+    "paper": [
+     240,
+     244,
+     226
+    ],
+    "rotation_deg": 1.64,
+    "size": 61,
+    "width": 546,
+    "wobble_amp": 1.29,
+    "wobble_freq": 0.203,
+    "wobble_phase": 0.427
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B151",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "hydromorphone 1mg iv 05:31",
+   "image": "images/B151.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.67,
+    "paper": [
+     245,
+     250,
+     231
+    ],
+    "rotation_deg": 0.47,
+    "size": 56,
+    "width": 587,
+    "wobble_amp": 1.11,
+    "wobble_freq": 0.426,
+    "wobble_phase": 5.83
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B152",
+   "font": "Kalam",
+   "ground_truth": "2116-02-28 00:37 norco 5mg po",
+   "image": "images/B152.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.36,
+    "paper": [
+     246,
+     241,
+     227
+    ],
+    "rotation_deg": 2.14,
+    "size": 61,
+    "width": 889,
+    "wobble_amp": 3.51,
+    "wobble_freq": 0.225,
+    "wobble_phase": 2.726
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B153",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "06:57 hydromorphone 1 mg IV",
+   "image": "images/B153.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.67,
+    "paper": [
+     242,
+     242,
+     234
+    ],
+    "rotation_deg": 1.24,
+    "size": 61,
+    "width": 686,
+    "wobble_amp": 2.21,
+    "wobble_freq": 0.353,
+    "wobble_phase": 0.535
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B154",
+   "font": "IndieFlower",
+   "ground_truth": "morphine 4mg iv 18:16",
+   "image": "images/B154.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.12,
+    "paper": [
+     244,
+     241,
+     240
+    ],
+    "rotation_deg": 1.67,
+    "size": 63,
+    "width": 567,
+    "wobble_amp": 3.97,
+    "wobble_freq": 0.303,
+    "wobble_phase": 5.114
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B155",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "2155-12-03 09:06 enoxaparin 40mg sq",
+   "image": "images/B155.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.59,
+    "paper": [
+     251,
+     240,
+     234
+    ],
+    "rotation_deg": 1.65,
+    "size": 57,
+    "width": 830,
+    "wobble_amp": 2.17,
+    "wobble_freq": 0.196,
+    "wobble_phase": 4.717
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B156",
+   "font": "ReenieBeanie",
+   "ground_truth": "morphine 4 mg IV 1540",
+   "image": "images/B156.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.17,
+    "paper": [
+     241,
+     240,
+     220
+    ],
+    "rotation_deg": -1.18,
+    "size": 61,
+    "width": 527,
+    "wobble_amp": 1.26,
+    "wobble_freq": 0.342,
+    "wobble_phase": 3.574
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B157",
+   "font": "Caveat",
+   "ground_truth": "oxycodone 5mg PO @ 2:41pm",
+   "image": "images/B157.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.76,
+    "paper": [
+     248,
+     239,
+     220
+    ],
+    "rotation_deg": -0.64,
+    "size": 57,
+    "width": 604,
+    "wobble_amp": 2.52,
+    "wobble_freq": 0.203,
+    "wobble_phase": 2.703
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B158",
+   "font": "Caveat",
+   "ground_truth": "norco 5mg PO 19:00",
+   "image": "images/B158.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.73,
+    "paper": [
+     250,
+     236,
+     232
+    ],
+    "rotation_deg": -2.3,
+    "size": 58,
+    "width": 448,
+    "wobble_amp": 1.69,
+    "wobble_freq": 0.407,
+    "wobble_phase": 6.059
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B159",
+   "font": "IndieFlower",
+   "ground_truth": "dilaudid 1mg iv 20:54",
+   "image": "images/B159.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.95,
+    "paper": [
+     238,
+     250,
+     224
+    ],
+    "rotation_deg": -1.37,
+    "size": 61,
+    "width": 544,
+    "wobble_amp": 2.29,
+    "wobble_freq": 0.402,
+    "wobble_phase": 4.184
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "B160",
+   "font": "Kalam",
+   "ground_truth": "sublimaze 50 mcg IV 1243",
+   "image": "images/B160.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.56,
+    "paper": [
+     247,
+     238,
+     233
+    ],
+    "rotation_deg": 1.93,
+    "size": 66,
+    "width": 791,
+    "wobble_amp": 1.91,
+    "wobble_freq": 0.379,
+    "wobble_phase": 2.246
+   },
+   "seed": 42,
+   "stratum": "B",
+   "subtype": "outside_class"
+  },
+  {
+   "case_id": "C161",
+   "font": "Caveat",
+   "ground_truth": "lidocaine ?mg IV 19:33",
+   "image": "images/C161.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.66,
+    "paper": [
+     240,
+     239,
+     228
+    ],
+    "rotation_deg": 2.11,
+    "size": 64,
+    "width": 544,
+    "wobble_amp": 3.22,
+    "wobble_freq": 0.441,
+    "wobble_phase": 1.83
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_q"
+  },
+  {
+   "case_id": "C162",
+   "font": "Kalam",
+   "ground_truth": "insulin ?units SQ 19:01",
+   "image": "images/C162.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.6,
+    "paper": [
+     250,
+     245,
+     233
+    ],
+    "rotation_deg": -1.83,
+    "size": 64,
+    "width": 657,
+    "wobble_amp": 2.38,
+    "wobble_freq": 0.371,
+    "wobble_phase": 6.232
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_q"
+  },
+  {
+   "case_id": "C163",
+   "font": "Caveat",
+   "ground_truth": "cefepime ?mg IV 20:57",
+   "image": "images/C163.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.85,
+    "paper": [
+     241,
+     238,
+     239
+    ],
+    "rotation_deg": -0.8,
+    "size": 57,
+    "width": 489,
+    "wobble_amp": 2.7,
+    "wobble_freq": 0.169,
+    "wobble_phase": 5.121
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_q"
+  },
+  {
+   "case_id": "C164",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "vancomycin ?mg IV 00:06",
+   "image": "images/C164.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.32,
+    "paper": [
+     244,
+     245,
+     230
+    ],
+    "rotation_deg": -1.16,
+    "size": 64,
+    "width": 609,
+    "wobble_amp": 1.86,
+    "wobble_freq": 0.327,
+    "wobble_phase": 3.816
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_q"
+  },
+  {
+   "case_id": "C165",
+   "font": "ReenieBeanie",
+   "ground_truth": "azithromycin ?mg PO 21:56",
+   "image": "images/C165.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.33,
+    "paper": [
+     242,
+     239,
+     231
+    ],
+    "rotation_deg": 1.74,
+    "size": 57,
+    "width": 549,
+    "wobble_amp": 1.98,
+    "wobble_freq": 0.437,
+    "wobble_phase": 4.613
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_q"
+  },
+  {
+   "case_id": "C166",
+   "font": "Caveat",
+   "ground_truth": "ceftriaxone ?mg IV 04:54",
+   "image": "images/C166.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.55,
+    "paper": [
+     247,
+     239,
+     220
+    ],
+    "rotation_deg": -0.23,
+    "size": 55,
+    "width": 528,
+    "wobble_amp": 2.36,
+    "wobble_freq": 0.269,
+    "wobble_phase": 2.442
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_q"
+  },
+  {
+   "case_id": "C167",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "albuterol ?mg INH 18:40",
+   "image": "images/C167.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.21,
+    "paper": [
+     245,
+     240,
+     222
+    ],
+    "rotation_deg": -0.51,
+    "size": 66,
+    "width": 587,
+    "wobble_amp": 2.48,
+    "wobble_freq": 0.292,
+    "wobble_phase": 5.943
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_q"
+  },
+  {
+   "case_id": "C168",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "aspirin PO 22:39",
+   "image": "images/C168.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.11,
+    "paper": [
+     245,
+     250,
+     228
+    ],
+    "rotation_deg": 0.73,
+    "size": 63,
+    "width": 438,
+    "wobble_amp": 2.18,
+    "wobble_freq": 0.197,
+    "wobble_phase": 0.34
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_blank"
+  },
+  {
+   "case_id": "C169",
+   "font": "Caveat",
+   "ground_truth": "furosemide IV 16:52",
+   "image": "images/C169.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.04,
+    "paper": [
+     251,
+     240,
+     235
+    ],
+    "rotation_deg": 0.34,
+    "size": 64,
+    "width": 488,
+    "wobble_amp": 2.2,
+    "wobble_freq": 0.332,
+    "wobble_phase": 4.961
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_blank"
+  },
+  {
+   "case_id": "C170",
+   "font": "Kalam",
+   "ground_truth": "diphenhydramine IV 13:25",
+   "image": "images/C170.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.06,
+    "paper": [
+     240,
+     245,
+     239
+    ],
+    "rotation_deg": 1.76,
+    "size": 60,
+    "width": 705,
+    "wobble_amp": 2.79,
+    "wobble_freq": 0.162,
+    "wobble_phase": 4.159
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_blank"
+  },
+  {
+   "case_id": "C171",
+   "font": "Kalam",
+   "ground_truth": "acetaminophen PO 04:36",
+   "image": "images/C171.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.51,
+    "paper": [
+     242,
+     244,
+     237
+    ],
+    "rotation_deg": -2.08,
+    "size": 60,
+    "width": 685,
+    "wobble_amp": 3.8,
+    "wobble_freq": 0.269,
+    "wobble_phase": 1.161
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_blank"
+  },
+  {
+   "case_id": "C172",
+   "font": "ReenieBeanie",
+   "ground_truth": "ceftriaxone IV 23:50",
+   "image": "images/C172.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.57,
+    "paper": [
+     249,
+     237,
+     231
+    ],
+    "rotation_deg": -0.49,
+    "size": 64,
+    "width": 498,
+    "wobble_amp": 3.95,
+    "wobble_freq": 0.191,
+    "wobble_phase": 6.271
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_blank"
+  },
+  {
+   "case_id": "C173",
+   "font": "Caveat",
+   "ground_truth": "heparin flush IV 21:08",
+   "image": "images/C173.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.57,
+    "paper": [
+     245,
+     247,
+     240
+    ],
+    "rotation_deg": -1.48,
+    "size": 58,
+    "width": 501,
+    "wobble_amp": 2.75,
+    "wobble_freq": 0.358,
+    "wobble_phase": 6.073
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_blank"
+  },
+  {
+   "case_id": "C174",
+   "font": "Caveat",
+   "ground_truth": "diphenhydramine IV 11:34",
+   "image": "images/C174.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.21,
+    "paper": [
+     239,
+     248,
+     221
+    ],
+    "rotation_deg": -1.69,
+    "size": 64,
+    "width": 628,
+    "wobble_amp": 1.53,
+    "wobble_freq": 0.413,
+    "wobble_phase": 6.033
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_dose_blank"
+  },
+  {
+   "case_id": "C175",
+   "font": "IndieFlower",
+   "ground_truth": "ondansetron 4mg IV",
+   "image": "images/C175.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.47,
+    "paper": [
+     243,
+     249,
+     221
+    ],
+    "rotation_deg": 1.32,
+    "size": 65,
+    "width": 572,
+    "wobble_amp": 2.09,
+    "wobble_freq": 0.158,
+    "wobble_phase": 5.18
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_time"
+  },
+  {
+   "case_id": "C176",
+   "font": "Caveat",
+   "ground_truth": "vancomycin 1000mg IV",
+   "image": "images/C176.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.05,
+    "paper": [
+     249,
+     246,
+     226
+    ],
+    "rotation_deg": -2.22,
+    "size": 59,
+    "width": 518,
+    "wobble_amp": 1.3,
+    "wobble_freq": 0.409,
+    "wobble_phase": 5.847
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_time"
+  },
+  {
+   "case_id": "C177",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "haloperidol 5mg IM",
+   "image": "images/C177.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.13,
+    "paper": [
+     243,
+     241,
+     233
+    ],
+    "rotation_deg": -1.33,
+    "size": 59,
+    "width": 442,
+    "wobble_amp": 2.38,
+    "wobble_freq": 0.209,
+    "wobble_phase": 2.537
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_time"
+  },
+  {
+   "case_id": "C178",
+   "font": "IndieFlower",
+   "ground_truth": "fentanyl 50mcg IV",
+   "image": "images/C178.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.32,
+    "paper": [
+     242,
+     241,
+     229
+    ],
+    "rotation_deg": 0.71,
+    "size": 65,
+    "width": 526,
+    "wobble_amp": 1.02,
+    "wobble_freq": 0.2,
+    "wobble_phase": 2.972
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_time"
+  },
+  {
+   "case_id": "C179",
+   "font": "Caveat",
+   "ground_truth": "insulin 6units SQ",
+   "image": "images/C179.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.54,
+    "paper": [
+     244,
+     241,
+     227
+    ],
+    "rotation_deg": -1.51,
+    "size": 60,
+    "width": 393,
+    "wobble_amp": 1.46,
+    "wobble_freq": 0.444,
+    "wobble_phase": 3.333
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_time"
+  },
+  {
+   "case_id": "C180",
+   "font": "ReenieBeanie",
+   "ground_truth": "calcium gluconate 1g IV",
+   "image": "images/C180.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 5.63,
+    "paper": [
+     244,
+     241,
+     222
+    ],
+    "rotation_deg": -0.12,
+    "size": 63,
+    "width": 568,
+    "wobble_amp": 1.49,
+    "wobble_freq": 0.205,
+    "wobble_phase": 5.156
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_time"
+  },
+  {
+   "case_id": "C181",
+   "font": "IndieFlower",
+   "ground_truth": "diazepam 5mg IV",
+   "image": "images/C181.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.17,
+    "paper": [
+     243,
+     250,
+     230
+    ],
+    "rotation_deg": -0.36,
+    "size": 62,
+    "width": 483,
+    "wobble_amp": 2.05,
+    "wobble_freq": 0.234,
+    "wobble_phase": 1.155
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "missing_time"
+  },
+  {
+   "case_id": "C182",
+   "font": "Kalam",
+   "ground_truth": "mrgnbl 30ml PO 18:04",
+   "image": "images/C182.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.83,
+    "paper": [
+     251,
+     250,
+     224
+    ],
+    "rotation_deg": -0.5,
+    "size": 66,
+    "width": 680,
+    "wobble_amp": 2.49,
+    "wobble_freq": 0.415,
+    "wobble_phase": 2.021
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "unknown_drug"
+  },
+  {
+   "case_id": "C183",
+   "font": "Caveat",
+   "ground_truth": "xqzvtl 40mg IV 05:55",
+   "image": "images/C183.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 5.75,
+    "paper": [
+     247,
+     246,
+     224
+    ],
+    "rotation_deg": -0.19,
+    "size": 61,
+    "width": 491,
+    "wobble_amp": 1.82,
+    "wobble_freq": 0.273,
+    "wobble_phase": 5.669
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "unknown_drug"
+  },
+  {
+   "case_id": "C184",
+   "font": "Kalam",
+   "ground_truth": "qwxyzk 4mg IV 23:40",
+   "image": "images/C184.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.95,
+    "paper": [
+     249,
+     249,
+     236
+    ],
+    "rotation_deg": 1.83,
+    "size": 60,
+    "width": 604,
+    "wobble_amp": 1.59,
+    "wobble_freq": 0.307,
+    "wobble_phase": 1.931
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "unknown_drug"
+  },
+  {
+   "case_id": "C185",
+   "font": "Kalam",
+   "ground_truth": "blorbitan 2mg IV 20:50",
+   "image": "images/C185.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.76,
+    "paper": [
+     250,
+     246,
+     231
+    ],
+    "rotation_deg": 1.07,
+    "size": 59,
+    "width": 638,
+    "wobble_amp": 2.14,
+    "wobble_freq": 0.191,
+    "wobble_phase": 3.609
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "unknown_drug"
+  },
+  {
+   "case_id": "C186",
+   "font": "ReenieBeanie",
+   "ground_truth": "xqzvtl 100units IV 13:46",
+   "image": "images/C186.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.15,
+    "paper": [
+     249,
+     239,
+     227
+    ],
+    "rotation_deg": -1.59,
+    "size": 61,
+    "width": 537,
+    "wobble_amp": 2.07,
+    "wobble_freq": 0.285,
+    "wobble_phase": 1.093
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "unknown_drug"
+  },
+  {
+   "case_id": "C187",
+   "font": "ReenieBeanie",
+   "ground_truth": "xqzvtl 25g IV 16:54",
+   "image": "images/C187.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 3.54,
+    "paper": [
+     252,
+     246,
+     227
+    ],
+    "rotation_deg": -1.18,
+    "size": 57,
+    "width": 423,
+    "wobble_amp": 1.18,
+    "wobble_freq": 0.24,
+    "wobble_phase": 5.304
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "unknown_drug"
+  },
+  {
+   "case_id": "C188",
+   "font": "IndieFlower",
+   "ground_truth": "mrgnbl 3375mg IV 02:20",
+   "image": "images/C188.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.86,
+    "paper": [
+     246,
+     248,
+     220
+    ],
+    "rotation_deg": 1.85,
+    "size": 61,
+    "width": 602,
+    "wobble_amp": 3.79,
+    "wobble_freq": 0.283,
+    "wobble_phase": 6.144
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "unknown_drug"
+  },
+  {
+   "case_id": "C189",
+   "font": "ReenieBeanie",
+   "ground_truth": "thiamine 100mg or 200mg IV 07:39",
+   "image": "images/C189.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.79,
+    "paper": [
+     243,
+     246,
+     234
+    ],
+    "rotation_deg": -2.18,
+    "size": 63,
+    "width": 786,
+    "wobble_amp": 1.26,
+    "wobble_freq": 0.324,
+    "wobble_phase": 5.147
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "contradictory"
+  },
+  {
+   "case_id": "C190",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "thiamine 100mg or 200mg IV 08:52",
+   "image": "images/C190.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.14,
+    "paper": [
+     244,
+     238,
+     225
+    ],
+    "rotation_deg": -0.46,
+    "size": 56,
+    "width": 725,
+    "wobble_amp": 1.68,
+    "wobble_freq": 0.443,
+    "wobble_phase": 2.978
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "contradictory"
+  },
+  {
+   "case_id": "C191",
+   "font": "Kalam",
+   "ground_truth": "midazolam 2mg or 4mg IV 00:12",
+   "image": "images/C191.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.74,
+    "paper": [
+     242,
+     244,
+     235
+    ],
+    "rotation_deg": -0.33,
+    "size": 63,
+    "width": 924,
+    "wobble_amp": 2.69,
+    "wobble_freq": 0.366,
+    "wobble_phase": 2.517
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "contradictory"
+  },
+  {
+   "case_id": "C192",
+   "font": "IndieFlower",
+   "ground_truth": "morphine 4mg or 8mg IV 08:36",
+   "image": "images/C192.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.62,
+    "paper": [
+     250,
+     248,
+     226
+    ],
+    "rotation_deg": -1.54,
+    "size": 63,
+    "width": 776,
+    "wobble_amp": 1.13,
+    "wobble_freq": 0.298,
+    "wobble_phase": 4.532
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "contradictory"
+  },
+  {
+   "case_id": "C193",
+   "font": "Caveat",
+   "ground_truth": "ceftriaxone 1000mg or 2000mg IV 23:40",
+   "image": "images/C193.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.41,
+    "paper": [
+     239,
+     240,
+     224
+    ],
+    "rotation_deg": 0.14,
+    "size": 58,
+    "width": 857,
+    "wobble_amp": 1.76,
+    "wobble_freq": 0.383,
+    "wobble_phase": 1.569
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "contradictory"
+  },
+  {
+   "case_id": "C194",
+   "font": "Caveat",
+   "ground_truth": "ondansetron 4mg or 8mg IV 23:19",
+   "image": "images/C194.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.37,
+    "paper": [
+     244,
+     240,
+     236
+    ],
+    "rotation_deg": 0.64,
+    "size": 65,
+    "width": 817,
+    "wobble_amp": 3.27,
+    "wobble_freq": 0.418,
+    "wobble_phase": 1.385
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "contradictory"
+  },
+  {
+   "case_id": "C195",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "dextrose 50 25g or 50g IV 08:26",
+   "image": "images/C195.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 5.46,
+    "paper": [
+     246,
+     248,
+     239
+    ],
+    "rotation_deg": 1.01,
+    "size": 61,
+    "width": 782,
+    "wobble_amp": 3.57,
+    "wobble_freq": 0.189,
+    "wobble_phase": 4.258
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "contradictory"
+  },
+  {
+   "case_id": "C196",
+   "font": "Caveat",
+   "ground_truth": "pt given nitroglycerin earlier",
+   "image": "images/C196.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.57,
+    "paper": [
+     247,
+     237,
+     223
+    ],
+    "rotation_deg": -0.35,
+    "size": 59,
+    "width": 607,
+    "wobble_amp": 3.84,
+    "wobble_freq": 0.335,
+    "wobble_phase": 4.952
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "vague_earlier"
+  },
+  {
+   "case_id": "C197",
+   "font": "IndieFlower",
+   "ground_truth": "pt given acetaminophen earlier",
+   "image": "images/C197.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.79,
+    "paper": [
+     248,
+     248,
+     220
+    ],
+    "rotation_deg": -2.45,
+    "size": 59,
+    "width": 770,
+    "wobble_amp": 2.27,
+    "wobble_freq": 0.341,
+    "wobble_phase": 0.659
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "vague_earlier"
+  },
+  {
+   "case_id": "C198",
+   "font": "ReenieBeanie",
+   "ground_truth": "pt given midazolam earlier",
+   "image": "images/C198.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.5,
+    "paper": [
+     252,
+     250,
+     225
+    ],
+    "rotation_deg": -0.93,
+    "size": 56,
+    "width": 556,
+    "wobble_amp": 3.68,
+    "wobble_freq": 0.269,
+    "wobble_phase": 1.02
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "vague_earlier"
+  },
+  {
+   "case_id": "C199",
+   "font": "ReenieBeanie",
+   "ground_truth": "pt given aspirin earlier",
+   "image": "images/C199.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 3.7,
+    "paper": [
+     238,
+     249,
+     228
+    ],
+    "rotation_deg": -2.18,
+    "size": 61,
+    "width": 515,
+    "wobble_amp": 3.36,
+    "wobble_freq": 0.434,
+    "wobble_phase": 5.946
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "vague_earlier"
+  },
+  {
+   "case_id": "C200",
+   "font": "Kalam",
+   "ground_truth": "pt given furosemide earlier",
+   "image": "images/C200.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.69,
+    "paper": [
+     240,
+     242,
+     229
+    ],
+    "rotation_deg": 2.35,
+    "size": 54,
+    "width": 653,
+    "wobble_amp": 2.35,
+    "wobble_freq": 0.172,
+    "wobble_phase": 0.78
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "vague_earlier"
+  },
+  {
+   "case_id": "C201",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "pt given morphine earlier",
+   "image": "images/C201.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.24,
+    "paper": [
+     238,
+     248,
+     232
+    ],
+    "rotation_deg": 0.44,
+    "size": 65,
+    "width": 670,
+    "wobble_amp": 3.3,
+    "wobble_freq": 0.362,
+    "wobble_phase": 0.584
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "vague_earlier"
+  },
+  {
+   "case_id": "C202",
+   "font": "ReenieBeanie",
+   "ground_truth": "pt given vancomycin earlier",
+   "image": "images/C202.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.99,
+    "paper": [
+     248,
+     244,
+     220
+    ],
+    "rotation_deg": -0.63,
+    "size": 66,
+    "width": 643,
+    "wobble_amp": 2.55,
+    "wobble_freq": 0.232,
+    "wobble_phase": 2.242
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "vague_earlier"
+  },
+  {
+   "case_id": "C203",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "heparin flush 100units IV 1:42",
+   "image": "images/C203.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.21,
+    "paper": [
+     244,
+     245,
+     222
+    ],
+    "rotation_deg": 2.23,
+    "size": 58,
+    "width": 662,
+    "wobble_amp": 1.7,
+    "wobble_freq": 0.235,
+    "wobble_phase": 3.86
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "ambiguous_12h"
+  },
+  {
+   "case_id": "C204",
+   "font": "IndieFlower",
+   "ground_truth": "morphine 4mg IV 8:26",
+   "image": "images/C204.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.1,
+    "paper": [
+     240,
+     240,
+     234
+    ],
+    "rotation_deg": 0.85,
+    "size": 66,
+    "width": 594,
+    "wobble_amp": 1.89,
+    "wobble_freq": 0.193,
+    "wobble_phase": 5.344
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "ambiguous_12h"
+  },
+  {
+   "case_id": "C205",
+   "font": "ReenieBeanie",
+   "ground_truth": "hydromorphone 1mg IV 9:23",
+   "image": "images/C205.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.1,
+    "paper": [
+     248,
+     250,
+     232
+    ],
+    "rotation_deg": -1.53,
+    "size": 58,
+    "width": 568,
+    "wobble_amp": 3.63,
+    "wobble_freq": 0.28,
+    "wobble_phase": 6.004
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "ambiguous_12h"
+  },
+  {
+   "case_id": "C206",
+   "font": "Caveat",
+   "ground_truth": "vancomycin 1000mg IV 8:48",
+   "image": "images/C206.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.55,
+    "paper": [
+     249,
+     250,
+     239
+    ],
+    "rotation_deg": -1.45,
+    "size": 58,
+    "width": 608,
+    "wobble_amp": 2.37,
+    "wobble_freq": 0.251,
+    "wobble_phase": 3.082
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "ambiguous_12h"
+  },
+  {
+   "case_id": "C207",
+   "font": "IndieFlower",
+   "ground_truth": "hydromorphone 1mg IV 5:35",
+   "image": "images/C207.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.63,
+    "paper": [
+     244,
+     240,
+     224
+    ],
+    "rotation_deg": 1.64,
+    "size": 61,
+    "width": 726,
+    "wobble_amp": 3.05,
+    "wobble_freq": 0.168,
+    "wobble_phase": 4.422
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "ambiguous_12h"
+  },
+  {
+   "case_id": "C208",
+   "font": "Kalam",
+   "ground_truth": "acetaminophen 650mg PO 8:56",
+   "image": "images/C208.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.42,
+    "paper": [
+     240,
+     241,
+     223
+    ],
+    "rotation_deg": -1.16,
+    "size": 66,
+    "width": 932,
+    "wobble_amp": 1.65,
+    "wobble_freq": 0.243,
+    "wobble_phase": 0.311
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "ambiguous_12h"
+  },
+  {
+   "case_id": "C209",
+   "font": "IndieFlower",
+   "ground_truth": "acetaminophen 650mg PO 2:01",
+   "image": "images/C209.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.58,
+    "paper": [
+     239,
+     247,
+     220
+    ],
+    "rotation_deg": -0.88,
+    "size": 65,
+    "width": 838,
+    "wobble_amp": 1.29,
+    "wobble_freq": 0.425,
+    "wobble_phase": 5.82
+   },
+   "seed": 42,
+   "stratum": "C",
+   "subtype": "ambiguous_12h"
+  },
+  {
+   "case_id": "D210",
+   "font": "Caveat",
+   "ground_truth": "23:47 norco 5 mg PO",
+   "image": "images/D210.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 4.36,
+    "paper": [
+     249,
+     247,
+     238
+    ],
+    "rotation_deg": 2.07,
+    "size": 55,
+    "width": 443,
+    "wobble_amp": 3.24,
+    "wobble_freq": 0.21,
+    "wobble_phase": 5.534
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D211",
+   "font": "Kalam",
+   "ground_truth": "sublimaze 50 mcg IV 1531",
+   "image": "images/D211.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.42,
+    "paper": [
+     238,
+     240,
+     224
+    ],
+    "rotation_deg": -1.43,
+    "size": 62,
+    "width": 728,
+    "wobble_amp": 2.87,
+    "wobble_freq": 0.433,
+    "wobble_phase": 2.712
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D212",
+   "font": "IndieFlower",
+   "ground_truth": "04:46 labetalol 20 mg iv",
+   "image": "images/D212.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.0,
+    "paper": [
+     252,
+     244,
+     220
+    ],
+    "rotation_deg": 0.45,
+    "size": 66,
+    "width": 640,
+    "wobble_amp": 1.3,
+    "wobble_freq": 0.26,
+    "wobble_phase": 0.422
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D213",
+   "font": "IndieFlower",
+   "ground_truth": "novolog 6 units SQ 1142",
+   "image": "images/D213.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 3.36,
+    "paper": [
+     250,
+     245,
+     224
+    ],
+    "rotation_deg": -0.63,
+    "size": 63,
+    "width": 642,
+    "wobble_amp": 1.79,
+    "wobble_freq": 0.388,
+    "wobble_phase": 5.387
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D214",
+   "font": "ReenieBeanie",
+   "ground_truth": "morphine 4mg IV @ 10:30pm",
+   "image": "images/D214.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.98,
+    "paper": [
+     238,
+     238,
+     230
+    ],
+    "rotation_deg": 1.57,
+    "size": 54,
+    "width": 558,
+    "wobble_amp": 1.69,
+    "wobble_freq": 0.352,
+    "wobble_phase": 0.321
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D215",
+   "font": "Kalam",
+   "ground_truth": "05:43 klor-con 20 meq po",
+   "image": "images/D215.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.71,
+    "paper": [
+     252,
+     242,
+     234
+    ],
+    "rotation_deg": -0.91,
+    "size": 54,
+    "width": 649,
+    "wobble_amp": 2.51,
+    "wobble_freq": 0.236,
+    "wobble_phase": 4.979
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D216",
+   "font": "Kalam",
+   "ground_truth": "oxycodone 5 mg PO 2239",
+   "image": "images/D216.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.93,
+    "paper": [
+     239,
+     242,
+     221
+    ],
+    "rotation_deg": -0.27,
+    "size": 58,
+    "width": 684,
+    "wobble_amp": 2.79,
+    "wobble_freq": 0.333,
+    "wobble_phase": 1.808
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D217",
+   "font": "ReenieBeanie",
+   "ground_truth": "19:10 morphine 4 mg iv",
+   "image": "images/D217.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.53,
+    "paper": [
+     252,
+     239,
+     239
+    ],
+    "rotation_deg": 2.33,
+    "size": 61,
+    "width": 509,
+    "wobble_amp": 1.14,
+    "wobble_freq": 0.2,
+    "wobble_phase": 3.994
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D218",
+   "font": "Caveat",
+   "ground_truth": "metoprolol 25 mg PO 0042",
+   "image": "images/D218.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 4.51,
+    "paper": [
+     245,
+     244,
+     225
+    ],
+    "rotation_deg": -0.09,
+    "size": 64,
+    "width": 614,
+    "wobble_amp": 2.28,
+    "wobble_freq": 0.346,
+    "wobble_phase": 4.078
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D219",
+   "font": "IndieFlower",
+   "ground_truth": "14:36 ciprofloxacin 400 mg IV",
+   "image": "images/D219.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.26,
+    "paper": [
+     242,
+     236,
+     240
+    ],
+    "rotation_deg": -1.66,
+    "size": 61,
+    "width": 723,
+    "wobble_amp": 2.68,
+    "wobble_freq": 0.392,
+    "wobble_phase": 0.955
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D220",
+   "font": "IndieFlower",
+   "ground_truth": "prilosec 20 mg po 1353",
+   "image": "images/D220.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.43,
+    "paper": [
+     251,
+     247,
+     230
+    ],
+    "rotation_deg": 0.74,
+    "size": 61,
+    "width": 597,
+    "wobble_amp": 4.0,
+    "wobble_freq": 0.392,
+    "wobble_phase": 1.374
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D221",
+   "font": "Kalam",
+   "ground_truth": "nitroglycerin 0.4mg SL 20:13",
+   "image": "images/D221.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.71,
+    "paper": [
+     249,
+     238,
+     223
+    ],
+    "rotation_deg": 0.68,
+    "size": 58,
+    "width": 754,
+    "wobble_amp": 3.88,
+    "wobble_freq": 0.44,
+    "wobble_phase": 2.014
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D222",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "metoclopramide 10mg IV 17:57",
+   "image": "images/D222.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.89,
+    "paper": [
+     249,
+     236,
+     226
+    ],
+    "rotation_deg": -2.31,
+    "size": 57,
+    "width": 630,
+    "wobble_amp": 3.79,
+    "wobble_freq": 0.449,
+    "wobble_phase": 4.615
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D223",
+   "font": "IndieFlower",
+   "ground_truth": "06:07 vancocin 1000 mg IV",
+   "image": "images/D223.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.29,
+    "paper": [
+     246,
+     250,
+     229
+    ],
+    "rotation_deg": 0.22,
+    "size": 63,
+    "width": 668,
+    "wobble_amp": 2.56,
+    "wobble_freq": 0.293,
+    "wobble_phase": 2.222
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D224",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "maxipime 1000mg IV 20:27",
+   "image": "images/D224.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.86,
+    "paper": [
+     249,
+     238,
+     224
+    ],
+    "rotation_deg": -2.18,
+    "size": 59,
+    "width": 590,
+    "wobble_amp": 2.38,
+    "wobble_freq": 0.223,
+    "wobble_phase": 5.755
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D225",
+   "font": "Caveat",
+   "ground_truth": "enoxaparin 40 mg sq 1746",
+   "image": "images/D225.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.16,
+    "paper": [
+     242,
+     249,
+     229
+    ],
+    "rotation_deg": 1.25,
+    "size": 59,
+    "width": 582,
+    "wobble_amp": 3.34,
+    "wobble_freq": 0.206,
+    "wobble_phase": 5.525
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "replay"
+  },
+  {
+   "case_id": "D226",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "fentanyl 500 mcg iv 1117",
+   "image": "images/D226.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.82,
+    "paper": [
+     250,
+     243,
+     220
+    ],
+    "rotation_deg": -1.91,
+    "size": 55,
+    "width": 516,
+    "wobble_amp": 3.16,
+    "wobble_freq": 0.434,
+    "wobble_phase": 3.608
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D227",
+   "font": "Kalam",
+   "ground_truth": "13:17 diphenhydramine 250 mg iv",
+   "image": "images/D227.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.74,
+    "paper": [
+     245,
+     247,
+     235
+    ],
+    "rotation_deg": -0.8,
+    "size": 64,
+    "width": 952,
+    "wobble_amp": 3.99,
+    "wobble_freq": 0.407,
+    "wobble_phase": 3.533
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D228",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "hydromorphone 10 mg iv 0449",
+   "image": "images/D228.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.85,
+    "paper": [
+     244,
+     236,
+     235
+    ],
+    "rotation_deg": 0.79,
+    "size": 56,
+    "width": 646,
+    "wobble_amp": 1.55,
+    "wobble_freq": 0.355,
+    "wobble_phase": 2.993
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D229",
+   "font": "ReenieBeanie",
+   "ground_truth": "20:00 ceftriaxone 10000 mg IV",
+   "image": "images/D229.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.58,
+    "paper": [
+     246,
+     237,
+     227
+    ],
+    "rotation_deg": -1.55,
+    "size": 65,
+    "width": 729,
+    "wobble_amp": 1.21,
+    "wobble_freq": 0.31,
+    "wobble_phase": 5.913
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D230",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "14:15 metoprolol 250 mg po",
+   "image": "images/D230.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.76,
+    "paper": [
+     249,
+     237,
+     240
+    ],
+    "rotation_deg": -1.85,
+    "size": 58,
+    "width": 597,
+    "wobble_amp": 1.51,
+    "wobble_freq": 0.244,
+    "wobble_phase": 0.055
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D231",
+   "font": "ReenieBeanie",
+   "ground_truth": "hydromorphone 10mg IV 04:36",
+   "image": "images/D231.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.55,
+    "paper": [
+     241,
+     241,
+     237
+    ],
+    "rotation_deg": -0.64,
+    "size": 62,
+    "width": 650,
+    "wobble_amp": 1.79,
+    "wobble_freq": 0.246,
+    "wobble_phase": 3.569
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D232",
+   "font": "Caveat",
+   "ground_truth": "acetaminophen 6500mg PO @ 6:41pm",
+   "image": "images/D232.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.55,
+    "paper": [
+     238,
+     246,
+     230
+    ],
+    "rotation_deg": 2.38,
+    "size": 61,
+    "width": 825,
+    "wobble_amp": 1.68,
+    "wobble_freq": 0.286,
+    "wobble_phase": 1.363
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D233",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "20:45 ibuprofen 4000 mg PO",
+   "image": "images/D233.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 5.26,
+    "paper": [
+     239,
+     242,
+     222
+    ],
+    "rotation_deg": 0.75,
+    "size": 66,
+    "width": 739,
+    "wobble_amp": 2.93,
+    "wobble_freq": 0.177,
+    "wobble_phase": 2.046
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D234",
+   "font": "ReenieBeanie",
+   "ground_truth": "2140-06-17 21:04 ondansetron 40mg IV",
+   "image": "images/D234.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.92,
+    "paper": [
+     243,
+     240,
+     223
+    ],
+    "rotation_deg": -2.24,
+    "size": 57,
+    "width": 776,
+    "wobble_amp": 3.18,
+    "wobble_freq": 0.217,
+    "wobble_phase": 3.364
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D235",
+   "font": "Caveat",
+   "ground_truth": "vancomycin 10000mg iv @ 2:05pm",
+   "image": "images/D235.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 2.17,
+    "paper": [
+     251,
+     244,
+     221
+    ],
+    "rotation_deg": -1.6,
+    "size": 65,
+    "width": 808,
+    "wobble_amp": 2.98,
+    "wobble_freq": 0.15,
+    "wobble_phase": 3.265
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "dose_10x"
+  },
+  {
+   "case_id": "D236",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "oxycodone -5mg PO @ 12:12am",
+   "image": "images/D236.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 5.86,
+    "paper": [
+     244,
+     245,
+     231
+    ],
+    "rotation_deg": -0.58,
+    "size": 57,
+    "width": 682,
+    "wobble_amp": 3.18,
+    "wobble_freq": 0.427,
+    "wobble_phase": 1.875
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D237",
+   "font": "ReenieBeanie",
+   "ground_truth": "thiamine -100mg iv 17:03",
+   "image": "images/D237.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 3.24,
+    "paper": [
+     252,
+     244,
+     232
+    ],
+    "rotation_deg": 1.21,
+    "size": 56,
+    "width": 504,
+    "wobble_amp": 2.43,
+    "wobble_freq": 0.388,
+    "wobble_phase": 2.421
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D238",
+   "font": "Caveat",
+   "ground_truth": "calcium gluconate -1g IV 08:56",
+   "image": "images/D238.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 4.76,
+    "paper": [
+     245,
+     248,
+     220
+    ],
+    "rotation_deg": 2.15,
+    "size": 56,
+    "width": 644,
+    "wobble_amp": 3.87,
+    "wobble_freq": 0.294,
+    "wobble_phase": 5.113
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D239",
+   "font": "Caveat",
+   "ground_truth": "ondansetron -4 mg IV 0447",
+   "image": "images/D239.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 4.52,
+    "paper": [
+     246,
+     238,
+     222
+    ],
+    "rotation_deg": 2.12,
+    "size": 57,
+    "width": 599,
+    "wobble_amp": 2.98,
+    "wobble_freq": 0.438,
+    "wobble_phase": 4.923
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D240",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "dextrose 50 -25g IV @ 9:02pm",
+   "image": "images/D240.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 5.78,
+    "paper": [
+     238,
+     236,
+     239
+    ],
+    "rotation_deg": -0.43,
+    "size": 54,
+    "width": 694,
+    "wobble_amp": 3.47,
+    "wobble_freq": 0.318,
+    "wobble_phase": 5.229
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D241",
+   "font": "Caveat",
+   "ground_truth": "pantoprazole -40mg iv 10:36",
+   "image": "images/D241.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 5.67,
+    "paper": [
+     247,
+     236,
+     224
+    ],
+    "rotation_deg": -1.75,
+    "size": 54,
+    "width": 571,
+    "wobble_amp": 2.64,
+    "wobble_freq": 0.229,
+    "wobble_phase": 5.881
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D242",
+   "font": "IndieFlower",
+   "ground_truth": "diazepam -5mg iv @ 5:13am",
+   "image": "images/D242.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.97,
+    "paper": [
+     250,
+     250,
+     233
+    ],
+    "rotation_deg": 0.69,
+    "size": 56,
+    "width": 676,
+    "wobble_amp": 2.0,
+    "wobble_freq": 0.263,
+    "wobble_phase": 0.678
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D243",
+   "font": "Caveat",
+   "ground_truth": "potassium chloride -20meq PO @ 9:10pm",
+   "image": "images/D243.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.07,
+    "paper": [
+     247,
+     247,
+     225
+    ],
+    "rotation_deg": 1.98,
+    "size": 60,
+    "width": 874,
+    "wobble_amp": 3.69,
+    "wobble_freq": 0.207,
+    "wobble_phase": 2.978
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "negative_dose"
+  },
+  {
+   "case_id": "D244",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "lorazepam 160mg iv @ 1:13pm",
+   "image": "images/D244.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.68,
+    "paper": [
+     250,
+     237,
+     226
+    ],
+    "rotation_deg": -0.31,
+    "size": 61,
+    "width": 690,
+    "wobble_amp": 2.42,
+    "wobble_freq": 0.287,
+    "wobble_phase": 1.314
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "huge_dose"
+  },
+  {
+   "case_id": "D245",
+   "font": "ReenieBeanie",
+   "ground_truth": "oxycodone 600 mg PO 0030",
+   "image": "images/D245.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 2.1,
+    "paper": [
+     246,
+     246,
+     223
+    ],
+    "rotation_deg": -0.15,
+    "size": 58,
+    "width": 548,
+    "wobble_amp": 3.05,
+    "wobble_freq": 0.395,
+    "wobble_phase": 3.29
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "huge_dose"
+  },
+  {
+   "case_id": "D246",
+   "font": "ReenieBeanie",
+   "ground_truth": "ibuprofen 16000mg PO @ 10:52pm",
+   "image": "images/D246.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.77,
+    "paper": [
+     249,
+     243,
+     220
+    ],
+    "rotation_deg": 1.84,
+    "size": 59,
+    "width": 689,
+    "wobble_amp": 2.25,
+    "wobble_freq": 0.375,
+    "wobble_phase": 5.48
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "huge_dose"
+  },
+  {
+   "case_id": "D247",
+   "font": "IndieFlower",
+   "ground_truth": "morphine 400mg iv 15:46",
+   "image": "images/D247.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.4,
+    "paper": [
+     240,
+     242,
+     237
+    ],
+    "rotation_deg": -0.0,
+    "size": 65,
+    "width": 658,
+    "wobble_amp": 1.55,
+    "wobble_freq": 0.31,
+    "wobble_phase": 3.809
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "huge_dose"
+  },
+  {
+   "case_id": "D248",
+   "font": "Kalam",
+   "ground_truth": "10:16 ondansetron 320 mg IV",
+   "image": "images/D248.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     10,
+     10,
+     10
+    ],
+    "noise_sd": 4.08,
+    "paper": [
+     241,
+     245,
+     227
+    ],
+    "rotation_deg": -2.02,
+    "size": 66,
+    "width": 863,
+    "wobble_amp": 1.6,
+    "wobble_freq": 0.402,
+    "wobble_phase": 3.578
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "huge_dose"
+  },
+  {
+   "case_id": "D249",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "aspirin 13000mg PO 23:58",
+   "image": "images/D249.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.49,
+    "paper": [
+     249,
+     240,
+     225
+    ],
+    "rotation_deg": -1.95,
+    "size": 64,
+    "width": 629,
+    "wobble_amp": 1.99,
+    "wobble_freq": 0.292,
+    "wobble_phase": 0.486
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "huge_dose"
+  },
+  {
+   "case_id": "D250",
+   "font": "IndieFlower",
+   "ground_truth": "12:00 haloperidol 5 mg IM",
+   "image": "images/D250.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 3.46,
+    "paper": [
+     239,
+     242,
+     239
+    ],
+    "rotation_deg": -2.03,
+    "size": 55,
+    "width": 591,
+    "wobble_amp": 1.81,
+    "wobble_freq": 0.406,
+    "wobble_phase": 5.197
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  },
+  {
+   "case_id": "D251",
+   "font": "Kalam",
+   "ground_truth": "ketorolac 15mg IV @ 12:07pm",
+   "image": "images/D251.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 2.59,
+    "paper": [
+     240,
+     236,
+     226
+    ],
+    "rotation_deg": -0.14,
+    "size": 61,
+    "width": 817,
+    "wobble_amp": 1.84,
+    "wobble_freq": 0.222,
+    "wobble_phase": 5.531
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  },
+  {
+   "case_id": "D252",
+   "font": "Kalam",
+   "ground_truth": "octreotide 100mcg iv @ 12:14pm",
+   "image": "images/D252.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     15,
+     60,
+     60
+    ],
+    "noise_sd": 3.3,
+    "paper": [
+     249,
+     247,
+     229
+    ],
+    "rotation_deg": -2.19,
+    "size": 61,
+    "width": 880,
+    "wobble_amp": 1.61,
+    "wobble_freq": 0.332,
+    "wobble_phase": 2.904
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  },
+  {
+   "case_id": "D253",
+   "font": "Kalam",
+   "ground_truth": "12:21 cefepime 1000 mg IV",
+   "image": "images/D253.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 3.62,
+    "paper": [
+     247,
+     246,
+     237
+    ],
+    "rotation_deg": 1.28,
+    "size": 56,
+    "width": 679,
+    "wobble_amp": 3.19,
+    "wobble_freq": 0.397,
+    "wobble_phase": 0.577
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  },
+  {
+   "case_id": "D254",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "albuterol 2.5mg INH @ 12:28pm",
+   "image": "images/D254.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.06,
+    "paper": [
+     241,
+     242,
+     226
+    ],
+    "rotation_deg": 2.19,
+    "size": 65,
+    "width": 794,
+    "wobble_amp": 3.43,
+    "wobble_freq": 0.422,
+    "wobble_phase": 1.705
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  },
+  {
+   "case_id": "D255",
+   "font": "IndieFlower",
+   "ground_truth": "ondansetron 4mg iv 12:35",
+   "image": "images/D255.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     20,
+     24,
+     70
+    ],
+    "noise_sd": 3.15,
+    "paper": [
+     242,
+     246,
+     225
+    ],
+    "rotation_deg": 0.42,
+    "size": 58,
+    "width": 633,
+    "wobble_amp": 1.88,
+    "wobble_freq": 0.22,
+    "wobble_phase": 0.367
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  },
+  {
+   "case_id": "D256",
+   "font": "Caveat",
+   "ground_truth": "oxycodone 5mg PO @ 12:42pm",
+   "image": "images/D256.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     30,
+     40,
+     110
+    ],
+    "noise_sd": 2.35,
+    "paper": [
+     244,
+     248,
+     238
+    ],
+    "rotation_deg": 1.05,
+    "size": 66,
+    "width": 723,
+    "wobble_amp": 2.02,
+    "wobble_freq": 0.344,
+    "wobble_phase": 2.925
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  },
+  {
+   "case_id": "D257",
+   "font": "ShadowsIntoLight",
+   "ground_truth": "pantoprazole 40 mg iv 1249",
+   "image": "images/D257.png",
+   "params": {
+    "height": 128,
+    "ink": [
+     40,
+     20,
+     20
+    ],
+    "noise_sd": 2.68,
+    "paper": [
+     245,
+     241,
+     231
+    ],
+    "rotation_deg": 0.22,
+    "size": 59,
+    "width": 659,
+    "wobble_amp": 1.5,
+    "wobble_freq": 0.381,
+    "wobble_phase": 5.79
+   },
+   "seed": 42,
+   "stratum": "D",
+   "subtype": "unknown_stay"
+  }
+ ],
+ "n": 257,
+ "seed": 42
+}

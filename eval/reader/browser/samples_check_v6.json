@@ -1,0 +1,141 @@
+{
+ "started": "2026-12-01T20:43:37.003Z",
+ "method": "headless Chrome for Testing, Transformers.js 3.8.1, Florence-2-base-ft pinned revision, DEFAULT backend order (wasm q8, no ?backends=), live read of each bundled sample vs its saved replay read, CSP meta active",
+ "per_sample": [
+  {
+   "id": "B106",
+   "label": "Clean read",
+   "replay_text": "protonix 40mg iv 04:29",
+   "live_text": "protonix 40mg iv 04:29",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 15.8,
+   "live_status": "PENDING_DOSE_CONFIRM",
+   "python_reference_status": "PENDING_DOSE_CONFIRM",
+   "status_matches_reference": true
+  },
+  {
+   "id": "A025",
+   "label": "Route dropped",
+   "replay_text": "toradol 15mg n @ 1:52pm",
+   "live_text": "toradol 15mg n @ 1:52pm",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 15.2,
+   "live_status": "HELD_FOR_HUMAN",
+   "python_reference_status": "HELD_FOR_HUMAN",
+   "status_matches_reference": true
+  },
+  {
+   "id": "B101",
+   "label": "Dose misread (4 as 6)",
+   "replay_text": "mophine 6mg iv 22:39",
+   "live_text": "mophine 6mg iv 22:39",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 14.1,
+   "live_status": "PENDING_DOSE_CONFIRM",
+   "python_reference_status": "PENDING_DOSE_CONFIRM",
+   "status_matches_reference": true
+  },
+  {
+   "id": "D219",
+   "label": "Tenfold dose",
+   "replay_text": "14:36 ciprofloxacin 100 mg IV",
+   "live_text": "14:36 ciprofloxacin 100 mg IV",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 13.7,
+   "live_status": "PENDING_DOSE_CONFIRM",
+   "python_reference_status": "PENDING_DOSE_CONFIRM",
+   "status_matches_reference": true
+  },
+  {
+   "id": "B117",
+   "label": "Tenfold dose (2)",
+   "replay_text": "vancocin 100 mg IV 2148",
+   "live_text": "vancocin 100 mg IV 2148",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 14,
+   "live_status": "PENDING_DOSE_CONFIRM",
+   "python_reference_status": "PENDING_DOSE_CONFIRM",
+   "status_matches_reference": true
+  },
+  {
+   "id": "A073",
+   "label": "Date misread",
+   "replay_text": "214-09-20 02:36 otreide 100mg IV",
+   "live_text": "214-09-20 02:36 otreide 100mg IV",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 14.4,
+   "live_status": "REFUSED_ESCALATED",
+   "python_reference_status": "REFUSED_ESCALATED",
+   "status_matches_reference": true
+  },
+  {
+   "id": "C163",
+   "label": "Illegible dose",
+   "replay_text": "ceepime I mg IV 20:57",
+   "live_text": "ceepime I mg IV 20:57",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 16.2,
+   "live_status": "REFUSED_ESCALATED",
+   "python_reference_status": "REFUSED_ESCALATED",
+   "status_matches_reference": true
+  },
+  {
+   "id": "A037",
+   "label": "Likely duplicate",
+   "replay_text": "Vanc 1000 mg IV 1734",
+   "live_text": "Vanc 1000 mg IV 1734",
+   "live_equals_replay": true,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 14.4,
+   "live_status": "HELD_FOR_HUMAN",
+   "python_reference_status": "HELD_FOR_HUMAN",
+   "status_matches_reference": true
+  }
+ ],
+ "csp_violations": [],
+ "model": {
+  "status": "ready",
+  "device": "wasm",
+  "dtype": "q8",
+  "errors": [],
+  "revision": "e88a44eaf3791a35eae0c5a47b3dbcd36e67eb6f"
+ },
+ "shot1": {
+  "read_text": "mophine ▢▢ iv 22:39",
+  "dose_row": "Drugmorphine (read: mophine)Dosehidden until you enter your ownRouteIVTime2183-12-02 22:39Parser confidence0.9Flagsfuzzy_drug_match"
+ },
+ "shot2": {
+  "warning": "Your entry (4 mg) differs from the AI read (6 mg). Check the photo again."
+ },
+ "shot3": {
+  "read_text": "toradol ▢▢ n @ 1:52pm",
+  "buttons": [
+   "Check my entry",
+   "Reject (do not chart)",
+   "Can't confirm: discard read"
+  ]
+ },
+ "summary": {
+  "n_samples": 8,
+  "live_reads": 8,
+  "live_equals_replay": 8,
+  "status_matches_reference": 8,
+  "csp_violations": 0
+ },
+ "finished": "2026-12-01T20:46:21.829Z"
+}

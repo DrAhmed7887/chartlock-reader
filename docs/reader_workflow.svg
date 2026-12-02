@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="ChartLock Reader workflow: one handwritten note read by AI, checked by reader rules, dose confirmed blind by a nurse">
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap');</style>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker></defs>
+<rect width="1600" height="900" fill="#f8fafc"/>
+<text x="40" y="72" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#0f172a" text-anchor="start">ChartLock Reader: AI reads, nurse confirms</text>
+<text x="40" y="112" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#475569" text-anchor="start">Synthetic note B117 on a real MIMIC-IV-ED Demo stay</text>
+<rect x="40" y="140" width="1520" height="70" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="64" y="188" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#475569" text-anchor="start">Photo:</text>
+<text x="164" y="192" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="34" font-weight="500" fill="#0f172a" text-anchor="start">vancocin 1000 mg IV 2148</text>
+<rect x="40" y="260" width="342" height="302" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="64" y="314" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1d4ed8" text-anchor="start">AI reader</text>
+<text x="64" y="350" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#475569" text-anchor="start">web/reader.js</text>
+<text x="64" y="382" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#475569" text-anchor="start">Florence-2 (browser)</text>
+<text x="64" y="420" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#0f172a" text-anchor="start">AI read: 100 mg</text>
+<text x="64" y="456" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#b91c1c" text-anchor="start">photo says: 1000 mg</text>
+<line x1="386" y1="411" x2="426" y2="411" stroke="#1d4ed8" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="432" y="260" width="342" height="302" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="456" y="314" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1d4ed8" text-anchor="start">Shard 1 + 2</text>
+<text x="456" y="350" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#475569" text-anchor="start">shard1_extract.py</text>
+<text x="456" y="382" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#475569" text-anchor="start">+ shard2_reconcile.py</text>
+<text x="456" y="420" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#0f172a" text-anchor="start">Parse, then check the</text>
+<text x="456" y="456" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#0f172a" text-anchor="start">pre-outage record:</text>
+<text x="456" y="492" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#b45309" text-anchor="start">clean, would auto-sync</text>
+<line x1="778" y1="411" x2="818" y2="411" stroke="#1d4ed8" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="824" y="260" width="342" height="302" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="848" y="314" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1d4ed8" text-anchor="start">Reader rules</text>
+<text x="848" y="350" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#475569" text-anchor="start">reader_rules.py</text>
+<text x="848" y="388" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#047857" text-anchor="start">RD1 route: ok</text>
+<text x="848" y="424" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#047857" text-anchor="start">RD2 time: ok</text>
+<text x="848" y="460" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#6d28d9" text-anchor="start">RD5: dose confirm</text>
+<line x1="1170" y1="411" x2="1210" y2="411" stroke="#1d4ed8" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="1216" y="260" width="342" height="302" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="1240" y="314" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1d4ed8" text-anchor="start">Nurse, blind</text>
+<text x="1240" y="350" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#475569" text-anchor="start">web/blind_entry.js</text>
+<text x="1240" y="388" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#0f172a" text-anchor="start">AI dose hidden</text>
+<text x="1240" y="424" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#0f172a" text-anchor="start">nurse types from photo</text>
+<text x="1240" y="460" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#b91c1c" text-anchor="start">mismatch: check again</text>
+<line x1="1387" y1="566" x2="1387" y2="596" stroke="#1d4ed8" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="40" y="602" width="1520" height="96" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="64" y="642" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#1d4ed8" text-anchor="start">SHA-256 audit log</text>
+<text x="64" y="678" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#0f172a" text-anchor="start">image SHA-256, the AI read and the nurse's entry, rules fired: 257 of 257 chains verify</text>
+<text x="40" y="864" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#475569" text-anchor="start">Research prototype · rules signed 1 Dec 2026 · not validated</text>
+</svg>

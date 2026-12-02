@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChartLock</title>
+  <!-- Hosts below are the ones a live read actually used (checked in headless Chrome, eval/reader/browser/net_hosts_probe.mjs): jsDelivr for
+       Transformers.js and onnxruntime-web, huggingface.co and its CDN (*.hf.co) for the pinned model weights, Google Fonts for type only. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co; worker-src 'self' blob: https://cdn.jsdelivr.net; img-src 'self' blob: data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="ChartLock research prototype: reconcile paper MAR entries after an EHR outage without silent duplicates.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231d4ed8'/><text x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='15' font-weight='700' fill='white'>CL</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="wordmark">ChartLock</span>
+      <p class="notice">Research prototype · MIMIC-IV-ED Demo v2.2 (ODbL-1.0) · Physician-reviewed prototype rules (physician_reviewed_prototype)</p>
+      <div class="tabs" role="tablist" aria-label="Views">
+        <button class="tab" role="tab" id="tab-btn-er" aria-controls="panel-er" aria-selected="true">ER Workstation (With vs Without)</button>
+        <button class="tab" role="tab" id="tab-btn-reader" aria-controls="panel-reader" aria-selected="false" tabindex="-1">Read a Paper Note</button>
+        <button class="tab" role="tab" id="tab-btn-sandbox" aria-controls="panel-sandbox" aria-selected="false" tabindex="-1">Outage Sandbox</button>
+        <button class="tab" role="tab" id="tab-btn-evidence" aria-controls="panel-evidence" aria-selected="false" tabindex="-1">Benchmark &amp; Evidence</button>
+        <button class="tab" role="tab" id="tab-btn-map" aria-controls="panel-map" aria-selected="false" tabindex="-1">Decision Map &amp; Audit</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <noscript><p class="error-box">This workspace runs entirely in your browser and needs JavaScript.</p></noscript>
+    <p id="load-error" class="error-box" hidden>Data bundle not found. Run <code>python3 scripts/export_web_bundle.py</code> and reload.</p>
+
+    <section class="summary" aria-label="Summary">
+      <div class="summary-copy">
+        <h1>Paper MAR re-entry after an EHR outage</h1>
+        <p><strong>Buyer:</strong> hospital patient-safety and clinical IT leads who own downtime procedures.
+          <strong>Stake:</strong> when the EHR returns, paper entries are keyed in by hand. A repeated high-alert dose or a guessed illegible note can reach a patient.
+          ChartLock holds likely duplicates, refuses ambiguous notes, and puts a named human, a reason and an undo behind every override.</p>
+      </div>
+      <div class="summary-right">
+        <dl class="strip" id="strip" aria-label="Head-to-head benchmark, seed 42"></dl>
+        <p class="strip-note" id="strip-note" hidden></p>
+      </div>
+    </section>
+
+    <!-- ER Workstation (With vs Without) -->
+    <section id="panel-er" role="tabpanel" aria-labelledby="tab-btn-er" class="er-workstation">
+      <section class="card er-topbar" aria-labelledby="h-er-bed">
+        <div class="er-bed-row">
+          <div class="er-bed-select">
+            <h2 id="h-er-bed">ER bedside eMAR workstation</h2>
+            <label class="field" for="er-stay-select">ED bay and MIMIC-IV-ED Demo patient stay</label>
+            <select id="er-stay-select"></select>
+          </div>
+          <div class="er-telemetry">
+            <div class="status" role="status" aria-live="polite">
+              <span class="dot" id="er-conn-dot"></span>
+              <span id="er-conn-label">CONNECTED: HL7/FHIR eMAR Sync OK</span>
+            </div>
+            <p class="meta" id="er-transport-label">Checking backend connection...</p>
+          </div>
+        </div>
+
+        <div class="er-story-bar" aria-label="ER shift walkthrough">
+          <div class="er-steps" role="group" aria-label="Shift steps">
+            <button class="btn step-btn active" id="er-step-1" type="button">1. Normal ER Shift</button>
+            <button class="btn step-btn" id="er-step-2" type="button">2. Connection Drops</button>
+            <button class="btn step-btn" id="er-step-3" type="button">3. Nurse Paper Charting</button>
+            <button class="btn step-btn" id="er-step-4" type="button">4. Reconnect: Without vs With ChartLock</button>
+            <button class="btn step-btn" id="er-step-5" type="button">5. Nurse Action &amp; Undo</button>
+          </div>
+          <div class="actions tight">
+            <button class="btn primary" id="er-autoplay-btn" type="button">Auto-Play Shift Story</button>
+            <button class="btn" id="er-reset-btn" type="button">Reset Shift</button>
+          </div>
+        </div>
+        <p class="meta" id="er-story-caption" role="status"></p>
+      </section>
+
+      <div class="er-prep-grid">
+        <section class="card" aria-labelledby="h-er-emar">
+          <div class="card-head">
+            <h2 id="h-er-emar">Bedside eMAR timeline (pre-outage record)</h2>
+            <span class="meta" id="er-stay-meta"></span>
+          </div>
+          <div class="error-box" id="er-outage-banner" role="status" hidden>
+            EHR connection lost. Auto-charting locked. Nurses chart on paper until reconnect.
+          </div>
+          <div class="scroll">
+            <table class="data">
+              <thead><tr><th scope="col">charttime</th><th scope="col">medication</th><th scope="col">canonical</th><th scope="col">class</th><th scope="col">ISMP tier</th></tr></thead>
+              <tbody id="er-emar-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="h-er-paper">
+          <div class="card-head">
+            <h2 id="h-er-paper">Paper downtime MAR sheet</h2>
+            <span class="meta">Edit, add unseen notes, then reconnect</span>
+          </div>
+          <ul class="paper-list" id="er-paper-list"></ul>
+          <div class="paper-add">
+            <input id="er-custom-note" type="text" autocomplete="off" placeholder="Add unseen paper note, e.g. Lovenox 40mg SQ 14:15 or morphine ?mg">
+            <button class="btn" id="er-add-note-btn" type="button">Add Paper Note</button>
+          </div>
+          <div class="actions">
+            <button class="btn primary" id="er-reconcile-btn" type="button">Reconnect: Compare Without vs With ChartLock</button>
+            <span class="hint" id="er-batch-status" role="status"></span>
+          </div>
+        </section>
+      </div>
+
+      <section class="er-compare" id="er-compare-grid" aria-label="Without ChartLock versus With ChartLock">
+        <section class="card er-col-without" aria-labelledby="h-without">
+          <div class="card-head">
+            <h2 id="h-without">Standard EHR re-entry (Without ChartLock)</h2>
+            <span class="tone-dup" id="er-without-badge">Awaiting reconnect</span>
+          </div>
+          <p class="meta" id="er-without-reaction">When the link drops and returns, nurses re-key paper notes manually under ED load. Exact string checks miss brand names, class overlaps, and ambiguous handwriting.</p>
+          <div class="er-rows" id="er-without-list"></div>
+        </section>
+
+        <section class="card er-col-with" aria-labelledby="h-with">
+          <div class="card-head">
+            <h2 id="h-with">Connected eMAR (With ChartLock)</h2>
+            <span class="tone-clean" id="er-with-badge">Awaiting reconnect</span>
+          </div>
+          <p class="meta" id="er-with-reaction">The 3-shard ChartLock engine syncs clean orders, puts a hard stop on high-alert duplicates, refuses ambiguous notes, and requires a named clinician, reason, and undo trail.</p>
+          <div class="human-fields">
+            <div><label class="field" for="er-clin-id">Clinician ID</label><input id="er-clin-id" type="text" autocomplete="off" placeholder="e.g. rn_charge_1"></div>
+            <div><label class="field" for="er-reason">Override / reject / undo reason (5+ chars)</label><input id="er-reason" type="text" autocomplete="off" placeholder="Required clinical reason"></div>
+          </div>
+          <p class="error-box" id="er-human-error" role="alert" hidden></p>
+          <div class="er-rows" id="er-with-list"></div>
+        </section>
+      </section>
+
+      <section class="card" aria-labelledby="h-er-delta">
+        <div class="card-head">
+          <h2 id="h-er-delta">Shift impact delta and verifiable audit trail</h2>
+          <span class="chain" id="er-chain-badge" role="status"></span>
+        </div>
+        <dl class="strip er-delta-strip" id="er-delta"></dl>
+        <div class="scroll">
+          <table class="data">
+            <thead><tr><th scope="col">seq</th><th scope="col">action_type</th><th scope="col">verdict</th><th scope="col">actor</th><th scope="col">reason</th><th scope="col">entry_hash</th></tr></thead>
+            <tbody id="er-audit-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- Read a Paper Note (AI handwriting reader, in the browser) -->
+    <section id="panel-reader" role="tabpanel" aria-labelledby="tab-btn-reader" class="rd" hidden>
+      <section class="card" aria-labelledby="h-rd">
+        <h2 id="h-rd">Read a paper note</h2>
+        <p class="rd-label" id="rd-label">Research prototype. Synthetic handwriting on real MIMIC-IV-ED Demo stays. Rules signed by the project physician on 1 Dec 2026. Research prototype: not clinically validated, not a medical device.</p>
+        <p class="rd-text">Pick a note photo. A small AI model (Florence-2) runs in this browser and reads the handwriting. ChartLock then checks the read like any paper entry. Nothing is synced from the read alone: a nurse confirms the dose against the photo first.</p>
+        <div class="rd-samples" id="rd-samples" role="group" aria-label="Sample note photos"></div>
+        <div class="rd-pick">
+          <div>
+            <input id="rd-file" class="rd-file" type="file" accept="image/*" capture="environment">
+            <label class="btn" for="rd-file" id="rd-file-label">Take or upload a photo</label>
+          </div>
+          <div class="rd-opt">
+            <label for="rd-rd2">Time rule (RD2)</label>
+            <select id="rd-rd2">
+              <option value="strict">strict: hold any time outside the outage window (signed)</option>
+              <option value="pre_outage_ok">pre_outage_ok: pre-outage times accepted (not signed)</option>
+            </select>
+          </div>
+          <div class="rd-opt">
+            <label for="rd-stay">Chart context for an uploaded photo</label>
+            <select id="rd-stay"></select>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="h-rd-model">
+        <h2 id="h-rd-model">AI reader</h2>
+        <div class="actions">
+          <button class="btn primary rd-big" id="rd-read-btn" type="button" disabled>Read this note</button>
+          <button class="btn" id="rd-reset-btn" type="button">Reset session</button>
+        </div>
+        <p class="rd-text" id="rd-model-line" role="status" aria-live="polite">Model not loaded yet. The first read downloads about 270 MB (cached afterwards).</p>
+        <progress id="rd-progress" class="rd-progress" max="100" value="0" hidden></progress>
+        <dl class="kv rd-kv" id="rd-model-kv"></dl>
+        <p class="error-box rd-text" id="rd-error" role="alert" hidden></p>
+      </section>
+
+      <section class="card" id="rd-result" aria-labelledby="h-rd-result" hidden>
+        <h2 id="h-rd-result">Result</h2>
+        <p class="rd-banner" id="rd-replay-banner" hidden></p>
+        <div class="rd-grid">
+          <div class="rd-cell">
+            <h3>Photo</h3>
+            <img id="rd-photo" class="rd-photo" alt="Photographed paper medication note">
+            <details class="rd-details"><summary>What the model sees</summary><canvas id="rd-canvas" class="rd-canvas" width="768" height="768" aria-label="Preprocessed image given to the model"></canvas></details>
+          </div>
+          <div class="rd-cell">
+            <h3>AI read</h3>
+            <p class="rd-read mono" id="rd-read-text"></p>
+            <p class="rd-text" id="rd-read-meta"></p>
+          </div>
+          <div class="rd-cell">
+            <h3>Parsed fields</h3>
+            <dl class="kv rd-kv" id="rd-fields"></dl>
+          </div>
+          <div class="rd-cell">
+            <h3>ChartLock verdict</h3>
+            <p class="rd-verdict" id="rd-verdict" role="status"></p>
+            <p class="rd-text" id="rd-reason"></p>
+            <ul class="rd-rules" id="rd-rules"></ul>
+          </div>
+        </div>
+        <div class="rd-action" id="rd-action"></div>
+      </section>
+
+      <section class="card" aria-labelledby="h-rd-audit">
+        <div class="card-head">
+          <h2 id="h-rd-audit">Audit trail (this session)</h2>
+          <span class="chain" id="rd-chain" role="status"></span>
+        </div>
+        <div class="scroll">
+          <table class="data rd-table">
+            <thead><tr><th scope="col">seq</th><th scope="col">action</th><th scope="col">actor</th><th scope="col">what was recorded</th><th scope="col">hash</th></tr></thead>
+            <tbody id="rd-audit"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- Outage Sandbox -->
+    <section id="panel-sandbox" role="tabpanel" aria-labelledby="tab-btn-sandbox" class="grid-sandbox" hidden>
+      <div class="col-left">
+        <section class="card" aria-labelledby="h-stay">
+          <h2 id="h-stay">Stay and pre-outage administrations</h2>
+          <label class="field" for="stay-select">MIMIC-IV-ED Demo stay</label>
+          <select id="stay-select"></select>
+          <p class="meta" id="stay-meta"></p>
+          <div class="scroll">
+            <table class="data" aria-describedby="pyxis-note">
+              <thead><tr><th scope="col">charttime</th><th scope="col">raw_name</th><th scope="col">canonical_drug</th><th scope="col">class</th><th scope="col">ISMP tier</th></tr></thead>
+              <tbody id="pyxis-body"></tbody>
+            </table>
+          </div>
+          <p class="meta" id="pyxis-note">Pyxis dispenses stand in for pre-outage administrations. Intervals and ISMP tiers: physician_reviewed_prototype.</p>
+        </section>
+
+        <section class="card" aria-labelledby="h-outage">
+          <h2 id="h-outage">Outage and paper note</h2>
+          <div class="outage-row">
+            <button class="btn primary" id="outage-btn" type="button">Simulate 45-min EHR Outage</button>
+            <p class="status" id="outage-status" role="status"></p>
+          </div>
+          <label class="field" for="sample-select">Quick sample</label>
+          <select id="sample-select"></select>
+          <label class="field" for="note-text">Paper MAR note (any free text)</label>
+          <textarea id="note-text" rows="3" spellcheck="false" autocomplete="off"></textarea>
+          <div class="actions">
+            <button class="btn primary" id="run-btn" type="button">Run 3-Shard Check</button>
+            <span class="hint" id="run-hint" role="status"></span>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-right">
+        <section class="card" aria-labelledby="h-map">
+          <h2 id="h-map">Live 3-Shard Decision Map</h2>
+          <div class="shards" id="shards"></div>
+          <p class="meta" id="run-summary" role="status"></p>
+        </section>
+
+        <section class="card" aria-labelledby="h-queue">
+          <h2 id="h-queue">Human Accountability Queue</h2>
+          <div class="human-fields">
+            <div><label class="field" for="clin-id">Clinician ID</label><input id="clin-id" type="text" autocomplete="off" placeholder="e.g. rn_a"></div>
+            <div><label class="field" for="reason">Reason (at least 5 characters)</label><input id="reason" type="text" autocomplete="off" placeholder="Why this decision"></div>
+          </div>
+          <p class="error-box" id="human-error" role="alert" hidden></p>
+          <div id="queue"></div>
+          <div class="actions">
+            <button class="btn" id="replay-btn" type="button">Replay Recorded Wrong Decision &amp; Undo</button>
+            <span class="hint">Starts a fresh session on the recorded stay and checks every hash against the recorded run.</span>
+          </div>
+          <ol class="replay" id="replay-steps"></ol>
+        </section>
+
+        <section class="card" aria-labelledby="h-audit">
+          <div class="card-head">
+            <h2 id="h-audit">Hash-chained audit log</h2>
+            <div class="actions tight">
+              <span class="chain" id="chain-badge" role="status"></span>
+              <button class="btn" id="verify-btn" type="button">Verify SHA-256 Chain</button>
+              <button class="btn" id="tamper-btn" type="button">Verify a tampered copy</button>
+            </div>
+          </div>
+          <div class="scroll">
+            <table class="data" id="audit-table">
+              <thead><tr><th scope="col">seq</th><th scope="col">action_type</th><th scope="col">verdict</th><th scope="col">prev_hash</th><th scope="col">entry_hash</th></tr></thead>
+              <tbody id="audit-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Benchmark & Evidence -->
+    <section id="panel-evidence" role="tabpanel" aria-labelledby="tab-btn-evidence" hidden>
+      <section class="card" aria-labelledby="h-bench">
+        <h2 id="h-bench">ChartLock vs Naive Exact Re-entry</h2>
+        <p class="meta" id="bench-meta"></p>
+        <div class="scroll"><table class="data" id="bench-table"></table></div>
+      </section>
+      <div class="two-col">
+        <section class="card" aria-labelledby="h-lim">
+          <h2 id="h-lim">Limitations</h2>
+          <ul class="plain" id="limits"></ul>
+        </section>
+        <section class="card" aria-labelledby="h-serv">
+          <h2 id="h-serv">Optional SERV advisory boundary</h2>
+          <p>SERV is an optional, fail-closed advisory layer (<code>serv_adapter.py</code>). It can only confirm what the deterministic parser already read. It can never supply a missing dose or time, fix an out-of-bounds dose, or resolve a blocking ambiguity, and any failure keeps the deterministic result. It is off in this browser demo, and no key is used here.</p>
+          <p class="meta" id="rules-note"></p>
+        </section>
+      </div>
+    </section>
+
+    <!-- Decision Map & Audit -->
+    <section id="panel-map" role="tabpanel" aria-labelledby="tab-btn-map" hidden>
+      <section class="card" aria-labelledby="h-arch">
+        <h2 id="h-arch">Three deterministic shards</h2>
+        <div class="arch">
+          <div><h3>Shard 1 Extract</h3><p><code>shard1_extract.py</code> reads a messy note into drug, dose, route and time. Every failed field lowers confidence and is named. Below 0.80 the note is refused.</p></div>
+          <div><h3>Shard 2 Reconcile</h3><p><code>shard2_reconcile.py</code> compares it with pre-outage doses inside the safety window plus a 20 minute clock-skew buffer, then scores severity × P1 × P2 (ISO 14971 style).</p></div>
+          <div><h3>Shard 3 Action</h3><p><code>shard3_actions.py</code> auto-syncs clean notes, holds duplicates for a named human, blocks replays by idempotency key, supports undo, and chains every step with SHA-256.</p></div>
+        </div>
+        <figure class="figure"><img src="../docs/workflow.svg" alt="Workflow diagram tracing one paper note through Shard 1, the optional SERV advisory, Shard 2 and Shard 3" width="1600" height="900"></figure>
+      </section>
+      <section class="card" aria-labelledby="h-rec">
+        <h2 id="h-rec">Recorded wrong decision and undo</h2>
+        <p class="meta" id="rec-meta"></p>
+        <ol class="walk" id="rec-steps"></ol>
+        <p id="rec-facts" class="meta"></p>
+        <div class="scroll">
+          <table class="data">
+            <thead><tr><th scope="col">seq</th><th scope="col">action_type</th><th scope="col">actor</th><th scope="col">verdict</th><th scope="col">reason</th><th scope="col">entry_hash</th></tr></thead>
+            <tbody id="rec-log"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Research prototype. Not a medical device. Synthetic paper notes on real MIMIC-IV-ED Demo v2.2 (ODbL-1.0) timelines. Formulary rules are physician-reviewed prototype guardrails (physician_reviewed_prototype), not clinically validated.</p>
+  </footer>
+
+  <script src="data/bundle.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+  <script src="blind_entry.js"></script>
+  <script src="reader.js"></script>
+</body>
+</html>

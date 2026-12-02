@@ -1,0 +1,66 @@
+{
+ "started": "2026-12-01T17:08:26.611Z",
+ "flags": [
+  "--enable-unsafe-webgpu",
+  "--enable-features=Vulkan,WebGPU"
+ ],
+ "attempts": {
+  "q8": {
+   "reads": [
+    {
+     "id": "B101",
+     "backend": "webgpu",
+     "dtype": "q8",
+     "read_seconds": 14.9,
+     "wall_seconds_incl_load": 22,
+     "text": "",
+     "node_text": "mophine 4mg iv 22:39",
+     "equals_node": false
+    },
+    {
+     "id": "B108",
+     "backend": "webgpu",
+     "dtype": "q8",
+     "read_seconds": 13,
+     "wall_seconds_incl_load": 13,
+     "text": "",
+     "node_text": "rocephin 1000mg IV @ 3:31pm",
+     "equals_node": false
+    }
+   ],
+   "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": "",
+    "fp16": true
+   },
+   "result": "OK",
+   "load": {
+    "status": "ready",
+    "device": "webgpu",
+    "dtype": "q8",
+    "load_seconds": 7,
+    "errors": []
+   }
+  },
+  "fp16": {
+   "reads": [],
+   "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": "",
+    "fp16": true
+   },
+   "result": "FAILED",
+   "error": "Model load failed: webgpu/fp16: 95718288",
+   "load": {
+    "status": "failed",
+    "load_seconds": 10,
+    "errors": [
+     "webgpu/fp16: 95718288"
+    ]
+   }
+  }
+ },
+ "minutes": 0.83
+}

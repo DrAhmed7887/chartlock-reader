@@ -1,0 +1,30 @@
+{
+ "started": "2026-12-01T17:10:06.661Z",
+ "live": {
+  "entry": {
+   "case_id": "B101",
+   "backend": "wasm",
+   "dtype": "q8",
+   "seconds": 12.671,
+   "read_text": "mophine 6mg iv 22:39",
+   "status": "PENDING_DOSE_CONFIRM",
+   "rules": [
+    "RD5"
+   ],
+   "rd2_variant": "strict",
+   "replay": false
+  },
+  "status_before": "Not synced: waiting for a nurse to confirm the dose",
+  "ai_read_text": "mophine 6mg iv 22:39",
+  "read_meta": "Live read in this browser: wasm / q8, 12.7 s.",
+  "dose_box_initial": "",
+  "unit_initial": "",
+  "ai_read_label": "AI read (do not copy, check the photo): 6 mg",
+  "mismatch_text": "Your entry (4 mg) differs from the AI read (6 mg). Check the photo again.",
+  "verdict_after": "Dose confirmed by the nurse and synced",
+  "audit_last": "3DOSE_CONFIRMEDrn_demodose read 6 mg, confirmed 4 mg (CORRECTED by nurse); photo sha a35a998f0c55c0cc4edb...",
+  "chain": "Hash chain valid (3 entries)"
+ },
+ "fallback": {},
+ "finished": "2026-12-01T17:10:27.674Z"
+}

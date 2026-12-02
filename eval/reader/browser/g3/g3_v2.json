@@ -1,0 +1,371 @@
+{
+ "url": "https://drahmed7887.github.io/hack-slay-chartlock/web/index.html",
+ "started_utc": "2026-12-01T22:19:20.768Z",
+ "chrome": "Google Chrome for Testing.app",
+ "A_filmed_path": [
+  {
+   "run": 1,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 30.4
+  },
+  {
+   "run": 2,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 29
+  },
+  {
+   "run": 3,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 25.7
+  },
+  {
+   "run": 4,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 19.7
+  },
+  {
+   "run": 5,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 19.1
+  },
+  {
+   "run": 6,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 20.5
+  },
+  {
+   "run": 7,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 20
+  },
+  {
+   "run": 8,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 17.1
+  },
+  {
+   "run": 9,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 17
+  },
+  {
+   "run": 10,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin ▢▢ IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 18.1
+  }
+ ],
+ "B_hostile_dose": [
+  {
+   "case": "empty dose",
+   "error": "Type the dose you see on the paper and choose its unit.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "negative dose",
+   "error": "The dose must be a number above zero.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "letters",
+   "error": "The dose must be a number above zero.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "absurd dose",
+   "error": "confirmed dose rejected: exceeds_max_single_dose",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "zero",
+   "error": "The dose must be a number above zero.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "no unit",
+   "error": "Type the dose you see on the paper and choose its unit.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "no nurse id",
+   "error": "Enter your nurse ID first.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "whitespace nurse id",
+   "error": "Enter your nurse ID first.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  }
+ ],
+ "C_hostile_upload": [
+  {
+   "file": "not_an_image.png",
+   "error": "Could not read this note: could not decode the image",
+   "verdict": "",
+   "read": "",
+   "pass": true
+  },
+  {
+   "file": "empty.png",
+   "error": "Could not read this note: could not decode the image",
+   "verdict": "",
+   "read": "",
+   "pass": true
+  },
+  {
+   "file": "one_pixel.png",
+   "error": "",
+   "verdict": "Refused: too ambiguous to chart",
+   "read": "0",
+   "pass": true
+  },
+  {
+   "file": "huge_9000.png",
+   "error": "The image is too large (81.0 megapixels; the limit is 12). Take a smaller photo.",
+   "verdict": "",
+   "read": "",
+   "pass": true
+  },
+  {
+   "file": "noise_600x120.png",
+   "error": "",
+   "verdict": "Refused: too ambiguous to chart",
+   "read": "ـحـ",
+   "pass": true
+  }
+ ],
+ "D_model_blocked": {
+  "sample": {
+   "replay_banner": true,
+   "read": "vancocin ▢▢ IV 2148",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "model": "The reader model could not load in this browser."
+  },
+  "sample_pass": true,
+  "upload": {
+   "error": "The reader model could not load in this browser, so this uploaded photo cannot be read here. Pick a bundled sample to see a labelled replay of a saved read."
+  },
+  "upload_pass": true,
+  "pass": true
+ },
+ "console_errors": [
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: net::ERR_FAILED"
+ ],
+ "failed_requests": [
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health",
+  "404 https://drahmed7887.github.io/api/health"
+ ],
+ "summary": {
+  "A_filmed_path_pass": "10/10",
+  "A_gate_9_of_10": true,
+  "A_seconds": [
+   30.4,
+   29,
+   25.7,
+   19.7,
+   19.1,
+   20.5,
+   20,
+   17.1,
+   17,
+   18.1
+  ],
+  "B_hostile_dose_pass": "8/8",
+  "C_hostile_upload_pass": "5/5",
+  "D_model_blocked_pass": true,
+  "console_errors": 18,
+  "failed_requests": [
+   "404 https://drahmed7887.github.io/api/health"
+  ],
+  "not_applicable": "load, rate limits and spend caps: static site, model runs in the visitor browser, no server and no paid API"
+ }
+}

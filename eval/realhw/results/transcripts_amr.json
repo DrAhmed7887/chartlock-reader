@@ -1,0 +1,677 @@
+{
+ "n": 74,
+ "model": "onnx-community/Florence-2-base-ft",
+ "revision": "e88a44eaf3791a35eae0c5a47b3dbcd36e67eb6f",
+ "dtype": "q8",
+ "backend": "transformers.js 3.8.1 web build, onnxruntime-web WASM, 1 thread",
+ "task": "<OCR>",
+ "exif_autorotate": true,
+ "cases": [
+  {
+   "pair_id": "AMR_001",
+   "page": 1,
+   "filename": "htr/AMR_001_HTR.png",
+   "read": "NursingCoerration ChartPathert home e1Age sex11 FHospitl number 1:2025/B(0B4Wad: Fomme medley (cl) wardMagnoss: Koke Midley.murry [AAT]DakeTime",
+   "width": 1391,
+   "height": 2000,
+   "seconds": 14.776
+  },
+  {
+   "pair_id": "AMR_002",
+   "page": 1,
+   "filename": "htr/AMR_002_HTR_p1.png",
+   "read": "PATENT VISIT FORMU.D.a 6) you ald male reading in Duttu,a mustem, goo by mbe, a refired army manpresented to ba er ergegny room on accoucsof left upper guetat plan. 3",
+   "width": 3066,
+   "height": 4000,
+   "seconds": 14.532
+  },
+  {
+   "pair_id": "AMR_002",
+   "page": 2,
+   "filename": "htr/AMR_002_HTR_p2.png",
+   "read": "Kinwum hypereservie: sicble cell paherts, cphane,eplec oatabie or pepi dolce pheist te te hosnal no prewucery donne before, no huury gcrency",
+   "width": 3110,
+   "height": 4000,
+   "seconds": 15.953
+  },
+  {
+   "pair_id": "AMR_002",
+   "page": 3,
+   "filename": "htr/AMR_002_HTR_p3.png",
+   "read": "Changes were not: lue wes not pat pable. kid naywee nn lostlobable: No shiptyn dulhoss dicabelsouel soundl wer nomache.Alangomat planfull shool wkReqes",
+   "width": 3063,
+   "height": 4000,
+   "seconds": 27.432
+  },
+  {
+   "pair_id": "AMR_003",
+   "page": 1,
+   "filename": "htr/AMR_003_HTR.png",
+   "read": "PRESCRIPTION NOTEPothent's name : J-DAge: ADSex: fHospudual No: 70049PrescriptionRxCeturosime 500mg bd x 5/fStrepuls throat logages Tads x 5 /7Utilcmin",
+   "width": 1544,
+   "height": 2000,
+   "seconds": 39.836
+  },
+  {
+   "pair_id": "AMR_004",
+   "page": 1,
+   "filename": "htr/AMR_004_HTR.png",
+   "read": "LAB REQUEST FORMPahat Don't: RHospet No: 20064Age: ADGender: MDepointment: Inneral MedicineDoke: 14 04/24Sample type VB05L WINE SHOL CSFchosSelect the test(s) required betasH",
+   "width": 1482,
+   "height": 2000,
+   "seconds": 15.209
+  },
+  {
+   "pair_id": "AMR_005",
+   "page": 1,
+   "filename": "htr/AMR_005_HTR.png",
+   "read": "HRN: 7631742Bed No: C3PR- 8/2nR- 8 8/9m8P-119t-38.2cGcamScanner",
+   "width": 2339,
+   "height": 1653,
+   "seconds": 14.613
+  },
+  {
+   "pair_id": "AMR_006",
+   "page": 1,
+   "filename": "htr/AMR_006_HTR.png",
+   "read": "Nare Weraata AnallagRENV 7/6/1111Age: Fsen: FDork: 10 Oct, 1025Tos Ompreasile 2Dy P0P0Cop Amorcilin 500y bds7Tol Cenlong",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.632
+  },
+  {
+   "pair_id": "AMR_007",
+   "page": 1,
+   "filename": "htr/AMR_007_HTR.png",
+   "read": "Name:Isabel Echuage: AdMev: 1:00:09911/4senifDate: 14 -07-00mMann0 0-1VCSCamScanner",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 13.896
+  },
+  {
+   "pair_id": "AMR_008",
+   "page": 1,
+   "filename": "htr/AMR_008_HTR.png",
+   "read": "MRN NO. 2374101Ged No: AltPR--78/Mfg/FugulaRR-18 Cpa-BP-12B1GCS-13Temperature - 37/cGamsScanner",
+   "width": 2339,
+   "height": 1653,
+   "seconds": 14.113
+  },
+  {
+   "pair_id": "AMR_009",
+   "page": 1,
+   "filename": "htr/AMR_009_HTR.png",
+   "read": "18 De. 20thOr seen: 5 noites old, fenale ufral resting in GoodeHet with her parrots - wale by the wale and a christianInformat is the nothrC: Hed beiling from Bith she to management ofop",
+   "width": 2339,
+   "height": 1653,
+   "seconds": 14.913
+  },
+  {
+   "pair_id": "AMR_010",
+   "page": 1,
+   "filename": "htr/AMR_010_HTR.png",
+   "read": "Mare. Evela San. M.C.I.D.H.N. 5B30862S8.M.D:12 May 2026DIAMONS: 22 TBSspineins und I Sputininsectififier ropedid. Gee",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 16.271
+  },
+  {
+   "pair_id": "AMR_011",
+   "page": 1,
+   "filename": "htr/AMR_011_HTR.png",
+   "read": "Ann : Waled Reng Aeg.4HAN : 583602SEX :MDAIC:ID March/10GDIAGNDSIS 17 UTTSeentin ued uireinisfegrton repured : m/c/sCamsCamCamCam",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 15.694
+  },
+  {
+   "pair_id": "AMR_012",
+   "page": 1,
+   "filename": "htr/AMR_012_HTR.png",
+   "read": "Laboratory Request FormPatient InformationPatient Name: Miss J-Age: 12 yarsPatient ID : : 2824/b/p66Sez ::FemalePhyCian Name: 8/9g NaneBate: 10 03/2006Clinical NoteOuig",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.509
+  },
+  {
+   "pair_id": "AMR_013",
+   "page": 1,
+   "filename": "htr/AMR_013_HTR_p1.png",
+   "read": "Paket Vast NoteDate: 10 10300, 1:00, 1.00, 12 years, FemaleRabet! Miss. 1,00, 2 years,FemaleAccompiled by: HethePenting Compliments: R.kent and mothor reportV",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 15.94
+  },
+  {
+   "pair_id": "AMR_013",
+   "page": 2,
+   "filename": "htr/AMR_013_HTR_p2.png",
+   "read": "On EsmamnahorGreetal: Acucy ei leonng, conctus and dtet, roi d1-sros,Pale, Eecal Rufufos, aeside with kong (18) JFC, maket",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 17.306
+  },
+  {
+   "pair_id": "AMR_013",
+   "page": 3,
+   "filename": "htr/AMR_013_HTR_p3.png",
+   "read": "mehTonsDirectes s.f.S.Sternte 2.4m/kg/hose IVDol dol japie 0. 0.3m (kg/loy)Tib Proacimimel |eng |kg/close Only 7 3",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 17.638
+  },
+  {
+   "pair_id": "AMR_014",
+   "page": 1,
+   "filename": "htr/AMR_014_HTR.png",
+   "read": "Prescription PorkDate:10/02/2026Date:T. 1. 12 years, femalePattent: 10:2006 PPL1/1662Dr. Caya TyareOriquus notes / DromosstOriiquus Pza / Dremos",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 17.01
+  },
+  {
+   "pair_id": "AMR_015",
+   "page": 1,
+   "filename": "htr/AMR_015_HTR.png",
+   "read": "Vital Stays ChartPatient: Hess J-1Age : 1 yearsGcerl: 1:enakeWarel! Recedatric KardDigiogis!!!!! Iricric Knehle InuryTimeTameTameB-1B",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 15.557
+  },
+  {
+   "pair_id": "AMR_016",
+   "page": 1,
+   "filename": "htr/AMR_016_HTR.png",
+   "read": "LAO A1QUEEST F0mmData: 12/03/2026PATIARCT InroAATIOnlName: F.Age: [0 yearsSax: MaleHospitlal (numbers) 2026(s)@2018W",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 16.149
+  },
+  {
+   "pair_id": "AMR_017",
+   "page": 1,
+   "filename": "htr/AMR_017_HTR.png",
+   "read": "Nuastrio OBSEAVATION CHAATPatient name:F.Agu/Sox: 18/Mhopi/S0x: 0/Mhardi: Mala medical wardDiagnosis: Vaso-ocus/u crisis (sc)",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 17.421
+  },
+  {
+   "pair_id": "AMR_018",
+   "page": 1,
+   "filename": "htr/AMR_018_HTR_p1.png",
+   "read": "1AMIE:F.0AGE:11 yearsSEX: MaleADDBES: Mission Road,bin CityMARTIAL STATUS' SingleOCCUPATIOR: Pharmacyutical ApprenticeLEVEL OF EDUCATION! SconaryTAIBE: UrhoBO",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 17.748
+  },
+  {
+   "pair_id": "AMR_018",
+   "page": 2,
+   "filename": "htr/AMR_018_HTR_p2.png",
+   "read": "radiation, worse with no movement andexposure to Cold, slightly related byover-the-counter anallegible. The developedfever 2 days ago described asInormitant, and low grade There isasociety of ganalized bodyiness, nOCoug or che",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 17.888
+  },
+  {
+   "pair_id": "AMR_018",
+   "page": 3,
+   "filename": "htr/AMR_018_HTR_p3.png",
+   "read": "history ofstroke leg ulsers at phisismE DAUG, HISTORYPatient is on a regular use of folic acid.ocasional use of angies. (lo known.drug allorigies.FAMILY. AND SOCIAL HISTORYFAMILY.",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 18.868
+  },
+  {
+   "pair_id": "AMR_018",
+   "page": 4,
+   "filename": "htr/AMR_018_HTR_p4.png",
+   "read": "- Nesgipitory ratat 2.com- Blood preesura (10/0 mr)-5pda/17% on roon at-C.MUSCULOSSELETAL10 joiak (5b) (1ing) Marked t",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 22.59
+  },
+  {
+   "pair_id": "AMR_018",
+   "page": 5,
+   "filename": "htr/AMR_018_HTR_p5.png",
+   "read": "PlantAdmit patiativ tlid flormal salimelAnalgesif paracacama(1/2/4/3)Oxygen if neededAnvatigraiations Full Blood Counte Matoriafash paragraiad b",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 17.462
+  },
+  {
+   "pair_id": "AMR_019",
+   "page": 1,
+   "filename": "htr/AMR_019_HTR.png",
+   "read": "PASCATIATION HoraPATIANT Hamai Dage 16:4\"MHospitala (plumbar:2026/35/16:05)Dates:12/03/2026Diagnos: Vaso-cocu (u",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.524
+  },
+  {
+   "pair_id": "AMR_020",
+   "page": 1,
+   "filename": "htr/AMR_020_HTR.png",
+   "read": "Patient Post NotePatient Noun: 0:00:00/06apf: 29/6f: 18/06/061:00 2:23/8/26PcBing cot (r) +1/6HFCIt repute bing reagion",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.471
+  },
+  {
+   "pair_id": "AMR_021",
+   "page": 1,
+   "filename": "htr/AMR_021_HTR.png",
+   "read": "Nurthy Vital-8yw chartPt Nome: Ame BellHor No: MED (00/2/2Dut: 31 03/8/8)2TineP:00am2.7.6P:0P:9P:3.",
+   "width": 8203,
+   "height": 8409,
+   "seconds": 15.486
+  },
+  {
+   "pair_id": "AMR_022",
+   "page": 1,
+   "filename": "htr/AMR_022_HTR.png",
+   "read": "Pharmacy (receptur notPt Nam: Blosy ElaBlamnAe: 22Sf: fAosg: No: maboy/26Das:: 2.23/8/26Prescipu:Melan:M",
+   "width": 5420,
+   "height": 7995,
+   "seconds": 15.066
+  },
+  {
+   "pair_id": "AMR_023",
+   "page": 1,
+   "filename": "htr/AMR_023_HTR.png",
+   "read": "Gabreepet (nP.N.N.: Sounl: ogutuy.P.P.: 55jjSet : M.M.Bop No: M0/09/26Repututy pelto: D9 AJouenCl",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.319
+  },
+  {
+   "pair_id": "AMR_024",
+   "page": 1,
+   "filename": "htr/AMR_024_HTR.png",
+   "read": "WREFGH1P1P2P3P3D4P4P3C4P5P3S3P4S3S4P2S3D2S4S4C4S5S4T4S2S2P4C3S2C",
+   "width": 1836,
+   "height": 3264,
+   "seconds": 14.179
+  },
+  {
+   "pair_id": "AMR_025",
+   "page": 1,
+   "filename": "htr/AMR_025_HTR.png",
+   "read": "PCase 2 - polkany Nueldearr.3.3 ef nan parems to the neclaty.3e.3 of nf nam parets to the nleclatty.3n.3o.4 of mf",
+   "width": 1836,
+   "height": 3264,
+   "seconds": 15.309
+  },
+  {
+   "pair_id": "AMR_026",
+   "page": 1,
+   "filename": "htr/AMR_026_HTR.png",
+   "read": "B-C-F-G-B-B2-f-f/f/w/f-w/wf/h/w.f/m/ww/n/w-f.w/h-f1/w1/h1/m-f(",
+   "width": 1836,
+   "height": 3264,
+   "seconds": 14.428
+  },
+  {
+   "pair_id": "AMR_027",
+   "page": 1,
+   "filename": "htr/AMR_027_HTR.png",
+   "read": "(Gae Scons) (Concagawa C-FouilacA 2.2 peros cld do not pared with bacome shatles.A 2-2 pero pouetet with bocome shafles.a 2-3 pero",
+   "width": 1836,
+   "height": 3264,
+   "seconds": 15.15
+  },
+  {
+   "pair_id": "AMR_028",
+   "page": 1,
+   "filename": "htr/AMR_028_HTR.png",
+   "read": "Pettett Infametin:Name: Fanta Mdammed.Sap: 22, gents.Sag: 22. gentsMestal No. 26/06/M/2012.Mestel Stams & Stuet.Ocaparin Stu",
+   "width": 1732,
+   "height": 2560,
+   "seconds": 14.225
+  },
+  {
+   "pair_id": "AMR_029",
+   "page": 1,
+   "filename": "htr/AMR_029_HTR.png",
+   "read": "Veal Saps:31,0º.Lemematie: 1pm (Cegular, good volume1.blood, gatty, rake: 22.cam.Blood, gated, in its moutty?Sp0.11.17.6 on 10.",
+   "width": 1508,
+   "height": 2560,
+   "seconds": 14.986
+  },
+  {
+   "pair_id": "AMR_030",
+   "page": 1,
+   "filename": "htr/AMR_030_HTR.png",
+   "read": "VITAL BUGINS CHARTPatient Name: Arisha MelommeetWord: Female Mental WardDregnous: Malera.DateTimeTimeTimeTemPPCZ Puse(com)RR(com] BPMnT)8p0(12)15/",
+   "width": 2560,
+   "height": 2014,
+   "seconds": 14.196
+  },
+  {
+   "pair_id": "AMR_031",
+   "page": 1,
+   "filename": "htr/AMR_031_HTR.png",
+   "read": "PrescRITON NOTEHospital Numer: 2026/HG/ODPatient Name: Asha MohamedApele: 2fFDate: 15/08/2026Dregnars: Uncomptrated maler.1. Tab Artenethe",
+   "width": 550,
+   "height": 542,
+   "seconds": 13.972
+  },
+  {
+   "pair_id": "AMR_032",
+   "page": 1,
+   "filename": "htr/AMR_032_HTR.png",
+   "read": "LAB REQUEST FEMtospetal: uuf Medical CuntnDate: 15/8/08/26Patet uufoName: Fufa MohammedDeg:2:yesessex-2:FemaleHospital No: 2:02(6/",
+   "width": 1408,
+   "height": 1540,
+   "seconds": 14.72
+  },
+  {
+   "pair_id": "AMR_033",
+   "page": 1,
+   "filename": "htr/AMR_033_HTR.png",
+   "read": "Name: moweda MybatAye: 25 years /Female HOSPITAL ID: 23/16;Date: 04/07/23TibNuto furanvin[Doming bd x 5/4Tab Pen Song Chuy X:3/2Dobbry n",
+   "width": 1788,
+   "height": 2724,
+   "seconds": 14.627
+  },
+  {
+   "pair_id": "AMR_034",
+   "page": 1,
+   "filename": "htr/AMR_034_HTR.png",
+   "read": "NameMrs. Soyee TourunAgeDate: 03/12/23Hospetal ID: 29/10/1/1AdultsTab pin B00mg X 3/4tabamoxicelllin Sverong (2luy X 9/4Dodotry Sign",
+   "width": 1928,
+   "height": 2440,
+   "seconds": 14.316
+  },
+  {
+   "pair_id": "AMR_035",
+   "page": 1,
+   "filename": "htr/AMR_035_HTR.png",
+   "read": ".Name: Miss Gorce EtmAg! AdultsDate: D1/02/8pHospital ID: 5/1/000Uine Mcs retuftMecorropy:Cerun = straw colmnedDoor - nimadSugety ol",
+   "width": 2012,
+   "height": 3124,
+   "seconds": 14.39
+  },
+  {
+   "pair_id": "AMR_036",
+   "page": 1,
+   "filename": "htr/AMR_036_HTR.png",
+   "read": "Mrs. Alunbaa9GraceDalroos/1/2/2AthTu BwD ContPonut!Pov: 30%W8: c: 8500/1LPakets : 70,000/ULNestimpulo :",
+   "width": 1872,
+   "height": 2476,
+   "seconds": 14.334
+  },
+  {
+   "pair_id": "AMR_037",
+   "page": 1,
+   "filename": "htr/AMR_037_HTR.png",
+   "read": "Elisabt Lumnacelel LumnanLossanA Beflo baked mow 2 pn who decicased tea S/D defefefefeyEcof Befrutto6day.Bubtuttof wp. (Lg.",
+   "width": 2131,
+   "height": 3000,
+   "seconds": 14.381
+  },
+  {
+   "pair_id": "AMR_038",
+   "page": 1,
+   "filename": "htr/AMR_038_HTR.png",
+   "read": "NITAT STESTS CIOETName: #:Fracetch bunnagwged: Post Notal WordDoteTamp PR: BP.P.B.P8P.Tn.p.P3.P2.P1.P4.P",
+   "width": 2154,
+   "height": 3000,
+   "seconds": 14.304
+  },
+  {
+   "pair_id": "AMR_039",
+   "page": 1,
+   "filename": "htr/AMR_039_HTR.png",
+   "read": "Nane: Efroabeth luwanaApe: EfrgauSce: FermalF/10/16/15/1Dote: 23/8/2022PRESCARD TOT NOTETabes Lettafaf 200mg gd xS",
+   "width": 2175,
+   "height": 3000,
+   "seconds": 14.354
+  },
+  {
+   "pair_id": "AMR_040",
+   "page": 1,
+   "filename": "htr/AMR_040_HTR.png",
+   "read": "Nome: E Céguint berns les poules Tormfou: Ffoto: 1615)Repiny wad! Loton WondLip-pe of l'artiguation: PVVInclaction for (rentagination) (UPG",
+   "width": 2092,
+   "height": 3000,
+   "seconds": 15.072
+  },
+  {
+   "pair_id": "AMR_041",
+   "page": 1,
+   "filename": "htr/AMR_041_HTR.png",
+   "read": "ATMENT JUST NOTENome: Miss Ema EneAgl smar: 25%a/FHght 10: 5/365/45 HcDog: (1/18b001Mocha: 00: 0886890/Pager: Hath NgA D",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 16.768
+  },
+  {
+   "pair_id": "AMR_042",
+   "page": 1,
+   "filename": "htr/AMR_042_HTR.png",
+   "read": "NUSING 0 0ERRATION CIMPATNons: (M) M) M/M) FMA BULPapable: (Shener: 2.9% F1Hpspptd: D: 53546/5/6/6,D",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.802
+  },
+  {
+   "pair_id": "AMR_043",
+   "page": 1,
+   "filename": "htr/AMR_043_HTR.png",
+   "read": "PESCATRON NOCTENee: Miss Bna FulA.G. Gator: 2590F(Hgpt: 1::34.5/45/45H,D:9:1/4/2090Modif: 0:00:00/0",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 15.065
+  },
+  {
+   "pair_id": "AMR_044",
+   "page": 1,
+   "filename": "htr/AMR_044_HTR.png",
+   "read": "LAP REWEST IDMNou: Nnes Ema BaeApeel-cater: 25.5es/FBosthel ID: 5A209556DOG: 21/2/001Moke: 0:000664KOLPager: Bath N",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 15.913
+  },
+  {
+   "pair_id": "AMR_045",
+   "page": 1,
+   "filename": "htr/AMR_045_HTR_p1.png",
+   "read": "Date35-001 - SipPossons in a lot of oet-t-emak wth wth loPossos in a loght d'emak in chrodfon by tbeinfroncen 1 mather (on the T. Meleste",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 15.402
+  },
+  {
+   "pair_id": "AMR_045",
+   "page": 2,
+   "filename": "htr/AMR_045_HTR_p2.png",
+   "read": "UATEGatilililie alganos, N0 dekysdant wth NO PekGatma21:2:3 (3) 26/mPv. (3.5) in form aVouleur Brath Soud(1)W.",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.786
+  },
+  {
+   "pair_id": "AMR_045",
+   "page": 3,
+   "filename": "htr/AMR_045_HTR_p3.png",
+   "read": "Date4.4.5.6.0.0g0g2.0G0g3.0 g0g1.0S0g9.5ml.1.1g1.2.3r.2.5m.1,4.6m.4",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 13.998
+  },
+  {
+   "pair_id": "AMR_046",
+   "page": 1,
+   "filename": "htr/AMR_046_HTR.png",
+   "read": "35-00l-syndalatie Caupeptont ClintNam -Mulethe. yersD'legmous : Chicken Px(0)Celamna. (6,0) 5,0x2(3) 7,5,0,",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 13.953
+  },
+  {
+   "pair_id": "AMR_047",
+   "page": 1,
+   "filename": "htr/AMR_047_HTR.png",
+   "read": "35-003-SignCardbology CinicName: 0.4age: 6 monnSex: formaEDeynpous: Ummicur SepardapourProunipin:Po Stenafaf1:6mbdPO tusos",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.146
+  },
+  {
+   "pair_id": "AMR_048",
+   "page": 1,
+   "filename": "htr/AMR_048_HTR.png",
+   "read": "35 - 004 - SynsPediatires Outpat onr dinicName : (4.CAge : 5 yearsJex : fenadeDrygnosi :- Aute vu-cal 1ons1/7sPrennphon+ Syr P",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.038
+  },
+  {
+   "pair_id": "AMR_049",
+   "page": 1,
+   "filename": "htr/AMR_049_HTR.png",
+   "read": "35 - 00S - 5nInfectrous disease unitName 9 C. Sage : + years oldfemodeDiaqoui! unomp (i-calednalcureprisipion1ab act 2/20 11 b.dx 3/7ab",
+   "width": 1653,
+   "height": 2339,
+   "seconds": 14.033
+  },
+  {
+   "pair_id": "AMR_050",
+   "page": 1,
+   "filename": "htr/AMR_050_HTR.png",
+   "read": "NIKG G. BERBERATION (10)24Pattel nams : N.S.S.S.T.S..S.M.S :S.A.S -S.I.S,S.C.S0.S1.S2",
+   "width": 963,
+   "height": 1280,
+   "seconds": 14.021
+  },
+  {
+   "pair_id": "AMR_051",
+   "page": 1,
+   "filename": "htr/AMR_051_HTR.png",
+   "read": "Papr/e/e /e/s/e (2/2/05)Pap/e: /e /s/s /s /e (3/05/05]Pap /e: A/e : /s (2) /s1/s (",
+   "width": 963,
+   "height": 1280,
+   "seconds": 14.113
+  },
+  {
+   "pair_id": "AMR_052",
+   "page": 1,
+   "filename": "htr/AMR_052_HTR_p1.png",
+   "read": "Patent VisitNote:Patent Us Mr C/a, a do you of Muthin YoursStudent: He cides in Tence, loin Kossin Stk.K. preceded ausat 4 hours ago On amort ofTever 10/07Nomiting",
+   "width": 4450,
+   "height": 6300,
+   "seconds": 14.445
+  },
+  {
+   "pair_id": "AMR_052",
+   "page": 2,
+   "filename": "htr/AMR_052_HTR_p2.png",
+   "read": "the u notatatatou HN or dm pateat, not-bomPd oo pateot, he is hn oo pot of sfagetet, he he is not a pateet, hnodod, heh, he hn",
+   "width": 4817,
+   "height": 6803,
+   "seconds": 14.526
+  },
+  {
+   "pair_id": "AMR_052",
+   "page": 3,
+   "filename": "htr/AMR_052_HTR_p3.png",
+   "read": "GIT: Aledton is molly dished: Mooer wihon dreay, no drecees on fiey wihbodly entreced, Iveres oe oe ot allaideDigital sescted cesomah",
+   "width": 4620,
+   "height": 6484,
+   "seconds": 14.619
+  },
+  {
+   "pair_id": "AMR_053",
+   "page": 1,
+   "filename": "htr/AMR_053_HTR.png",
+   "read": "Vetel Sigo Monsons ChostName of Phetat : Mrs. Q.S.Seek : 03/13/13.18B: B: 100 7/0/0.9B: 1.10.9P: 1: 10.9Tempt : 32",
+   "width": 4953,
+   "height": 6945,
+   "seconds": 14.611
+  },
+  {
+   "pair_id": "AMR_054",
+   "page": 1,
+   "filename": "htr/AMR_054_HTR.png",
+   "read": "1.1.4.1-1.2.4-1-4.4Drug Porephon SWEETName of Porent: Nr.C.4Ses Male: Age,loys Date: 23/3/4/6DIAG",
+   "width": 4723,
+   "height": 6937,
+   "seconds": 14.483
+  },
+  {
+   "pair_id": "AMR_055",
+   "page": 1,
+   "filename": "htr/AMR_055_HTR.png",
+   "read": "Lolocototoy Reject-FerrDone of Eetetoy : Mrs Q.S.Dose of Eemol2.1.3.3,5.5.6.5Dose 1. D3/1262Cucac 1.1,",
+   "width": 4706,
+   "height": 6603,
+   "seconds": 14.517
+  },
+  {
+   "pair_id": "AMR_056",
+   "page": 1,
+   "filename": "htr/AMR_056_HTR.png",
+   "read": "-0-0=0=1=0-1=1+0=2=0+0+2=1F8=0/0/3=0.0=3=2.0-8=2/0=4=0 =0=8=8 =0",
+   "width": 2408,
+   "height": 3488,
+   "seconds": 14.157
+  },
+  {
+   "pair_id": "AMR_057",
+   "page": 1,
+   "filename": "htr/AMR_057_HTR.png",
+   "read": "E-C-000-S/N/M/A-E1.4-6-1-1.5-1,5-3-1/4-1:1-4-3/4.5/4,5/6-4,7-1 -1",
+   "width": 1987,
+   "height": 3000,
+   "seconds": 14.104
+  },
+  {
+   "pair_id": "AMR_058",
+   "page": 1,
+   "filename": "htr/AMR_058_HTR.png",
+   "read": "-0-03-9-2-2/2-1/2/3/2M-1-1.1.2.1-2.2-3.4.4-4.5.4/4.6.4B.4C.4@2.",
+   "width": 2412,
+   "height": 3660,
+   "seconds": 14.313
+  },
+  {
+   "pair_id": "AMR_059",
+   "page": 1,
+   "filename": "htr/AMR_059_HTR.png",
+   "read": "NIKN-S-M4-S5-S6-S7-S8-S9-S10-S0-S1-S2-S3-S4-B6-B7-B8-B3-B4-G7-G6",
+   "width": 2468,
+   "height": 3668,
+   "seconds": 14.22
+  },
+  {
+   "pair_id": "AMR_060",
+   "page": 1,
+   "filename": "htr/AMR_060_HTR.png",
+   "read": "Nating Observation ChartNamsTeng-B-F-F.A.A-B.F.B.D.F-A.F3.F4.F5.F6.F7.F8.F9.F1.F11.F2.",
+   "width": 827,
+   "height": 1080,
+   "seconds": 14.329
+  },
+  {
+   "pair_id": "AMR_061",
+   "page": 1,
+   "filename": "htr/AMR_061_HTR.png",
+   "read": "PRESCIPA PEND NOITEMome: A.F.Dingrai: Anamt Hot Folce.Hap: n. 2.1g-1.6 C/C/C C/G/C-1-1C/G-1/C",
+   "width": 823,
+   "height": 1080,
+   "seconds": 14.541
+  },
+  {
+   "pair_id": "AMR_062",
+   "page": 1,
+   "filename": "htr/AMR_062_HTR.png",
+   "read": "LAB BEGHEST FOAM (Chandal Patsdoy)Wara/Chic.GOUAGE 1.16 (TousSomme:Aage 1.18 (ToursAthage 1, 18 (Tos)Athages : BolotLus",
+   "width": 783,
+   "height": 1080,
+   "seconds": 15.401
+  }
+ ]
+}

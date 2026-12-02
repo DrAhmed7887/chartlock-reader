@@ -1,0 +1,710 @@
+{
+ "rules": [
+  "RD1",
+  "RD2",
+  "RD5",
+  "RD5b"
+ ],
+ "samples": [
+  {
+   "case_id": "B106",
+   "ground_truth": "protonix 40mg iv 04:29",
+   "image": "samples/B106.png",
+   "image_sha256": "50b4186439c94c7ec284a0f0367d05baabaa216e96031e771a452ccf57684573",
+   "label": "Clean read",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": null,
+     "charttime": "2190-05-15 02:31:00",
+     "dose_text": "",
+     "drug_class": null,
+     "gsn": "009042",
+     "raw_name": "Cephalexin",
+     "route": "",
+     "stay_id": "38133986"
+    },
+    {
+     "canonical_drug": null,
+     "charttime": "2190-05-15 02:31:00",
+     "dose_text": "",
+     "drug_class": null,
+     "gsn": "009396",
+     "raw_name": "Sulfameth/Trimeth DS",
+     "route": "",
+     "stay_id": "38133986"
+    },
+    {
+     "canonical_drug": null,
+     "charttime": "2190-05-15 02:31:00",
+     "dose_text": "",
+     "drug_class": null,
+     "gsn": "009395",
+     "raw_name": "Sulfameth/Trimeth DS",
+     "route": "",
+     "stay_id": "38133986"
+    },
+    {
+     "canonical_drug": "acetaminophen",
+     "charttime": "2190-05-15 03:56:00",
+     "dose_text": "",
+     "drug_class": "antipyretic_analgesic",
+     "gsn": "004490",
+     "raw_name": "Acetaminophen",
+     "route": "",
+     "stay_id": "38133986"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": 40.0,
+      "drug": "pantoprazole",
+      "route": "IV",
+      "time": "2190-05-15T04:29:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    },
+    "strict": {
+     "fields": {
+      "dose": 40.0,
+      "drug": "pantoprazole",
+      "route": "IV",
+      "time": "2190-05-15T04:29:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    }
+   },
+   "reference_date": "2190-05-15",
+   "saved_florence_read": "protonix 40mg iv 04:29",
+   "shows": "Read exactly (protonix 40mg iv 04:29): nothing is synced yet, the nurse confirms the dose.",
+   "stay_id": "38133986",
+   "t_down": "2190-05-15T04:01:00",
+   "t_up": "2190-05-15T07:01:00"
+  },
+  {
+   "case_id": "A025",
+   "ground_truth": "toradol 15mg iv @ 1:52pm",
+   "image": "samples/A025.png",
+   "image_sha256": "f703d26bf55fcf094faa870f48ef6f9825e088721fc4a54be3337bc82a72185b",
+   "label": "Route dropped",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": "ketorolac",
+     "charttime": "2140-09-17 13:45:00",
+     "dose_text": "15mg/1mL 1mL VIAL",
+     "drug_class": "nsaid",
+     "gsn": "023190",
+     "raw_name": "Ketorolac 15mg/1mL 1mL VIAL",
+     "route": "",
+     "stay_id": "31270431"
+    },
+    {
+     "canonical_drug": "ketorolac",
+     "charttime": "2140-09-17 13:45:00",
+     "dose_text": "15mg/1mL 1mL VIAL",
+     "drug_class": "nsaid",
+     "gsn": "039499",
+     "raw_name": "Ketorolac 15mg/1mL 1mL VIAL",
+     "route": "",
+     "stay_id": "31270431"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": 15.0,
+      "drug": "ketorolac",
+      "route": null,
+      "time": "2140-09-17T13:52:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "same_drug_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD1"
+     ],
+     "status": "HELD_FOR_HUMAN"
+    },
+    "strict": {
+     "fields": {
+      "dose": 15.0,
+      "drug": "ketorolac",
+      "route": null,
+      "time": "2140-09-17T13:52:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "same_drug_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD1"
+     ],
+     "status": "HELD_FOR_HUMAN"
+    }
+   },
+   "reference_date": "2140-09-17",
+   "saved_florence_read": "toradol 15mg n @ 1:52pm",
+   "shows": "The route 'iv' was read as 'n': a route-less reader note is held.",
+   "stay_id": "31270431",
+   "t_down": "2140-09-17T13:50:00",
+   "t_up": "2140-09-17T16:50:00"
+  },
+  {
+   "case_id": "B101",
+   "ground_truth": "morphine 4mg iv 22:39",
+   "image": "samples/B101.png",
+   "image_sha256": "a35a998f0c5a665d976f0650e44660033ec998df59854fc717384211b4684850",
+   "label": "Dose misread (4 as 6)",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": "ibuprofen",
+     "charttime": "2183-12-02 19:49:00",
+     "dose_text": "",
+     "drug_class": "nsaid",
+     "gsn": "008349",
+     "raw_name": "Ibuprofen",
+     "route": "",
+     "stay_id": "34161260"
+    },
+    {
+     "canonical_drug": null,
+     "charttime": "2183-12-02 22:17:00",
+     "dose_text": "",
+     "drug_class": null,
+     "gsn": "027961",
+     "raw_name": "Olanzapine",
+     "route": "",
+     "stay_id": "34161260"
+    },
+    {
+     "canonical_drug": null,
+     "charttime": "2183-12-02 22:20:00",
+     "dose_text": "",
+     "drug_class": null,
+     "gsn": "004539",
+     "raw_name": "Divalproex (DELayed Release)",
+     "route": "",
+     "stay_id": "34161260"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": 6.0,
+      "drug": "morphine",
+      "route": "IV",
+      "time": "2183-12-02T22:39:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    },
+    "strict": {
+     "fields": {
+      "dose": 6.0,
+      "drug": "morphine",
+      "route": "IV",
+      "time": "2183-12-02T22:39:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    }
+   },
+   "reference_date": "2183-12-02",
+   "saved_florence_read": "mophine 6mg iv 22:39",
+   "shows": "4 mg was read as 6 mg: the nurse types the dose from the photo, the entry differs from the read, and both values go to the audit.",
+   "stay_id": "34161260",
+   "t_down": "2183-12-02T22:25:00",
+   "t_up": "2183-12-03T01:25:00"
+  },
+  {
+   "case_id": "D219",
+   "ground_truth": "14:36 ciprofloxacin 400 mg IV",
+   "image": "samples/D219.png",
+   "image_sha256": "877b6e5fd1a02f630eac4c2199358a30d6d3940f40c3263e8d4693b7d8243801",
+   "label": "Tenfold dose",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2192-07-31 13:56:00",
+     "dose_text": "1000mg/200mL 200mL BAG",
+     "drug_class": "antibiotic",
+     "gsn": "009329",
+     "raw_name": "Vancomyci 1000mg/200mL 200mL BAG",
+     "route": "IV",
+     "stay_id": "35958431"
+    },
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2192-07-31 13:56:00",
+     "dose_text": "1000mg/200mL 200mL BAG",
+     "drug_class": "antibiotic",
+     "gsn": "043952",
+     "raw_name": "Vancomyci 1000mg/200mL 200mL BAG",
+     "route": "IV",
+     "stay_id": "35958431"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": 100.0,
+      "drug": "ciprofloxacin",
+      "route": "IV",
+      "time": "2192-07-31T14:36:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    },
+    "strict": {
+     "fields": {
+      "dose": 100.0,
+      "drug": "ciprofloxacin",
+      "route": "IV",
+      "time": "2192-07-31T14:36:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    }
+   },
+   "reference_date": "2192-07-31",
+   "saved_florence_read": "14:36 ciprofloxacin 100 mg IV",
+   "shows": "400 mg read as 100 mg: the dose confirm tap is where the nurse catches it.",
+   "stay_id": "35958431",
+   "t_down": "2192-07-31T14:01:00",
+   "t_up": "2192-07-31T17:01:00"
+  },
+  {
+   "case_id": "B117",
+   "ground_truth": "vancocin 1000 mg IV 2148",
+   "image": "samples/B117.png",
+   "image_sha256": "aa45aea5dc784b06c425eab076871ecc3780e56ed33a7df43d3162728069de36",
+   "label": "Tenfold dose (2)",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": "lorazepam",
+     "charttime": "2148-01-25 21:15:00",
+     "dose_text": "1mg TAB",
+     "drug_class": "benzodiazepine",
+     "gsn": "003758",
+     "raw_name": "LORazepam 1mg TAB",
+     "route": "PO",
+     "stay_id": "30667562"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": 100.0,
+      "drug": "vancomycin",
+      "route": "IV",
+      "time": "2148-01-25T21:48:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    },
+    "strict": {
+     "fields": {
+      "dose": 100.0,
+      "drug": "vancomycin",
+      "route": "IV",
+      "time": "2148-01-25T21:48:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "no_conflicting_dose_inside_safety_window"
+     ],
+     "rules_fired": [
+      "RD5"
+     ],
+     "status": "PENDING_DOSE_CONFIRM"
+    }
+   },
+   "reference_date": "2148-01-25",
+   "saved_florence_read": "vancocin 100 mg IV 2148",
+   "shows": "1000 mg read as 100 mg: same hazard, different drug.",
+   "stay_id": "30667562",
+   "t_down": "2148-01-25T21:20:00",
+   "t_up": "2148-01-26T00:20:00"
+  },
+  {
+   "case_id": "A073",
+   "ground_truth": "2143-09-20 02:36 octreotide 100mcg IV",
+   "image": "samples/A073.png",
+   "image_sha256": "762d6b68ab05343b38757d879b37d7025ac643b806cb8ec06255f2d265cd9bd9",
+   "label": "Date misread",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": "octreotide",
+     "charttime": "2143-09-19 18:21:00",
+     "dose_text": "",
+     "drug_class": "other",
+     "gsn": "006586",
+     "raw_name": "Octreotide Acetate",
+     "route": "",
+     "stay_id": "31612436"
+    },
+    {
+     "canonical_drug": "octreotide",
+     "charttime": "2143-09-19 18:21:00",
+     "dose_text": "",
+     "drug_class": "other",
+     "gsn": "053977",
+     "raw_name": "Octreotide Acetate",
+     "route": "",
+     "stay_id": "31612436"
+    },
+    {
+     "canonical_drug": "pantoprazole",
+     "charttime": "2143-09-19 18:45:00",
+     "dose_text": "",
+     "drug_class": "ppi",
+     "gsn": "052194",
+     "raw_name": "Pantoprazole Sodium",
+     "route": "",
+     "stay_id": "31612436"
+    },
+    {
+     "canonical_drug": "pantoprazole",
+     "charttime": "2143-09-19 18:45:00",
+     "dose_text": "",
+     "drug_class": "ppi",
+     "gsn": "047635",
+     "raw_name": "Pantoprazole Sodium",
+     "route": "",
+     "stay_id": "31612436"
+    },
+    {
+     "canonical_drug": "ceftriaxone",
+     "charttime": "2143-09-19 19:51:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "009162",
+     "raw_name": "CefTRIAXone",
+     "route": "",
+     "stay_id": "31612436"
+    },
+    {
+     "canonical_drug": "ceftriaxone",
+     "charttime": "2143-09-19 19:51:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "059424",
+     "raw_name": "CefTRIAXone",
+     "route": "",
+     "stay_id": "31612436"
+    },
+    {
+     "canonical_drug": null,
+     "charttime": "2143-09-19 19:51:00",
+     "dose_text": "",
+     "drug_class": null,
+     "gsn": "001210",
+     "raw_name": "Sodium Chloride 0.9%  (Mini Bag Plus)",
+     "route": "IV",
+     "stay_id": "31612436"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": 100.0,
+      "drug": null,
+      "route": "IV",
+      "time": "2143-09-19T02:36:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "extraction_confidence_below_0.80",
+      "illegible_or_unknown_drug",
+      "contradictory_note_content"
+     ],
+     "rules_fired": [],
+     "status": "REFUSED_ESCALATED"
+    },
+    "strict": {
+     "fields": {
+      "dose": 100.0,
+      "drug": null,
+      "route": "IV",
+      "time": "2143-09-19T02:36:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "extraction_confidence_below_0.80",
+      "illegible_or_unknown_drug",
+      "contradictory_note_content"
+     ],
+     "rules_fired": [
+      "RD2"
+     ],
+     "status": "REFUSED_ESCALATED"
+    }
+   },
+   "reference_date": "2143-09-19",
+   "saved_florence_read": "214-09-20 02:36 otreide 100mg IV",
+   "shows": "Date read as 214-09-20, drug name garbled and unit changed from mcg to mg: refused, and the time rule fires too.",
+   "stay_id": "31612436",
+   "t_down": "2143-09-19T19:56:00",
+   "t_up": "2143-09-19T22:56:00"
+  },
+  {
+   "case_id": "C163",
+   "ground_truth": "cefepime ?mg IV 20:57",
+   "image": "samples/C163.png",
+   "image_sha256": "047d8568391cd961c6cad6518bce03d5a6e3e83e4b2057e8a8b22cf60a9caed9",
+   "label": "Illegible dose",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": "cefepime",
+     "charttime": "2147-11-25 20:45:00",
+     "dose_text": "2g/100mL 100mL BAG",
+     "drug_class": "antibiotic",
+     "gsn": "",
+     "raw_name": "CefePIME 2g/100mL 100mL BAG",
+     "route": "IV",
+     "stay_id": "39621946"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": null,
+      "drug": "cefepime",
+      "route": "IV",
+      "time": "2147-11-25T20:57:00",
+      "unit": null
+     },
+     "reasons": [
+      "extraction_confidence_below_0.80",
+      "fuzzy_drug_match",
+      "missing_or_ambiguous_dose"
+     ],
+     "rules_fired": [],
+     "status": "REFUSED_ESCALATED"
+    },
+    "strict": {
+     "fields": {
+      "dose": null,
+      "drug": "cefepime",
+      "route": "IV",
+      "time": "2147-11-25T20:57:00",
+      "unit": null
+     },
+     "reasons": [
+      "extraction_confidence_below_0.80",
+      "fuzzy_drug_match",
+      "missing_or_ambiguous_dose"
+     ],
+     "rules_fired": [],
+     "status": "REFUSED_ESCALATED"
+    }
+   },
+   "reference_date": "2147-11-25",
+   "saved_florence_read": "ceepime I mg IV 20:57",
+   "shows": "The dose is a question mark on the paper and was read as 'I mg': refused, never guessed.",
+   "stay_id": "39621946",
+   "t_down": "2147-11-25T20:50:00",
+   "t_up": "2147-11-25T23:50:00"
+  },
+  {
+   "case_id": "A037",
+   "ground_truth": "vanc 1000 mg IV 1734",
+   "image": "samples/A037.png",
+   "image_sha256": "eb466350b6dcce3f3159959e236bca01a43cbc7f813d220d940283383bb93282",
+   "label": "Likely duplicate",
+   "pre_outage_doses": [
+    {
+     "canonical_drug": "pantoprazole",
+     "charttime": "2140-01-23 15:30:00",
+     "dose_text": "",
+     "drug_class": "ppi",
+     "gsn": "052194",
+     "raw_name": "Pantoprazole Sodium",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "pantoprazole",
+     "charttime": "2140-01-23 15:30:00",
+     "dose_text": "",
+     "drug_class": "ppi",
+     "gsn": "047635",
+     "raw_name": "Pantoprazole Sodium",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "piperacillin_tazobactam",
+     "charttime": "2140-01-23 15:31:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "040819",
+     "raw_name": "Piperacillin-Tazobactam Na",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "piperacillin_tazobactam",
+     "charttime": "2140-01-23 15:31:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "021187",
+     "raw_name": "Piperacillin-Tazobactam Na",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2140-01-23 15:31:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "009329",
+     "raw_name": "Vancomycin",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2140-01-23 15:31:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "043952",
+     "raw_name": "Vancomycin",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "acetaminophen",
+     "charttime": "2140-01-23 15:32:00",
+     "dose_text": "",
+     "drug_class": "antipyretic_analgesic",
+     "gsn": "004490",
+     "raw_name": "Acetaminophen",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2140-01-23 16:14:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "043952",
+     "raw_name": "Vancomycin",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2140-01-23 16:14:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "009329",
+     "raw_name": "Vancomycin",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2140-01-23 17:05:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "009329",
+     "raw_name": "Vancomycin",
+     "route": "",
+     "stay_id": "30915333"
+    },
+    {
+     "canonical_drug": "vancomycin",
+     "charttime": "2140-01-23 17:05:00",
+     "dose_text": "",
+     "drug_class": "antibiotic",
+     "gsn": "043952",
+     "raw_name": "Vancomycin",
+     "route": "",
+     "stay_id": "30915333"
+    }
+   ],
+   "python_reference": {
+    "pre_outage_ok": {
+     "fields": {
+      "dose": 1000.0,
+      "drug": "vancomycin",
+      "route": "IV",
+      "time": "2140-01-23T17:34:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "same_drug_inside_safety_window"
+     ],
+     "rules_fired": [],
+     "status": "HELD_FOR_HUMAN"
+    },
+    "strict": {
+     "fields": {
+      "dose": 1000.0,
+      "drug": "vancomycin",
+      "route": "IV",
+      "time": "2140-01-23T17:34:00",
+      "unit": "mg"
+     },
+     "reasons": [
+      "same_drug_inside_safety_window"
+     ],
+     "rules_fired": [],
+     "status": "HELD_FOR_HUMAN"
+    }
+   },
+   "reference_date": "2140-01-23",
+   "saved_florence_read": "Vanc 1000 mg IV 1734",
+   "shows": "Read correctly; the same drug was charted shortly before the outage: held.",
+   "stay_id": "30915333",
+   "t_down": "2140-01-23T17:10:00",
+   "t_up": "2140-01-23T20:10:00"
+  }
+ ]
+}

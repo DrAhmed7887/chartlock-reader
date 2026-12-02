@@ -1,0 +1,723 @@
+{
+ "n": 89,
+ "model": "Claude Sonnet (subagent vision)",
+ "meta": {
+  "transcriber": "Claude Sonnet (subagent vision)",
+  "date": "2026-12-02"
+ },
+ "blinded": true,
+ "cases": [
+  {
+   "blind": "line_001.jpg",
+   "filename": "IMG_20241006_151126.jpg",
+   "label": "tab atcam\r",
+   "read": "? alcar",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_002.jpg",
+   "filename": "IMG_20241006_144753.jpg",
+   "label": "cap caricef 40mg\r",
+   "read": "tab. cnzesef. 4m",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_003.jpg",
+   "filename": "IMG_20241006_150321.jpg",
+   "label": "tab distalgasic\r",
+   "read": "t) distegsro",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_004.jpg",
+   "filename": ".trashed-1730802496-IMG_20241006_151957 - Copy (2).jpg",
+   "label": "cefiget 40mg\r",
+   "read": "cefpet 4mg",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_005.jpg",
+   "filename": "img 9.jpg",
+   "label": "bisleri",
+   "read": "bislem",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_006.jpg",
+   "filename": "IMG_20241006_151807.jpg",
+   "label": "starcox 90\r",
+   "read": "hancex 90",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_007.jpg",
+   "filename": "IMG_20241006_150507.jpg",
+   "label": "tab atcomid\r",
+   "read": "t) acmde",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_008.jpg",
+   "filename": "IMG_20241006_145439.jpg",
+   "label": "tab mesulid\r",
+   "read": "? mesued",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_009.jpg",
+   "filename": "IMG_20241006_145141.jpg",
+   "label": "tab atcomid\r",
+   "read": "t atcomid",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_010.jpg",
+   "filename": "IMG_20241006_152156.jpg",
+   "label": "tab lipiget 10mg\r",
+   "read": "tab. lipzel 10?",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_011.jpg",
+   "filename": "IMG_20241006_153705.jpg",
+   "label": "leflox\r",
+   "read": "lefloa",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_012.jpg",
+   "filename": "IMG_20241006_151556.jpg",
+   "label": "tab getryl 1mg\r",
+   "read": "tab. getyl 1mg",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_013.jpg",
+   "filename": "IMG_20241006_141949 - Copy.jpg",
+   "label": "tab azimax\r",
+   "read": "tab. azime",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_014.jpg",
+   "filename": "img 11.jpg",
+   "label": "getryl\r",
+   "read": "getryl",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_015.jpg",
+   "filename": "IMG_20241006_151057.jpg",
+   "label": "tab na dard\r",
+   "read": "t) medcza",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_016.jpg",
+   "filename": "img 13.jpg",
+   "label": "fixit\r",
+   "read": "fcaut",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_017.jpg",
+   "filename": "IMG_20241006_143853 - Copy.jpg",
+   "label": "tab novidat\r",
+   "read": "tab. novidat.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_018.jpg",
+   "filename": "img 14.jpg",
+   "label": "starcox\r",
+   "read": "sorcex",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_019.jpg",
+   "filename": "IMG_20241006_144641.jpg",
+   "label": "tab provas\r",
+   "read": "tab prwas",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_020.jpg",
+   "filename": "img 21.jpg",
+   "label": "tab atcomid\r",
+   "read": "tab. atcomid",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_021.jpg",
+   "filename": "img 18.jpg",
+   "label": "lipiget\r",
+   "read": "lpfel",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_022.jpg",
+   "filename": ".trashed-1730798177-IMG_20241006_140831 - Copy (2).jpg",
+   "label": "azitma\r",
+   "read": "azitma",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_023.jpg",
+   "filename": "IMG_20241006_145636.jpg",
+   "label": "movelate\r",
+   "read": "movelwh",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_024.jpg",
+   "filename": "IMG_20241006_145250 - Copy.jpg",
+   "label": "tab atconate\r",
+   "read": "t atconall",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_025.jpg",
+   "filename": "IMG_20241006_142934 - Copy.jpg",
+   "label": "breeky\r",
+   "read": "breeky",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_026.jpg",
+   "filename": "IMG_20241006_152937.jpg",
+   "label": "montiget\r",
+   "read": "montget",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_027.jpg",
+   "filename": "IMG_20241006_153802.jpg",
+   "label": "risek\r",
+   "read": "asek",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_028.jpg",
+   "filename": "IMG_20241006_152046.jpg",
+   "label": "cefiget 40mg\r",
+   "read": "cefpet 4mg",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_029.jpg",
+   "filename": ".trashed-1730798177-IMG_20241006_140831 - Copy (3).jpg",
+   "label": "tonoflox\r",
+   "read": "tonoflox",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_030.jpg",
+   "filename": "img 20.jpg",
+   "label": "distalgesic\r",
+   "read": "tab. distalgesic",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_031.jpg",
+   "filename": "IMG_20241006_153240.jpg",
+   "label": "starcox 90\r",
+   "read": "star cot 90",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_032.jpg",
+   "filename": "IMG_20241006_150045.jpg",
+   "label": "tab atcam\r",
+   "read": "tab ajcom",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_033.jpg",
+   "filename": "IMG_20241006_145056.jpg",
+   "label": "tab distalgesic\r",
+   "read": "tab disteroem",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_034.jpg",
+   "filename": "img 24.jpg",
+   "label": "tab movelate\r",
+   "read": "tab. movelate",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_035.jpg",
+   "filename": "IMG_20241006_150224.jpg",
+   "label": "tab ostium\r",
+   "read": "t oshuu",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_036.jpg",
+   "filename": "IMG_20241006_144408 - Copy.jpg",
+   "label": "tab nims 100mg\r",
+   "read": "tab njmz 1m",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_037.jpg",
+   "filename": "img 10.jpg",
+   "label": "novidate\r",
+   "read": "novidale",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_038.jpg",
+   "filename": "IMG_20241006_151719.jpg",
+   "label": "tab fexet 60mg\r",
+   "read": "tab. fexet 6?",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_039.jpg",
+   "filename": "img 23.jpg",
+   "label": "tab mesulid\r",
+   "read": "tab. mesulid",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_040.jpg",
+   "filename": "IMG_20241006_152333.jpg",
+   "label": "cap risek 20mg\r",
+   "read": "cap. risele 20mg",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_041.jpg",
+   "filename": "img 28.jpg",
+   "label": "my-d\r",
+   "read": "my - d",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_042.jpg",
+   "filename": "IMG_20241006_145250.jpg",
+   "label": "tab atconate\r",
+   "read": "t atconall",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_043.jpg",
+   "filename": "img 29.jpg",
+   "label": "ostium\r",
+   "read": "ostium",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_044.jpg",
+   "filename": "IMG_20241006_151222.jpg",
+   "label": "tab my d\r",
+   "read": "t my. ?",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_045.jpg",
+   "filename": "IMG_20241006_152643.jpg",
+   "label": "tab montiget 10mg\r",
+   "read": "tab. montget 10mg",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_046.jpg",
+   "filename": "IMG_20241006_150946.jpg",
+   "label": "tab uriguard\r",
+   "read": "? ugesd",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_047.jpg",
+   "filename": "img 5.jpg",
+   "label": "breeky\r",
+   "read": "breeky",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_048.jpg",
+   "filename": "img 17.jpg",
+   "label": "risek\r",
+   "read": "risle",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_049.jpg",
+   "filename": "IMG_20241006_151638.jpg",
+   "label": "tab covam 5-80mg\r",
+   "read": "tab. covam 5/80mg",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_050.jpg",
+   "filename": "IMG_20241006_153855.jpg",
+   "label": "lipiget\r",
+   "read": "lipget",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_051.jpg",
+   "filename": "img 8.jpg",
+   "label": "caricef\r",
+   "read": "camicef",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_052.jpg",
+   "filename": "IMG_20241006_150902.jpg",
+   "label": "tab movalate\r",
+   "read": "t) meralck",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_053.jpg",
+   "filename": "img 25.jpg",
+   "label": "tab uriguard\r",
+   "read": "tab. urigvard",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_054.jpg",
+   "filename": "IMG_20241006_150800.jpg",
+   "label": "tab atconate\r",
+   "read": "t atcwec",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_055.jpg",
+   "filename": "img 6.jpg",
+   "label": "provas\r",
+   "read": "provas",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_056.jpg",
+   "filename": "IMG_20241006_145902.jpg",
+   "label": "uriguard\r",
+   "read": "ugjuu",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_057.jpg",
+   "filename": "IMG_20241006_144902.jpg",
+   "label": "tab bisleri\r",
+   "read": "tab bislwi",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_058.jpg",
+   "filename": "img 19.jpg",
+   "label": "montiget\r",
+   "read": "montifet.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_059.jpg",
+   "filename": "img 3 .jpg",
+   "label": "nims\r",
+   "read": "m?os.",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_060.jpg",
+   "filename": "IMG_20241006_150836.jpg",
+   "label": "tab mesulid\r",
+   "read": "t) mesulid",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_061.jpg",
+   "filename": "IMG_20241006_142328 - Copy.jpg",
+   "label": "tab toniflex\r",
+   "read": "tab. toriflox",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_062.jpg",
+   "filename": "IMG_20241006_144505 - Copy.jpg",
+   "label": "tab dicloran\r",
+   "read": "tab dichvay",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_063.jpg",
+   "filename": "IMG_20241006_142533 - Copy.jpg",
+   "label": "nims\r",
+   "read": "nibs",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_064.jpg",
+   "filename": "img 7.jpg",
+   "label": "movax\r",
+   "read": "movax",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_065.jpg",
+   "filename": "img 15.jpg",
+   "label": "leflox\r",
+   "read": "lflmq",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_066.jpg",
+   "filename": "IMG_20241006_150012.jpg",
+   "label": "na dard\r",
+   "read": "na-dafd",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_067.jpg",
+   "filename": "IMG_20241006_144555.jpg",
+   "label": "tab breaky\r",
+   "read": "tab breaky",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_068.jpg",
+   "filename": "img 26.jpg",
+   "label": "tab na dard\r",
+   "read": "tab. nadard",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_069.jpg",
+   "filename": "IMG_20241006_153118.jpg",
+   "label": "covam\r",
+   "read": "covam.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_070.jpg",
+   "filename": "img 27.jpg",
+   "label": "tab atcam\r",
+   "read": "tab. atcam",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_071.jpg",
+   "filename": "IMG_20241006_150130.jpg",
+   "label": "tab my d\r",
+   "read": "t my-d",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_072.jpg",
+   "filename": "IMG_20241006_143544 - Copy.jpg",
+   "label": "cap caricef\r",
+   "read": "cap. caricef",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_073.jpg",
+   "filename": "IMG_20241006_153027.jpg",
+   "label": "getryl\r",
+   "read": "getsyl",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_074.jpg",
+   "filename": "IMG_20241006_153145.jpg",
+   "label": "fexet\r",
+   "read": "fexet",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_075.jpg",
+   "filename": "IMG_20241006_144119 - Copy.jpg",
+   "label": "tab azitma 500mg\r",
+   "read": "tab azithue 5m",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_076.jpg",
+   "filename": "IMG_20241006_142757 - Copy.jpg",
+   "label": "dicloran\r",
+   "read": "diclaran",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_077.jpg",
+   "filename": "IMG_20241006_150012 - Copy.jpg",
+   "label": "na dard\r",
+   "read": "na-dafd",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_078.jpg",
+   "filename": "img 12.jpg",
+   "label": "covam\r",
+   "read": "covam",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_079.jpg",
+   "filename": "IMG_20241006_143429 - Copy.jpg",
+   "label": "movax\r",
+   "read": "mova?",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_080.jpg",
+   "filename": "img 22.jpg",
+   "label": "tab atconate\r",
+   "read": "tab. atconate.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_081.jpg",
+   "filename": "IMG_20241006_151901.jpg",
+   "label": "leflox 200mg\r",
+   "read": "leflox 20mg",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_082.jpg",
+   "filename": "IMG_20241006_144252 - Copy.jpg",
+   "label": "tab tonoflex p\r",
+   "read": "tab tmzlar p",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_083.jpg",
+   "filename": "img 16.jpg",
+   "label": "cefeget\r",
+   "read": "cefeet",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_084.jpg",
+   "filename": "IMG_20241006_143810 - Copy.jpg",
+   "label": "bisleri\r",
+   "read": "bisleki",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_085.jpg",
+   "filename": "IMG_20241006_143132 - Copy.jpg",
+   "label": "pronaz\r",
+   "read": "prona j",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_086.jpg",
+   "filename": "img 4.jpg",
+   "label": "dicloran\r",
+   "read": "dicloren",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_087.jpg",
+   "filename": "IMG_20241006_152453.jpg",
+   "label": "nebil \r",
+   "read": "nebi",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_088.jpg",
+   "filename": "IMG_20241006_144955.jpg",
+   "label": "tab novidat\r",
+   "read": "tab novidal",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_089.jpg",
+   "filename": "IMG_20241006_151517.jpg",
+   "label": "tab ostium\r",
+   "read": "t ostium",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  }
+ ]
+}

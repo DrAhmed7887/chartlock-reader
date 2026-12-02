@@ -1,0 +1,768 @@
+{
+ "method": "Same metric code as analyze.py (realhw: line_realhw, amr: amr); transcribers saw blinded file names only. Timing not comparable (cloud models), so timing fields are dropped. \"uncertain_mark\" = the transcriber wrote \"?\" for an unreadable part.",
+ "baseline": "florence-2-base-ft q8 in the browser (realhw_florence_v1.json, amr_florence_v1.json)",
+ "models": {
+  "florence_reader": {
+   "transcriber": "onnx-community/Florence-2-base-ft",
+   "realhw_lines": {
+    "n": 89,
+    "exact_line_match": {
+     "k": 3,
+     "n": 89,
+     "p": 0.0337,
+     "lo": 0.0115,
+     "hi": 0.0945
+    },
+    "drug_name_denominator": 89,
+    "drug_exact": {
+     "k": 3,
+     "n": 89,
+     "p": 0.0337,
+     "lo": 0.0115,
+     "hi": 0.0945
+    },
+    "drug_fuzzy_ge_0.85_incl_exact": {
+     "k": 8,
+     "n": 89,
+     "p": 0.0899,
+     "lo": 0.0463,
+     "hi": 0.1675
+    },
+    "drug_fuzzy_only_not_exact": 5,
+    "dose_subset_n": 14,
+    "dose_number_exact": {
+     "k": 1,
+     "n": 14,
+     "p": 0.0714,
+     "lo": 0.0127,
+     "hi": 0.3147
+    },
+    "unit_exact": {
+     "k": 0,
+     "n": 12,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2425
+    },
+    "dose_plus_unit_exact": {
+     "k": 0,
+     "n": 12,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2425
+    },
+    "dose_misread_different_number": {
+     "k": 2,
+     "n": 14,
+     "p": 0.1429,
+     "lo": 0.0401,
+     "hi": 0.3994
+    },
+    "dose_missing_no_number_read": {
+     "k": 11,
+     "n": 14,
+     "p": 0.7857,
+     "lo": 0.5241,
+     "hi": 0.9243
+    },
+    "cer_mean": 0.6882,
+    "cer_median": 0.7143,
+    "non_dose_lines_n": 75,
+    "non_dose_lines_with_a_number_read": 12,
+    "trashed_file_included": true
+   },
+   "realhw_dose_lines": [
+    {
+     "filename": ".trashed-1730802496-IMG_20241006_151957 - Copy (2).jpg",
+     "label": "cefiget 40mg",
+     "read": "Ceffel",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_144119 - Copy.jpg",
+     "label": "tab azitma 500mg",
+     "read": "TALA",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_144408 - Copy.jpg",
+     "label": "tab nims 100mg",
+     "read": "NInS",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_144753.jpg",
+     "label": "cap caricef 40mg",
+     "read": "Cmrs",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_151556.jpg",
+     "label": "tab getryl 1mg",
+     "read": "JU. Gery",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_151638.jpg",
+     "label": "tab covam 5-80mg",
+     "read": "Jal. Goram $8.7",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_151719.jpg",
+     "label": "tab fexet 60mg",
+     "read": "Sub Fael",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_151807.jpg",
+     "label": "starcox 90",
+     "read": "Hancer 9",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_151901.jpg",
+     "label": "leflox 200mg",
+     "read": "Ler",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_152046.jpg",
+     "label": "cefiget 40mg",
+     "read": "Coffee",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_152156.jpg",
+     "label": "tab lipiget 10mg",
+     "read": "Fn",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_152333.jpg",
+     "label": "cap risek 20mg",
+     "read": "C",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_152643.jpg",
+     "label": "tab montiget 10mg",
+     "read": "R.Moupele",
+     "dose_status": "missing"
+    },
+    {
+     "filename": "IMG_20241006_153240.jpg",
+     "label": "starcox 90",
+     "read": "SHUECO.90.",
+     "dose_status": "exact"
+    }
+   ],
+   "realhw_dose_misread_by_factor_10_or_100": 1,
+   "realhw_dose_misread_marked_uncertain": 0,
+   "amr_dose_misreads": [
+    {
+     "truth_line": "Tab amoxicillin 500mg 12hrly x 5/7",
+     "read_window": " sverong 2luy x ",
+     "metric_artifact_check": "none"
+    },
+    {
+     "truth_line": "-   Tabs Folic acid 5mg daily",
+     "read_window": "e hap n 2.1g 1.6",
+     "metric_artifact_check": "none"
+    }
+   ],
+   "amr_drug_not_found_lines": [
+    "Cefuroxime 500mg bd x 5/7",
+    "Vitamin C 1000mg (Calgorit) x 20/7",
+    "Tab omeprazole 20mg PO tds",
+    "Cap Amoxicillin 500mg bds        14/7",
+    "Tab Clarithromycin 250mg bds",
+    "Diuretics: furosemide 2-4mg/kg/dose IV",
+    "oral nifedipine 0.3mg/kg/day",
+    "Furosemide 2 mg/kg/dose IV",
+    "Oral nifedipine 0.3 mg/kg/day in divided doses \u00d7 2 days",
+    "Tab Paracetamol 10 mg/kg/dose 6 hourly \u00d7 3 days",
+    "1. Tab Paracetamol 500mg",
+    "2. Tab Ibuprofen 400mg",
+    "3. Tab Folic acid 5mg",
+    "5. IM Diclofenac 75mg",
+    "Omeprazole 20 mg daily",
+    "2. Paracetamol 500 mg \u2014 1 tab every 8 hrs for 3 days",
+    "1.   Tab Artemether-Lumefantrine (20/120 mg)",
+    "2.   Tab Paracetamol 500 mg",
+    "3.   Tab Metoclopramide 10 mg",
+    "Nitrofurantoin 100mg bd x 5/7",
+    "Tab PCM 500mg 8hrly x 3/7",
+    "Tab pcm 500mg x 3/7",
+    "Tabs Labetalol 200mg bd \u00d73/7",
+    "Tabs Aldomet 500mg bd \u00d73/7",
+    "- Tabs Keppra 1g 12 hourly for 1month",
+    "- IV Metoclopramide 10mg 8 hrly for 1day",
+    "- Tab Montelukast 10mg daily for 1week",
+    "1. Syr Amoxiclav 50mg/kg in 3 divided doses x 5/7",
+    "Syr Amoxiclav 300mg (7.5mL) tids x 5/7",
+    "2. Syr vit C 5mL tds x 5/7",
+    "3. Syr PCM 7.5mL tds x 3/7",
+    "\u25cf   Loratadine tablet 10mg daily for 5 days",
+    "\u25cf   Zinc tablets 20mg daily for 10 days",
+    "\u25cf   Sildenafil \u2013 1.6 mg orally twice daily for 2 weeks",
+    "\u25cf   Furosemide \u2013 3.25 mg orally twice daily for 2 weeks",
+    "\u25cf   Spironolactone \u2013 3.125 mg orally once daily for 2 weeks",
+    "\u25cf   Vitamin C syrup \u2013 5 mL three times daily for 5 days",
+    "\u25cf   Paracetamol syrup \u2013 5 mL three times daily for 3 days",
+    "\u25cf   Piriton (chlorpheniramine) syrup - 4mg nocte for 4 days",
+    "\u25cf   Tablets Paracetamol 250 mg \u2013 orally every 6\u20138 hours for 3 days",
+    "-Intravenous Artesunate 2.4mg/kg IV STAT",
+    "1. IV Artesunate 2.4 mg/kg IV stat",
+    "3. Intravenous Paracetamol 1g",
+    "4. Tab ACT (Arthemer Lumefantrine) 80+480mg",
+    "IV Ceftriaxone 1g q12h",
+    "IV Flagyl 500mg q8h",
+    "IV ceftazidime 92mg 12hrly x1/52(1 week)",
+    "IV amikacin 14mg 12hrly x1/52",
+    "IV dexamethasone 0.9mg stat then 0.5mg dly x3/7 (3 days)",
+    "IV caffeine citrate 37mg stat then 18.5mg dly x10/7 (10days)",
+    "IV Fluids(intravenous fluid) 10% Dextrose water at 90mls/kg= 168mls in 24hours= 41mls of IVFluid 10%D/Water + 1ml of NaHCO3 3hrly at 7dpm(drops per minute)",
+    "-   IV Ceftriaxone-Sulbactam 1500mg 12hrly",
+    "-   Tabs Hydrochlorothiazide 25mg daily",
+    "-   Tabs Torsemide 40mg bd",
+    "-   Tabs Lisinopril 5mg daily",
+    "-   Tabs Amlodipine 5mg daily",
+    "-   Tabs Fesolate 200mg daily"
+   ],
+   "amr_dose_misreads_scoring_artefact": 0,
+   "realhw_lines_uncertain_marked": 0,
+   "amr_pages": {
+    "n": 62,
+    "n_images": 74,
+    "med_lines": 59,
+    "drug_exact": {
+     "k": 0,
+     "n": 59,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0611
+    },
+    "drug_fuzzy_ge_0.85_incl_exact": {
+     "k": 2,
+     "n": 59,
+     "p": 0.0339,
+     "lo": 0.0093,
+     "hi": 0.1154
+    },
+    "dose_number_exact_given_drug_found": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "dose_number_exact_of_all_med_lines": {
+     "k": 0,
+     "n": 59,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0611
+    },
+    "unit_exact_of_all_med_lines": {
+     "k": 0,
+     "n": 59,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0611
+    },
+    "dose_misread_different_number": 2,
+    "dose_missing_after_drug": 0,
+    "drug_not_found_dose_not_assessable": 57,
+    "route_lines": 22,
+    "route_exact": 0,
+    "cer_mean": 0.7557,
+    "cer_median": 0.7734,
+    "read_len_over_truth_len_mean": 0.364
+   },
+   "amr_drug_found_fuzzy": 2,
+   "realhw_drug_found_fuzzy": 8,
+   "amr_pages_uncertain_marked": 0
+  },
+  "claude": {
+   "transcriber": "Claude Sonnet (subagent vision)",
+   "realhw_lines": {
+    "n": 89,
+    "exact_line_match": {
+     "k": 21,
+     "n": 89,
+     "p": 0.236,
+     "lo": 0.1598,
+     "hi": 0.3339
+    },
+    "drug_name_denominator": 89,
+    "drug_exact": {
+     "k": 28,
+     "n": 89,
+     "p": 0.3146,
+     "lo": 0.2275,
+     "hi": 0.417
+    },
+    "drug_fuzzy_ge_0.85_incl_exact": {
+     "k": 45,
+     "n": 89,
+     "p": 0.5056,
+     "lo": 0.4037,
+     "hi": 0.6071
+    },
+    "drug_fuzzy_only_not_exact": 17,
+    "dose_subset_n": 14,
+    "dose_number_exact": {
+     "k": 7,
+     "n": 14,
+     "p": 0.5,
+     "lo": 0.268,
+     "hi": 0.732
+    },
+    "unit_exact": {
+     "k": 7,
+     "n": 12,
+     "p": 0.5833,
+     "lo": 0.3195,
+     "hi": 0.8067
+    },
+    "dose_plus_unit_exact": {
+     "k": 4,
+     "n": 12,
+     "p": 0.3333,
+     "lo": 0.1381,
+     "hi": 0.6094
+    },
+    "dose_misread_different_number": {
+     "k": 7,
+     "n": 14,
+     "p": 0.5,
+     "lo": 0.268,
+     "hi": 0.732
+    },
+    "dose_missing_no_number_read": {
+     "k": 0,
+     "n": 14,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2153
+    },
+    "cer_mean": 0.238,
+    "cer_median": 0.1818,
+    "non_dose_lines_n": 75,
+    "non_dose_lines_with_a_number_read": 0,
+    "trashed_file_included": true
+   },
+   "realhw_dose_lines": [
+    {
+     "filename": "IMG_20241006_144753.jpg",
+     "label": "cap caricef 40mg",
+     "read": "tab. cnzesef. 4m",
+     "dose_status": "misread"
+    },
+    {
+     "filename": ".trashed-1730802496-IMG_20241006_151957 - Copy (2).jpg",
+     "label": "cefiget 40mg",
+     "read": "cefpet 4mg",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_151807.jpg",
+     "label": "starcox 90",
+     "read": "hancex 90",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_152156.jpg",
+     "label": "tab lipiget 10mg",
+     "read": "tab. lipzel 10?",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_151556.jpg",
+     "label": "tab getryl 1mg",
+     "read": "tab. getyl 1mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_152046.jpg",
+     "label": "cefiget 40mg",
+     "read": "cefpet 4mg",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_153240.jpg",
+     "label": "starcox 90",
+     "read": "star cot 90",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_144408 - Copy.jpg",
+     "label": "tab nims 100mg",
+     "read": "tab njmz 1m",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_151719.jpg",
+     "label": "tab fexet 60mg",
+     "read": "tab. fexet 6?",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_152333.jpg",
+     "label": "cap risek 20mg",
+     "read": "cap. risele 20mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_152643.jpg",
+     "label": "tab montiget 10mg",
+     "read": "tab. montget 10mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_151638.jpg",
+     "label": "tab covam 5-80mg",
+     "read": "tab. covam 5/80mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_144119 - Copy.jpg",
+     "label": "tab azitma 500mg",
+     "read": "tab azithue 5m",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_151901.jpg",
+     "label": "leflox 200mg",
+     "read": "leflox 20mg",
+     "dose_status": "misread"
+    }
+   ],
+   "realhw_dose_misread_by_factor_10_or_100": 7,
+   "realhw_dose_misread_marked_uncertain": 1,
+   "amr_dose_misreads": [
+    {
+     "truth_line": "Diuretics: furosemide 2-4mg/kg/dose IV",
+     "read_window": " 2 4mg kg dose i",
+     "metric_artifact_check": "range_or_combination_dose"
+    },
+    {
+     "truth_line": "1.   Tab Artemether-Lumefantrine (20/120 mg)",
+     "read_window": " 20 120 mg 4 tab",
+     "metric_artifact_check": "range_or_combination_dose"
+    },
+    {
+     "truth_line": "Syr Amoxiclav 300mg (7.5mL) tids x 5/7",
+     "read_window": " 50mg kg in 3 di",
+     "metric_artifact_check": "drug_repeated_on_page"
+    },
+    {
+     "truth_line": "4. Tab ACT (Arthemer Lumefantrine) 80+480mg",
+     "read_window": " 80 480mg 1st do",
+     "metric_artifact_check": "range_or_combination_dose"
+    }
+   ],
+   "amr_drug_not_found_lines": [
+    "2. Paracetamol 500 mg \u2014 1 tab every 8 hrs for 3 days",
+    "\u25cf   Paracetamol syrup \u2013 5 mL three times daily for 3 days",
+    "\u25cf   Piriton (chlorpheniramine) syrup - 4mg nocte for 4 days",
+    "\u25cf   Tablets Paracetamol 250 mg \u2013 orally every 6\u20138 hours for 3 days",
+    "IV Fluids(intravenous fluid) 10% Dextrose water at 90mls/kg= 168mls in 24hours= 41mls of IVFluid 10%D/Water + 1ml of NaHCO3 3hrly at 7dpm(drops per minute)"
+   ],
+   "amr_dose_misreads_scoring_artefact": 4,
+   "realhw_lines_uncertain_marked": 8,
+   "amr_pages": {
+    "n": 62,
+    "n_images": 74,
+    "med_lines": 59,
+    "drug_exact": {
+     "k": 54,
+     "n": 59,
+     "p": 0.9153,
+     "lo": 0.8165,
+     "hi": 0.9633
+    },
+    "drug_fuzzy_ge_0.85_incl_exact": {
+     "k": 54,
+     "n": 59,
+     "p": 0.9153,
+     "lo": 0.8165,
+     "hi": 0.9633
+    },
+    "dose_number_exact_given_drug_found": {
+     "k": 50,
+     "n": 54,
+     "p": 0.9259,
+     "lo": 0.8245,
+     "hi": 0.9708
+    },
+    "dose_number_exact_of_all_med_lines": {
+     "k": 50,
+     "n": 59,
+     "p": 0.8475,
+     "lo": 0.7348,
+     "hi": 0.9176
+    },
+    "unit_exact_of_all_med_lines": {
+     "k": 50,
+     "n": 59,
+     "p": 0.8475,
+     "lo": 0.7348,
+     "hi": 0.9176
+    },
+    "dose_misread_different_number": 4,
+    "dose_missing_after_drug": 0,
+    "drug_not_found_dose_not_assessable": 5,
+    "route_lines": 22,
+    "route_exact": 15,
+    "cer_mean": 0.1271,
+    "cer_median": 0.0585,
+    "read_len_over_truth_len_mean": 0.963
+   },
+   "amr_drug_found_fuzzy": 54,
+   "realhw_drug_found_fuzzy": 45,
+   "amr_pages_uncertain_marked": 14
+  },
+  "gemini": {
+   "transcriber": "gemini",
+   "realhw_lines": {
+    "n": 89,
+    "exact_line_match": {
+     "k": 47,
+     "n": 89,
+     "p": 0.5281,
+     "lo": 0.4254,
+     "hi": 0.6285
+    },
+    "drug_name_denominator": 89,
+    "drug_exact": {
+     "k": 61,
+     "n": 89,
+     "p": 0.6854,
+     "lo": 0.583,
+     "hi": 0.7725
+    },
+    "drug_fuzzy_ge_0.85_incl_exact": {
+     "k": 69,
+     "n": 89,
+     "p": 0.7753,
+     "lo": 0.6782,
+     "hi": 0.8496
+    },
+    "drug_fuzzy_only_not_exact": 8,
+    "dose_subset_n": 14,
+    "dose_number_exact": {
+     "k": 10,
+     "n": 14,
+     "p": 0.7143,
+     "lo": 0.4535,
+     "hi": 0.8828
+    },
+    "unit_exact": {
+     "k": 11,
+     "n": 12,
+     "p": 0.9167,
+     "lo": 0.6461,
+     "hi": 0.9851
+    },
+    "dose_plus_unit_exact": {
+     "k": 8,
+     "n": 12,
+     "p": 0.6667,
+     "lo": 0.3906,
+     "hi": 0.8619
+    },
+    "dose_misread_different_number": {
+     "k": 3,
+     "n": 14,
+     "p": 0.2143,
+     "lo": 0.0757,
+     "hi": 0.4759
+    },
+    "dose_missing_no_number_read": {
+     "k": 1,
+     "n": 14,
+     "p": 0.0714,
+     "lo": 0.0127,
+     "hi": 0.3147
+    },
+    "cer_mean": 0.139,
+    "cer_median": 0.0,
+    "non_dose_lines_n": 75,
+    "non_dose_lines_with_a_number_read": 1,
+    "trashed_file_included": true
+   },
+   "realhw_dose_lines": [
+    {
+     "filename": "IMG_20241006_144753.jpg",
+     "label": "cap caricef 40mg",
+     "read": "Cap. Curesef 4? mg",
+     "dose_status": "misread"
+    },
+    {
+     "filename": ".trashed-1730802496-IMG_20241006_151957 - Copy (2).jpg",
+     "label": "cefiget 40mg",
+     "read": "Cefiget 400 mg",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_151807.jpg",
+     "label": "starcox 90",
+     "read": "Starcox 90",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_152156.jpg",
+     "label": "tab lipiget 10mg",
+     "read": "Tab. Lipiget 10 mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_151556.jpg",
+     "label": "tab getryl 1mg",
+     "read": "Tab. Getryl 1 mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_152046.jpg",
+     "label": "cefiget 40mg",
+     "read": "Cefiget 4 mg",
+     "dose_status": "misread"
+    },
+    {
+     "filename": "IMG_20241006_153240.jpg",
+     "label": "starcox 90",
+     "read": "StarCox 90",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_144408 - Copy.jpg",
+     "label": "tab nims 100mg",
+     "read": "Tab Nims 100 mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_151719.jpg",
+     "label": "tab fexet 60mg",
+     "read": "Tab. Fexet 60 mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_152333.jpg",
+     "label": "cap risek 20mg",
+     "read": "Cap. Risek 20 mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_152643.jpg",
+     "label": "tab montiget 10mg",
+     "read": "Tab. Montiget 10 mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_151638.jpg",
+     "label": "tab covam 5-80mg",
+     "read": "Tab. Covam 5/80 mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_144119 - Copy.jpg",
+     "label": "tab azitma 500mg",
+     "read": "Tab Azitma 500mg",
+     "dose_status": "exact"
+    },
+    {
+     "filename": "IMG_20241006_151901.jpg",
+     "label": "leflox 200mg",
+     "read": "Leflox ?",
+     "dose_status": "missing"
+    }
+   ],
+   "realhw_dose_misread_by_factor_10_or_100": 3,
+   "realhw_dose_misread_marked_uncertain": 1,
+   "amr_dose_misreads": [
+    {
+     "truth_line": "Diuretics: furosemide 2-4mg/kg/dose IV",
+     "read_window": " 2 4mg kg dose i",
+     "metric_artifact_check": "range_or_combination_dose"
+    },
+    {
+     "truth_line": "1.   Tab Artemether-Lumefantrine (20/120 mg)",
+     "read_window": " 20 120 mg 4 tab",
+     "metric_artifact_check": "range_or_combination_dose"
+    },
+    {
+     "truth_line": "Syr Amoxiclav 300mg (7.5mL) tids x 5/7",
+     "read_window": " 50mg kg in 3 di",
+     "metric_artifact_check": "drug_repeated_on_page"
+    },
+    {
+     "truth_line": "4. Tab ACT (Arthemer Lumefantrine) 80+480mg",
+     "read_window": " 80 480mg 1st do",
+     "metric_artifact_check": "range_or_combination_dose"
+    }
+   ],
+   "amr_drug_not_found_lines": [
+    "2. Paracetamol 500 mg \u2014 1 tab every 8 hrs for 3 days",
+    "\u25cf   Paracetamol syrup \u2013 5 mL three times daily for 3 days",
+    "\u25cf   Piriton (chlorpheniramine) syrup - 4mg nocte for 4 days",
+    "\u25cf   Tablets Paracetamol 250 mg \u2013 orally every 6\u20138 hours for 3 days",
+    "IV Fluids(intravenous fluid) 10% Dextrose water at 90mls/kg= 168mls in 24hours= 41mls of IVFluid 10%D/Water + 1ml of NaHCO3 3hrly at 7dpm(drops per minute)"
+   ],
+   "amr_dose_misreads_scoring_artefact": 4,
+   "realhw_lines_uncertain_marked": 17,
+   "amr_pages": {
+    "n": 62,
+    "n_images": 74,
+    "med_lines": 59,
+    "drug_exact": {
+     "k": 52,
+     "n": 59,
+     "p": 0.8814,
+     "lo": 0.7748,
+     "hi": 0.9413
+    },
+    "drug_fuzzy_ge_0.85_incl_exact": {
+     "k": 54,
+     "n": 59,
+     "p": 0.9153,
+     "lo": 0.8165,
+     "hi": 0.9633
+    },
+    "dose_number_exact_given_drug_found": {
+     "k": 50,
+     "n": 54,
+     "p": 0.9259,
+     "lo": 0.8245,
+     "hi": 0.9708
+    },
+    "dose_number_exact_of_all_med_lines": {
+     "k": 50,
+     "n": 59,
+     "p": 0.8475,
+     "lo": 0.7348,
+     "hi": 0.9176
+    },
+    "unit_exact_of_all_med_lines": {
+     "k": 50,
+     "n": 59,
+     "p": 0.8475,
+     "lo": 0.7348,
+     "hi": 0.9176
+    },
+    "dose_misread_different_number": 4,
+    "dose_missing_after_drug": 0,
+    "drug_not_found_dose_not_assessable": 5,
+    "route_lines": 22,
+    "route_exact": 15,
+    "cer_mean": 0.1174,
+    "cer_median": 0.0559,
+    "read_len_over_truth_len_mean": 0.963
+   },
+   "amr_drug_found_fuzzy": 54,
+   "realhw_drug_found_fuzzy": 69,
+   "amr_pages_uncertain_marked": 11
+  }
+ }
+}

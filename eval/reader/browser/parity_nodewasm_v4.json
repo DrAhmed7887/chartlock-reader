@@ -1,0 +1,128 @@
+{
+ "method": "eval/reader/node/read_florence_wasm.mjs (Transformers.js 3.8.1 web build + onnxruntime-web WASM, q8, 1 thread) vs live headless Chrome reads in parity_v2.json",
+ "n": 20,
+ "exact_matches": 20,
+ "per_image": [
+  {
+   "id": "B101",
+   "browser_text": "mophine 6mg iv 22:39",
+   "node_wasm_text": "mophine 6mg iv 22:39",
+   "exact_match": true
+  },
+  {
+   "id": "A025",
+   "browser_text": "toradol 15mg n @ 1:52pm",
+   "node_wasm_text": "toradol 15mg n @ 1:52pm",
+   "exact_match": true
+  },
+  {
+   "id": "B108",
+   "browser_text": "rocephin 100ong IV @ 3:31pm",
+   "node_wasm_text": "rocephin 100ong IV @ 3:31pm",
+   "exact_match": true
+  },
+  {
+   "id": "D219",
+   "browser_text": "14:36 ciprofloxacin 100 mg IV",
+   "node_wasm_text": "14:36 ciprofloxacin 100 mg IV",
+   "exact_match": true
+  },
+  {
+   "id": "B144",
+   "browser_text": "2178-07-04 0335 vancomycin 1000mg iv",
+   "node_wasm_text": "2178-07-04 0335 vancomycin 1000mg iv",
+   "exact_match": true
+  },
+  {
+   "id": "A073",
+   "browser_text": "214-09-20 02:36 otreide 100mg IV",
+   "node_wasm_text": "214-09-20 02:36 otreide 100mg IV",
+   "exact_match": true
+  },
+  {
+   "id": "C163",
+   "browser_text": "ceepime I mg IV 20:57",
+   "node_wasm_text": "ceepime I mg IV 20:57",
+   "exact_match": true
+  },
+  {
+   "id": "A037",
+   "browser_text": "Vanc 1000 mg IV 1734",
+   "node_wasm_text": "Vanc 1000 mg IV 1734",
+   "exact_match": true
+  },
+  {
+   "id": "C171",
+   "browser_text": "acetaminophen PO 04:36",
+   "node_wasm_text": "acetaminophen PO 04:36",
+   "exact_match": true
+  },
+  {
+   "id": "A030",
+   "browser_text": "duramorph 6mg IV 16:00",
+   "node_wasm_text": "duramorph 6mg IV 16:00",
+   "exact_match": true
+  },
+  {
+   "id": "A007",
+   "browser_text": "lorazepam Img IV @ 6:10am",
+   "node_wasm_text": "lorazepam Img IV @ 6:10am",
+   "exact_match": true
+  },
+  {
+   "id": "C197",
+   "browser_text": "pt given acetaminophen earlier",
+   "node_wasm_text": "pt given acetaminophen earlier",
+   "exact_match": true
+  },
+  {
+   "id": "A074",
+   "browser_text": "fentanyl 50mg n @ 1:23am",
+   "node_wasm_text": "fentanyl 50mg n @ 1:23am",
+   "exact_match": true
+  },
+  {
+   "id": "A065",
+   "browser_text": "2137-01-01 06:15 cefriaxone 1000mg in",
+   "node_wasm_text": "2137-01-01 06:15 cefriaxone 1000mg in",
+   "exact_match": true
+  },
+  {
+   "id": "A060",
+   "browser_text": "midazolm 2 mg iv 0032",
+   "node_wasm_text": "midazolm 2 mg iv 0032",
+   "exact_match": true
+  },
+  {
+   "id": "A038",
+   "browser_text": "kcl 2omeq PO 23:48",
+   "node_wasm_text": "kcl 2omeq PO 23:48",
+   "exact_match": true
+  },
+  {
+   "id": "C196",
+   "browser_text": "pt given nitroglyerin earlier",
+   "node_wasm_text": "pt given nitroglyerin earlier",
+   "exact_match": true
+  },
+  {
+   "id": "A028",
+   "browser_text": "21192-05-11 22:48 zofran 4mg IV",
+   "node_wasm_text": "21192-05-11 22:48 zofran 4mg IV",
+   "exact_match": true
+  },
+  {
+   "id": "C181",
+   "browser_text": "di3eepam 5mg IV",
+   "node_wasm_text": "di3eepam 5mg IV",
+   "exact_match": true
+  },
+  {
+   "id": "D237",
+   "browser_text": "thiamine-100g iv 17:03",
+   "node_wasm_text": "thiamine-100g iv 17:03",
+   "exact_match": true
+  }
+ ],
+ "previous_onnxruntime_node_exact_matches": 8
+}

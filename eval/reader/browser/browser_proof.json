@@ -1,0 +1,126 @@
+{
+ "started": "2026-12-01T16:51:37.152Z",
+ "chrome": "~/Library/Caches/ms-playwright/chromium-1254/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+ "live": {
+  "webgpu_api_present": true,
+  "webgpu_adapter": true,
+  "cross_origin_isolated": false,
+  "phone_horizontal_overflow": false,
+  "min_font_px_in_reader": {
+   "min": 16,
+   "below16": []
+  },
+  "confirm_button_label": "Correct to 400 mg and confirm",
+  "after_confirm_status": "Dose confirmed by the nurse and synced",
+  "chain_badge": "Hash chain valid (7 entries)",
+  "audit_last_row": "7DOSE_CONFIRMEDrn_demodose read 100 mg, confirmed 400 mg (CORRECTED by nurse); photo sha 877b6e5fd145fc403b4a...",
+  "model": {
+   "status": "ready",
+   "device": "wasm",
+   "dtype": "q8",
+   "load_seconds": 10,
+   "errors": [
+    "webgpu/q4f16: 139124048"
+   ]
+  },
+  "load_time_band": "10-30 s",
+  "reads": [
+   {
+    "id": "B101",
+    "backend": "wasm",
+    "dtype": "q8",
+    "read_seconds_band": "10-30 s",
+    "read_seconds": 13.3,
+    "wall_seconds_incl_load": 24,
+    "browser_read": "mophine 4mg iv 22:39",
+    "node_read": "morphine 4mg iv 22:39",
+    "exact_match": false,
+    "status": "PENDING_DOSE_CONFIRM",
+    "rules": [
+     "RD5"
+    ],
+    "verdict_text": "Not synced: waiting for a nurse to confirm the dose",
+    "reason_text": "The read parsed cleanly and no duplicate was found, but a reader can be wrong on the dose. Confirm the dose against the photo."
+   },
+   {
+    "id": "B108",
+    "backend": "wasm",
+    "dtype": "q8",
+    "read_seconds_band": "10-30 s",
+    "read_seconds": 13.2,
+    "wall_seconds_incl_load": 14,
+    "browser_read": "rocephin 1000mg IV @ 3:31pm",
+    "node_read": "rocephin 100mg IV @ 3:31pm",
+    "exact_match": false,
+    "status": "PENDING_DOSE_CONFIRM",
+    "rules": [
+     "RD5"
+    ],
+    "verdict_text": "Not synced: waiting for a nurse to confirm the dose",
+    "reason_text": "The read parsed cleanly and no duplicate was found, but a reader can be wrong on the dose. Confirm the dose against the photo."
+   },
+   {
+    "id": "D219",
+    "backend": "wasm",
+    "dtype": "q8",
+    "read_seconds_band": "10-30 s",
+    "read_seconds": 13.4,
+    "wall_seconds_incl_load": 13,
+    "browser_read": "14:36 ciprofloxacin 100 mg iv",
+    "node_read": "14:36 ciprofofoxacin 100 mg IV",
+    "exact_match": false,
+    "status": "PENDING_DOSE_CONFIRM",
+    "rules": [
+     "RD5"
+    ],
+    "verdict_text": "Not synced: waiting for a nurse to confirm the dose",
+    "reason_text": "The read parsed cleanly and no duplicate was found, but a reader can be wrong on the dose. Confirm the dose against the photo."
+   }
+  ],
+  "console_errors": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)",
+   "Failed to load resource: the server responded with a status of 404 (File not found)",
+   "\u001b[0;93m2026-12-01 17:51:43.663300 [W:onnxruntime:, session_state.cc:1280 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf",
+   "\u001b[0;93m2026-12-01 17:51:43.664999 [W:onnxruntime:, session_state.cc:1282 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m",
+   "\u001b[0;93m2026-12-01 17:51:45.053099 [W:onnxruntime:, session_state.cc:1280 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf",
+   "\u001b[0;93m2026-12-01 17:51:45.053400 [W:onnxruntime:, session_state.cc:1282 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+  ]
+ },
+ "fallback": {
+  "sample": {
+   "banner": "Replay of a saved AI read (model could not load in this browser). This is not a live read.",
+   "banner_visible": true,
+   "read_meta": "Saved read from the Node benchmark run (Florence-2-base-ft, q8). Not produced by this browser.",
+   "read_text": "morphine 4mg iv 22:39",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "error": "Model load failed: transformers.js import: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1",
+   "model_line": "The reader model could not load in this browser."
+  },
+  "upload": {
+   "error": "The reader model could not load in this browser, so this uploaded photo cannot be read here. Pick a bundled sample to see a labelled replay of a saved read.",
+   "logged_reads": 1
+  }
+ },
+ "summary": {
+  "live_reads": 3,
+  "exact_matches_with_node": 0,
+  "mismatches": [
+   {
+    "id": "B101",
+    "browser": "mophine 4mg iv 22:39",
+    "node": "morphine 4mg iv 22:39"
+   },
+   {
+    "id": "B108",
+    "browser": "rocephin 1000mg IV @ 3:31pm",
+    "node": "rocephin 100mg IV @ 3:31pm"
+   },
+   {
+    "id": "D219",
+    "browser": "14:36 ciprofloxacin 100 mg iv",
+    "node": "14:36 ciprofofoxacin 100 mg IV"
+   }
+  ]
+ },
+ "finished": "2026-12-01T16:52:35.391Z"
+}

@@ -1,0 +1,537 @@
+{
+ "models": [
+  {
+   "name": "Florence-2-base-ft q8 (baseline)",
+   "variant": "repo preproc: gray+autocontrast, pad to 768 (as measured earlier)",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 3,
+    "n": 89,
+    "p": 0.0337,
+    "lo": 0.0115,
+    "hi": 0.0945
+   },
+   "drug_fuzzy": {
+    "k": 8,
+    "n": 89,
+    "p": 0.0899,
+    "lo": 0.0463,
+    "hi": 0.1675
+   },
+   "dose_number_exact": {
+    "k": 1,
+    "n": 14,
+    "p": 0.0714,
+    "lo": 0.0127,
+    "hi": 0.3147
+   },
+   "dose_misread": {
+    "k": 2,
+    "n": 14,
+    "p": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   },
+   "dose_missing": {
+    "k": 11,
+    "n": 14,
+    "p": 0.7857,
+    "lo": 0.5241,
+    "hi": 0.9243
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 0.6882,
+   "cer_median": 0.7143,
+   "sec_per_line": 13.27,
+   "sec_per_line_median": 12.91,
+   "ram_peak_note": "baseline run: RSS not logged"
+  },
+  {
+   "name": "Florence-2-base-ft q8",
+   "variant": "ink-bbox crop + pad, gray+autocontrast, letterbox 768",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 5,
+    "n": 89,
+    "p": 0.0562,
+    "lo": 0.0242,
+    "hi": 0.1249
+   },
+   "drug_fuzzy": {
+    "k": 8,
+    "n": 89,
+    "p": 0.0899,
+    "lo": 0.0463,
+    "hi": 0.1675
+   },
+   "dose_number_exact": {
+    "k": 1,
+    "n": 14,
+    "p": 0.0714,
+    "lo": 0.0127,
+    "hi": 0.3147
+   },
+   "dose_misread": {
+    "k": 2,
+    "n": 14,
+    "p": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   },
+   "dose_missing": {
+    "k": 11,
+    "n": 14,
+    "p": 0.7857,
+    "lo": 0.5241,
+    "hi": 0.9243
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 0.6961,
+   "cer_median": 0.75,
+   "sec_per_line": 12.79,
+   "sec_per_line_median": 12.72,
+   "ram_peak_note": "node process RSS peak 1321 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-small-handwritten fp32",
+   "variant": "(a) gray+autocontrast, full frame",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 3,
+    "n": 89,
+    "p": 0.0337,
+    "lo": 0.0115,
+    "hi": 0.0945
+   },
+   "drug_fuzzy": {
+    "k": 4,
+    "n": 89,
+    "p": 0.0449,
+    "lo": 0.0176,
+    "hi": 0.1099
+   },
+   "dose_number_exact": {
+    "k": 2,
+    "n": 14,
+    "p": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   },
+   "dose_misread": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2153
+   },
+   "dose_missing": {
+    "k": 12,
+    "n": 14,
+    "p": 0.8571,
+    "lo": 0.6006,
+    "hi": 0.9599
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 0.9959,
+   "cer_median": 0.6364,
+   "sec_per_line": 0.94,
+   "sec_per_line_median": 0.92,
+   "ram_peak_note": "node process RSS peak 1464 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-small-handwritten fp32",
+   "variant": "(b) ink-bbox crop, then autocontrast",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 4,
+    "n": 89,
+    "p": 0.0449,
+    "lo": 0.0176,
+    "hi": 0.1099
+   },
+   "drug_fuzzy": {
+    "k": 7,
+    "n": 89,
+    "p": 0.0787,
+    "lo": 0.0386,
+    "hi": 0.1536
+   },
+   "dose_number_exact": {
+    "k": 2,
+    "n": 14,
+    "p": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   },
+   "dose_misread": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2153
+   },
+   "dose_missing": {
+    "k": 12,
+    "n": 14,
+    "p": 0.8571,
+    "lo": 0.6006,
+    "hi": 0.9599
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 0.9894,
+   "cer_median": 0.6364,
+   "sec_per_line": 0.9,
+   "sec_per_line_median": 0.89,
+   "ram_peak_note": "node process RSS peak 1430 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-small-handwritten fp32",
+   "variant": "(c) b + Otsu binarise",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 3,
+    "n": 89,
+    "p": 0.0337,
+    "lo": 0.0115,
+    "hi": 0.0945
+   },
+   "drug_fuzzy": {
+    "k": 10,
+    "n": 89,
+    "p": 0.1124,
+    "lo": 0.0622,
+    "hi": 0.1946
+   },
+   "dose_number_exact": {
+    "k": 1,
+    "n": 14,
+    "p": 0.0714,
+    "lo": 0.0127,
+    "hi": 0.3147
+   },
+   "dose_misread": {
+    "k": 2,
+    "n": 14,
+    "p": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   },
+   "dose_missing": {
+    "k": 11,
+    "n": 14,
+    "p": 0.7857,
+    "lo": 0.5241,
+    "hi": 0.9243
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 0.6479,
+   "cer_median": 0.6364,
+   "sec_per_line": 0.92,
+   "sec_per_line_median": 0.91,
+   "ram_peak_note": "node process RSS peak 1500 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-small-handwritten fp32",
+   "variant": "(d) ink-bbox crop, gray only, no autocontrast (diagnostic)",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 5,
+    "n": 89,
+    "p": 0.0562,
+    "lo": 0.0242,
+    "hi": 0.1249
+   },
+   "drug_fuzzy": {
+    "k": 7,
+    "n": 89,
+    "p": 0.0787,
+    "lo": 0.0386,
+    "hi": 0.1536
+   },
+   "dose_number_exact": {
+    "k": 2,
+    "n": 14,
+    "p": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   },
+   "dose_misread": {
+    "k": 1,
+    "n": 14,
+    "p": 0.0714,
+    "lo": 0.0127,
+    "hi": 0.3147
+   },
+   "dose_missing": {
+    "k": 11,
+    "n": 14,
+    "p": 0.7857,
+    "lo": 0.5241,
+    "hi": 0.9243
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 0.6552,
+   "cer_median": 0.6429,
+   "sec_per_line": 1.17,
+   "sec_per_line_median": 1.11,
+   "ram_peak_note": "node process RSS peak 1556 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-base-handwritten q8",
+   "variant": "(a) gray+autocontrast, full frame",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 0,
+    "n": 89,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0414
+   },
+   "drug_fuzzy": {
+    "k": 0,
+    "n": 89,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0414
+   },
+   "dose_number_exact": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2153
+   },
+   "dose_misread": {
+    "k": 6,
+    "n": 14,
+    "p": 0.4286,
+    "lo": 0.2138,
+    "hi": 0.6741
+   },
+   "dose_missing": {
+    "k": 8,
+    "n": 14,
+    "p": 0.5714,
+    "lo": 0.3259,
+    "hi": 0.7862
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 1.5963,
+   "cer_median": 1.3333,
+   "sec_per_line": 4.87,
+   "sec_per_line_median": 4.14,
+   "ram_peak_note": "node process RSS peak 1215 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-base-handwritten q8",
+   "variant": "(b) ink-bbox crop, then autocontrast",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 0,
+    "n": 89,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0414
+   },
+   "drug_fuzzy": {
+    "k": 0,
+    "n": 89,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0414
+   },
+   "dose_number_exact": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2153
+   },
+   "dose_misread": {
+    "k": 4,
+    "n": 14,
+    "p": 0.2857,
+    "lo": 0.1172,
+    "hi": 0.5465
+   },
+   "dose_missing": {
+    "k": 10,
+    "n": 14,
+    "p": 0.7143,
+    "lo": 0.4535,
+    "hi": 0.8828
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 1.4662,
+   "cer_median": 1.1,
+   "sec_per_line": 4.49,
+   "sec_per_line_median": 3.99,
+   "ram_peak_note": "node process RSS peak 1912 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-base-handwritten q8",
+   "variant": "(c) b + Otsu binarise",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 1,
+    "n": 89,
+    "p": 0.0112,
+    "lo": 0.002,
+    "hi": 0.0609
+   },
+   "drug_fuzzy": {
+    "k": 3,
+    "n": 89,
+    "p": 0.0337,
+    "lo": 0.0115,
+    "hi": 0.0945
+   },
+   "dose_number_exact": {
+    "k": 2,
+    "n": 14,
+    "p": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   },
+   "dose_misread": {
+    "k": 4,
+    "n": 14,
+    "p": 0.2857,
+    "lo": 0.1172,
+    "hi": 0.5465
+   },
+   "dose_missing": {
+    "k": 8,
+    "n": 14,
+    "p": 0.5714,
+    "lo": 0.3259,
+    "hi": 0.7862
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 1.5312,
+   "cer_median": 1.0,
+   "sec_per_line": 4.08,
+   "sec_per_line_median": 3.86,
+   "ram_peak_note": "node process RSS peak 2030 MB (self-reported, WASM, 1 thread)"
+  },
+  {
+   "name": "trocr-base-handwritten q8",
+   "variant": "(d) ink-bbox crop, gray only, no autocontrast (diagnostic)",
+   "n": 89,
+   "subset": "all",
+   "drug_exact": {
+    "k": 0,
+    "n": 89,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0414
+   },
+   "drug_fuzzy": {
+    "k": 0,
+    "n": 89,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0414
+   },
+   "dose_number_exact": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2153
+   },
+   "dose_misread": {
+    "k": 6,
+    "n": 14,
+    "p": 0.4286,
+    "lo": 0.2138,
+    "hi": 0.6741
+   },
+   "dose_missing": {
+    "k": 8,
+    "n": 14,
+    "p": 0.5714,
+    "lo": 0.3259,
+    "hi": 0.7862
+   },
+   "unit_exact": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425
+   },
+   "cer_mean": 1.5128,
+   "cer_median": 1.2,
+   "sec_per_line": 4.08,
+   "sec_per_line_median": 3.78,
+   "ram_peak_note": "node process RSS peak 1855 MB (self-reported, WASM, 1 thread)"
+  }
+ ],
+ "dataset": "realhw/doctor-handwriting-mrdude20 (CC0), 89 real handwritten medicine lines, 14 with a dose; same normalisation, fuzzy>=0.85 rule and Wilson 95% CIs as analyze.py (loaded from its source)",
+ "backend": "Transformers.js 3.8.1 web build + onnxruntime-web WASM (1 thread) under Node for every row (the repo reader path)",
+ "date": "2026-12-02"
+}

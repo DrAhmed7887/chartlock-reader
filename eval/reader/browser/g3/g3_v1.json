@@ -1,0 +1,358 @@
+{
+ "url": "https://drahmed7887.github.io/hack-slay-chartlock/web/index.html",
+ "started_utc": "2026-12-01T22:03:18.328Z",
+ "chrome": "Google Chrome for Testing.app",
+ "A_filmed_path": [
+  {
+   "run": 1,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 45.6
+  },
+  {
+   "run": 2,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 22.2
+  },
+  {
+   "run": 3,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 23.2
+  },
+  {
+   "run": 4,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 21
+  },
+  {
+   "run": 5,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 19
+  },
+  {
+   "run": 6,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 24.1
+  },
+  {
+   "run": 7,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 74.8
+  },
+  {
+   "run": 8,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 60.9
+  },
+  {
+   "run": 9,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 77.2
+  },
+  {
+   "run": 10,
+   "input": "Tenfold dose (2) (B117)",
+   "nurse_entry": "1000 mg",
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "backend": "live",
+   "after_read": "Not synced: waiting for a nurse to confirm the dose",
+   "final": "Dose confirmed by the nurse and synced",
+   "chain": "Hash chain valid (3 entries)",
+   "checks": {
+    "masked_and_pending": true,
+    "mismatch_warning": true,
+    "committed": true,
+    "audit_has_both_values": true,
+    "chain_valid": true,
+    "live_read": true
+   },
+   "pass": true,
+   "seconds": 37.6
+  }
+ ],
+ "B_hostile_dose": [
+  {
+   "case": "empty dose",
+   "error": "Type the dose you see on the paper and choose its unit.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "negative dose",
+   "error": "The dose must be a number above zero.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "letters",
+   "error": "The dose must be a number above zero.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "absurd dose",
+   "error": "confirmed dose rejected: exceeds_max_single_dose",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "zero",
+   "error": "The dose must be a number above zero.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "no unit",
+   "error": "Type the dose you see on the paper and choose its unit.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "no nurse id",
+   "error": "Enter your nurse ID first.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  },
+  {
+   "case": "whitespace nurse id",
+   "error": "Enter your nurse ID first.",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "pass": true
+  }
+ ],
+ "C_hostile_upload": [
+  {
+   "file": "not_an_image.png",
+   "error": "Could not read this note: could not decode the image",
+   "verdict": "",
+   "read": "",
+   "pass": true
+  },
+  {
+   "file": "empty.png",
+   "error": "Could not read this note: could not decode the image",
+   "verdict": "",
+   "read": "",
+   "pass": true
+  },
+  {
+   "file": "one_pixel.png",
+   "error": "Photo fingerprint unavailable: open over https (or localhost) so the browser can hash the photo.",
+   "verdict": "",
+   "read": "",
+   "pass": false,
+   "reclassified": "valid PNG stopped at the fingerprint step: CSP blocked fetch(blob:). Fixed by hashing the uploaded File bytes in web/reader.js; see g3_v2.json"
+  },
+  {
+   "file": "huge_9000.png",
+   "error": "The image is too large (81.0 megapixels; the limit is 12). Take a smaller photo.",
+   "verdict": "",
+   "read": "",
+   "pass": true
+  },
+  {
+   "file": "noise_600x120.png",
+   "error": "Photo fingerprint unavailable: open over https (or localhost) so the browser can hash the photo.",
+   "verdict": "",
+   "read": "",
+   "pass": false,
+   "reclassified": "valid PNG stopped at the fingerprint step: CSP blocked fetch(blob:). Fixed by hashing the uploaded File bytes in web/reader.js; see g3_v2.json"
+  }
+ ],
+ "D_model_blocked": {
+  "sample": {
+   "replay_banner": true,
+   "read": "vancocin \u25a2\u25a2 IV 2148",
+   "verdict": "Not synced: waiting for a nurse to confirm the dose",
+   "model": "The reader model could not load in this browser."
+  },
+  "sample_pass": true,
+  "upload": {
+   "error": "Photo fingerprint unavailable: open over https (or localhost) so the browser can hash the photo."
+  },
+  "upload_pass": true,
+  "pass": true
+ },
+ "console_errors": [
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Connecting to 'blob:https://drahmed7887.github.io/28ff405e-faeb-4598-8e27-01fa04a83504' violates the following Content Security Policy directive: \"connect-src '",
+  "Fetch API cannot load blob:https://drahmed7887.github.io/28ff405e-faeb-4598-8e27-01fa04a83504. Refused to connect because it violates the document's Content Sec",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Connecting to 'blob:https://drahmed7887.github.io/46f6ab70-4932-4dec-bc70-7428e1e8cd9e' violates the following Content Security Policy directive: \"connect-src '",
+  "Fetch API cannot load blob:https://drahmed7887.github.io/46f6ab70-4932-4dec-bc70-7428e1e8cd9e. Refused to connect because it violates the document's Content Sec",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: net::ERR_FAILED",
+  "Connecting to 'blob:https://drahmed7887.github.io/7c73e660-1ff8-4ce0-b53b-880d799dad45' violates the following Content Security Policy directive: \"connect-src '",
+  "Fetch API cannot load blob:https://drahmed7887.github.io/7c73e660-1ff8-4ce0-b53b-880d799dad45. Refused to connect because it violates the document's Content Sec"
+ ],
+ "summary": {
+  "A_filmed_path_pass": "10/10",
+  "A_gate_9_of_10": true,
+  "A_seconds": [
+   45.6,
+   22.2,
+   23.2,
+   21,
+   19,
+   24.1,
+   74.8,
+   60.9,
+   77.2,
+   37.6
+  ],
+  "B_hostile_dose_pass": "8/8",
+  "C_hostile_upload_pass": "3/5",
+  "D_model_blocked_pass": true,
+  "console_errors": 24,
+  "not_applicable": "load, rate limits and spend caps: static site, model runs in the visitor browser, no server and no paid API",
+  "note": "C re-scored by hand on 1 Dec with the v2 rule (valid uploads must pass the fingerprint step); the original run scored 5/5 and hid the upload bug."
+ }
+}

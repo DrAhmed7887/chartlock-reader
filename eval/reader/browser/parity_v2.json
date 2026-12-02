@@ -1,0 +1,335 @@
+{
+ "started": "2026-12-01T17:03:34.328Z",
+ "method": "headless Chrome for Testing, Transformers.js 3.8.1, Florence-2-base-ft WASM q8 (?backends=wasm:q8), shared web/reader_preproc.mjs",
+ "ids": [
+  "B101",
+  "A025",
+  "B108",
+  "D219",
+  "B144",
+  "A073",
+  "C163",
+  "A037",
+  "C171",
+  "A030",
+  "A007",
+  "C197",
+  "A074",
+  "A065",
+  "A060",
+  "A038",
+  "C196",
+  "A028",
+  "C181",
+  "D237"
+ ],
+ "per_image": [
+  {
+   "id": "B101",
+   "source": "web_sample",
+   "node_text": "mophine 4mg iv 22:39",
+   "browser_text": "mophine 6mg iv 22:39",
+   "exact_match": false,
+   "cer_between": 0.05,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.9
+  },
+  {
+   "id": "A025",
+   "source": "web_sample",
+   "node_text": "toradol 15mg n @ 1:52pm",
+   "browser_text": "toradol 15mg n @ 1:52pm",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.7
+  },
+  {
+   "id": "B108",
+   "source": "web_sample",
+   "node_text": "rocephin 1000mg IV @ 3:31pm",
+   "browser_text": "rocephin 100ong IV @ 3:31pm",
+   "exact_match": false,
+   "cer_between": 0.074,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 14
+  },
+  {
+   "id": "D219",
+   "source": "web_sample",
+   "node_text": "14:36 ciprofloxacin 100 mg IV",
+   "browser_text": "14:36 ciprofloxacin 100 mg IV",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 13.2
+  },
+  {
+   "id": "B144",
+   "source": "web_sample",
+   "node_text": "2178-07-04 03:35 vancomycin 1000mg iv",
+   "browser_text": "2178-07-04 0335 vancomycin 1000mg iv",
+   "exact_match": false,
+   "cer_between": 0.027,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 13
+  },
+  {
+   "id": "A073",
+   "source": "web_sample",
+   "node_text": "214-09-20 02:36 ottreotide 100mg 1V",
+   "browser_text": "214-09-20 02:36 otreide 100mg IV",
+   "exact_match": false,
+   "cer_between": 0.114,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.8
+  },
+  {
+   "id": "C163",
+   "source": "web_sample",
+   "node_text": "cefepime! mg IV 20:57",
+   "browser_text": "ceepime I mg IV 20:57",
+   "exact_match": false,
+   "cer_between": 0.143,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.6
+  },
+  {
+   "id": "A037",
+   "source": "web_sample",
+   "node_text": "Vanc 1000 mg IV 1734",
+   "browser_text": "Vanc 1000 mg IV 1734",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.7
+  },
+  {
+   "id": "C171",
+   "source": "seed42_pick",
+   "node_text": "acetaminophen PO 04:36",
+   "browser_text": "acetaminophen PO 04:36",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.6
+  },
+  {
+   "id": "A030",
+   "source": "seed42_pick",
+   "node_text": "duramorph 4mg IV 16:00",
+   "browser_text": "duramorph 6mg IV 16:00",
+   "exact_match": false,
+   "cer_between": 0.045,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.7
+  },
+  {
+   "id": "A007",
+   "source": "seed42_pick",
+   "node_text": "lorazepam IMg v @ 6:10am",
+   "browser_text": "lorazepam Img IV @ 6:10am",
+   "exact_match": false,
+   "cer_between": 0.125,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.7
+  },
+  {
+   "id": "C197",
+   "source": "seed42_pick",
+   "node_text": "pt given acetaminophen earlier",
+   "browser_text": "pt given acetaminophen earlier",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.6
+  },
+  {
+   "id": "A074",
+   "source": "seed42_pick",
+   "node_text": "fentanyl 50mg n @123am",
+   "browser_text": "fentanyl 50mg n @ 1:23am",
+   "exact_match": false,
+   "cer_between": 0.091,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.9
+  },
+  {
+   "id": "A065",
+   "source": "seed42_pick",
+   "node_text": "213-01-01 06:15 cefriaxone 1000mg in",
+   "browser_text": "2137-01-01 06:15 cefriaxone 1000mg in",
+   "exact_match": false,
+   "cer_between": 0.028,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 13
+  },
+  {
+   "id": "A060",
+   "source": "seed42_pick",
+   "node_text": "midazolm 2 mg iv 0032",
+   "browser_text": "midazolm 2 mg iv 0032",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.7
+  },
+  {
+   "id": "A038",
+   "source": "seed42_pick",
+   "node_text": "kcl 2omeg Po 23:48",
+   "browser_text": "kcl 2omeq PO 23:48",
+   "exact_match": false,
+   "cer_between": 0.111,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.6
+  },
+  {
+   "id": "C196",
+   "source": "seed42_pick",
+   "node_text": "pt given mitroglycerin earlier",
+   "browser_text": "pt given nitroglyerin earlier",
+   "exact_match": false,
+   "cer_between": 0.067,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.6
+  },
+  {
+   "id": "A028",
+   "source": "seed42_pick",
+   "node_text": "21192-05-11 22:48 zofran 4mg IV",
+   "browser_text": "21192-05-11 22:48 zofran 4mg IV",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.7
+  },
+  {
+   "id": "C181",
+   "source": "seed42_pick",
+   "node_text": "di3eepam 5mg IV",
+   "browser_text": "di3eepam 5mg IV",
+   "exact_match": true,
+   "cer_between": 0,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.6
+  },
+  {
+   "id": "D237",
+   "source": "seed42_pick",
+   "node_text": "thiamine-toong iv 17:03",
+   "browser_text": "thiamine-100g iv 17:03",
+   "exact_match": false,
+   "cer_between": 0.174,
+   "backend": "wasm",
+   "dtype": "q8",
+   "read_seconds": 12.6
+  }
+ ],
+ "model": {
+  "status": "ready",
+  "device": "wasm",
+  "dtype": "q8",
+  "errors": []
+ },
+ "summary": {
+  "n": 20,
+  "exact_matches": 8,
+  "match_rate": 0.4,
+  "mean_cer_between": 0.052,
+  "mismatches": [
+   {
+    "id": "B101",
+    "node": "mophine 4mg iv 22:39",
+    "browser": "mophine 6mg iv 22:39",
+    "cer": 0.05
+   },
+   {
+    "id": "B108",
+    "node": "rocephin 1000mg IV @ 3:31pm",
+    "browser": "rocephin 100ong IV @ 3:31pm",
+    "cer": 0.074
+   },
+   {
+    "id": "B144",
+    "node": "2178-07-04 03:35 vancomycin 1000mg iv",
+    "browser": "2178-07-04 0335 vancomycin 1000mg iv",
+    "cer": 0.027
+   },
+   {
+    "id": "A073",
+    "node": "214-09-20 02:36 ottreotide 100mg 1V",
+    "browser": "214-09-20 02:36 otreide 100mg IV",
+    "cer": 0.114
+   },
+   {
+    "id": "C163",
+    "node": "cefepime! mg IV 20:57",
+    "browser": "ceepime I mg IV 20:57",
+    "cer": 0.143
+   },
+   {
+    "id": "A030",
+    "node": "duramorph 4mg IV 16:00",
+    "browser": "duramorph 6mg IV 16:00",
+    "cer": 0.045
+   },
+   {
+    "id": "A007",
+    "node": "lorazepam IMg v @ 6:10am",
+    "browser": "lorazepam Img IV @ 6:10am",
+    "cer": 0.125
+   },
+   {
+    "id": "A074",
+    "node": "fentanyl 50mg n @123am",
+    "browser": "fentanyl 50mg n @ 1:23am",
+    "cer": 0.091
+   },
+   {
+    "id": "A065",
+    "node": "213-01-01 06:15 cefriaxone 1000mg in",
+    "browser": "2137-01-01 06:15 cefriaxone 1000mg in",
+    "cer": 0.028
+   },
+   {
+    "id": "A038",
+    "node": "kcl 2omeg Po 23:48",
+    "browser": "kcl 2omeq PO 23:48",
+    "cer": 0.111
+   },
+   {
+    "id": "C196",
+    "node": "pt given mitroglycerin earlier",
+    "browser": "pt given nitroglyerin earlier",
+    "cer": 0.067
+   },
+   {
+    "id": "D237",
+    "node": "thiamine-toong iv 17:03",
+    "browser": "thiamine-100g iv 17:03",
+    "cer": 0.174
+   }
+  ]
+ },
+ "finished": "2026-12-01T17:08:06.443Z"
+}

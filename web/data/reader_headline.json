@@ -1,0 +1,29 @@
+{
+ "chartlock_wrong_entries_without_human": 0,
+ "config": "florence_RD1_RD2strict_RD5",
+ "dataset": "synthetic handwritten notes on real MIMIC-IV-ED Demo stays",
+ "dose_tap_only_dose_correct": 21,
+ "dose_tap_only_dose_incorrect": 4,
+ "dose_tap_only_dose_incorrect_case_ids": [
+  "B101",
+  "B117",
+  "B122",
+  "D219"
+ ],
+ "dose_tap_only_notes": 25,
+ "dose_tap_only_other_fields_wrong": 1,
+ "dose_tap_only_other_fields_wrong_case_ids": [
+  "B122"
+ ],
+ "held": 93,
+ "n_notes": 257,
+ "naive_wrong_entries": 217,
+ "rd2_variant": "strict",
+ "read_backend": "Transformers.js 3.8.1 on the browser WASM backend (q8), the backend this page uses",
+ "read_exact_match_rate": 0.29961089494163423,
+ "read_exact_matches": 77,
+ "refused": 139,
+ "source": "eval/results/reader_rules_v4.json",
+ "source_sha256": "c62469afdcdf9d2fe6c36e1390268ae3d59f18144e0ba0e7a8cbe6e804fd342e",
+ "synced_by_ai_alone": 0
+}

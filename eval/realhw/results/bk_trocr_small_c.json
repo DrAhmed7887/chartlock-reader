@@ -1,0 +1,724 @@
+{
+ "n": 89,
+ "key": "trocr_small_c",
+ "id": "Xenova/trocr-small-handwritten",
+ "kind": "trocr",
+ "dtype": "fp32",
+ "pre": "c",
+ "backend": "transformers.js 3.8.1 web build, onnxruntime-web WASM, 1 thread",
+ "subset": "all",
+ "cases": [
+  {
+   "filename": ".trashed-1730802496-IMG_20241006_151957 - Copy (2).jpg",
+   "label": "cefiget 40mg",
+   "read": "Cafepetung",
+   "width": 1335,
+   "height": 447,
+   "seconds": 1.102
+  },
+  {
+   "filename": "IMG_20241006_141949 - Copy.jpg",
+   "label": "tab azimax",
+   "read": "2nd Arizona.",
+   "width": 1553,
+   "height": 595,
+   "seconds": 0.976
+  },
+  {
+   "filename": "IMG_20241006_142328 - Copy.jpg",
+   "label": "tab toniflex",
+   "read": "2nd Tourifhod",
+   "width": 1426,
+   "height": 437,
+   "seconds": 1.014
+  },
+  {
+   "filename": "IMG_20241006_142533 - Copy.jpg",
+   "label": "nims",
+   "read": "wishes",
+   "width": 760,
+   "height": 296,
+   "seconds": 0.895
+  },
+  {
+   "filename": "IMG_20241006_142757 - Copy.jpg",
+   "label": "dicloran",
+   "read": "dickrain",
+   "width": 1059,
+   "height": 355,
+   "seconds": 0.905
+  },
+  {
+   "filename": "IMG_20241006_142934 - Copy.jpg",
+   "label": "breeky",
+   "read": "Beeek,",
+   "width": 1173,
+   "height": 408,
+   "seconds": 0.901
+  },
+  {
+   "filename": "IMG_20241006_143132 - Copy.jpg",
+   "label": "pronaz",
+   "read": "( Trevor Z.",
+   "width": 1280,
+   "height": 428,
+   "seconds": 0.89
+  },
+  {
+   "filename": "IMG_20241006_143429 - Copy.jpg",
+   "label": "movax",
+   "read": "such as whom of",
+   "width": 828,
+   "height": 410,
+   "seconds": 0.886
+  },
+  {
+   "filename": "IMG_20241006_143544 - Copy.jpg",
+   "label": "cap caricef",
+   "read": "Cup Carriers.",
+   "width": 1320,
+   "height": 446,
+   "seconds": 0.891
+  },
+  {
+   "filename": "IMG_20241006_143810 - Copy.jpg",
+   "label": "bisleri",
+   "read": "Bin's Ieki",
+   "width": 1068,
+   "height": 408,
+   "seconds": 0.891
+  },
+  {
+   "filename": "IMG_20241006_143853 - Copy.jpg",
+   "label": "tab novidat",
+   "read": "2nd. Novidant",
+   "width": 1500,
+   "height": 541,
+   "seconds": 0.903
+  },
+  {
+   "filename": "IMG_20241006_144119 - Copy.jpg",
+   "label": "tab azitma 500mg",
+   "read": "Tab Azidines Soryl",
+   "width": 1893,
+   "height": 631,
+   "seconds": 0.934
+  },
+  {
+   "filename": "IMG_20241006_144252 - Copy.jpg",
+   "label": "tab tonoflex p",
+   "read": "for Tongue P.",
+   "width": 1601,
+   "height": 535,
+   "seconds": 0.92
+  },
+  {
+   "filename": "IMG_20241006_144408 - Copy.jpg",
+   "label": "tab nims 100mg",
+   "read": "# Faresses. '",
+   "width": 2216,
+   "height": 714,
+   "seconds": 0.955
+  },
+  {
+   "filename": "IMG_20241006_144505 - Copy.jpg",
+   "label": "tab dicloran",
+   "read": "Tax Dickerson",
+   "width": 1506,
+   "height": 504,
+   "seconds": 0.908
+  },
+  {
+   "filename": "IMG_20241006_144555.jpg",
+   "label": "tab breaky",
+   "read": "Tas Brewery",
+   "width": 1432,
+   "height": 539,
+   "seconds": 0.905
+  },
+  {
+   "filename": "IMG_20241006_144641.jpg",
+   "label": "tab provas",
+   "read": "Jay Pryrows.",
+   "width": 1545,
+   "height": 468,
+   "seconds": 0.897
+  },
+  {
+   "filename": "IMG_20241006_144753.jpg",
+   "label": "cap caricef 40mg",
+   "read": "erg. coverage",
+   "width": 1876,
+   "height": 628,
+   "seconds": 0.942
+  },
+  {
+   "filename": "IMG_20241006_144902.jpg",
+   "label": "tab bisleri",
+   "read": "Ter Bish",
+   "width": 1629,
+   "height": 542,
+   "seconds": 0.912
+  },
+  {
+   "filename": "IMG_20241006_144955.jpg",
+   "label": "tab novidat",
+   "read": "Itas survival",
+   "width": 2077,
+   "height": 608,
+   "seconds": 0.928
+  },
+  {
+   "filename": "IMG_20241006_145056.jpg",
+   "label": "tab distalgesic",
+   "read": "Two sisters",
+   "width": 1646,
+   "height": 551,
+   "seconds": 0.926
+  },
+  {
+   "filename": "IMG_20241006_145141.jpg",
+   "label": "tab atcomid",
+   "read": "It conform is",
+   "width": 1368,
+   "height": 457,
+   "seconds": 0.9
+  },
+  {
+   "filename": "IMG_20241006_145250 - Copy.jpg",
+   "label": "tab atconate",
+   "read": "# # corporate",
+   "width": 1221,
+   "height": 421,
+   "seconds": 0.894
+  },
+  {
+   "filename": "IMG_20241006_145250.jpg",
+   "label": "tab atconate",
+   "read": "# # corporate",
+   "width": 1221,
+   "height": 421,
+   "seconds": 0.884
+  },
+  {
+   "filename": "IMG_20241006_145439.jpg",
+   "label": "tab mesulid",
+   "read": "( # measured",
+   "width": 1365,
+   "height": 410,
+   "seconds": 0.924
+  },
+  {
+   "filename": "IMG_20241006_145636.jpg",
+   "label": "movelate",
+   "read": "involvement.",
+   "width": 1144,
+   "height": 383,
+   "seconds": 0.888
+  },
+  {
+   "filename": "IMG_20241006_145902.jpg",
+   "label": "uriguard",
+   "read": "cis querin.",
+   "width": 725,
+   "height": 241,
+   "seconds": 0.88
+  },
+  {
+   "filename": "IMG_20241006_150012 - Copy.jpg",
+   "label": "na dard",
+   "read": "NL-CAD",
+   "width": 662,
+   "height": 236,
+   "seconds": 0.884
+  },
+  {
+   "filename": "IMG_20241006_150012.jpg",
+   "label": "na dard",
+   "read": "NL-CAD",
+   "width": 662,
+   "height": 236,
+   "seconds": 0.888
+  },
+  {
+   "filename": "IMG_20241006_150045.jpg",
+   "label": "tab atcam",
+   "read": "TAA4Ceven",
+   "width": 1206,
+   "height": 524,
+   "seconds": 0.926
+  },
+  {
+   "filename": "IMG_20241006_150130.jpg",
+   "label": "tab my d",
+   "read": "# my-io.",
+   "width": 1121,
+   "height": 536,
+   "seconds": 0.907
+  },
+  {
+   "filename": "IMG_20241006_150224.jpg",
+   "label": "tab ostium",
+   "read": "# observe",
+   "width": 1081,
+   "height": 409,
+   "seconds": 0.88
+  },
+  {
+   "filename": "IMG_20241006_150321.jpg",
+   "label": "tab distalgasic",
+   "read": "a b. AWARDY",
+   "width": 1819,
+   "height": 609,
+   "seconds": 0.928
+  },
+  {
+   "filename": "IMG_20241006_150507.jpg",
+   "label": "tab atcomid",
+   "read": "To Acquire",
+   "width": 1209,
+   "height": 455,
+   "seconds": 0.883
+  },
+  {
+   "filename": "IMG_20241006_150800.jpg",
+   "label": "tab atconate",
+   "read": "or Atcomec",
+   "width": 1287,
+   "height": 501,
+   "seconds": 0.903
+  },
+  {
+   "filename": "IMG_20241006_150836.jpg",
+   "label": "tab mesulid",
+   "read": "B Mesund",
+   "width": 1263,
+   "height": 475,
+   "seconds": 0.926
+  },
+  {
+   "filename": "IMG_20241006_150902.jpg",
+   "label": "tab movalate",
+   "read": "T. Mevalcke",
+   "width": 1185,
+   "height": 438,
+   "seconds": 0.963
+  },
+  {
+   "filename": "IMG_20241006_150946.jpg",
+   "label": "tab uriguard",
+   "read": "is a free good",
+   "width": 1198,
+   "height": 456,
+   "seconds": 0.914
+  },
+  {
+   "filename": "IMG_20241006_151057.jpg",
+   "label": "tab na dard",
+   "read": "B. MoodyA",
+   "width": 1134,
+   "height": 378,
+   "seconds": 0.916
+  },
+  {
+   "filename": "IMG_20241006_151126.jpg",
+   "label": "tab atcam",
+   "read": "T Areau",
+   "width": 1076,
+   "height": 407,
+   "seconds": 0.89
+  },
+  {
+   "filename": "IMG_20241006_151222.jpg",
+   "label": "tab my d",
+   "read": "is my. O.",
+   "width": 1096,
+   "height": 409,
+   "seconds": 0.905
+  },
+  {
+   "filename": "IMG_20241006_151517.jpg",
+   "label": "tab ostium",
+   "read": "a b c d",
+   "width": 1380,
+   "height": 601,
+   "seconds": 0.909
+  },
+  {
+   "filename": "IMG_20241006_151556.jpg",
+   "label": "tab getryl 1mg",
+   "read": "Joe. Geteyl \",",
+   "width": 1350,
+   "height": 461,
+   "seconds": 0.906
+  },
+  {
+   "filename": "IMG_20241006_151638.jpg",
+   "label": "tab covam 5-80mg",
+   "read": "Jan. Govampog.",
+   "width": 1605,
+   "height": 536,
+   "seconds": 0.996
+  },
+  {
+   "filename": "IMG_20241006_151719.jpg",
+   "label": "tab fexet 60mg",
+   "read": "Juo. Fexelini,",
+   "width": 1438,
+   "height": 481,
+   "seconds": 1.083
+  },
+  {
+   "filename": "IMG_20241006_151807.jpg",
+   "label": "starcox 90",
+   "read": "Stonex 90",
+   "width": 1126,
+   "height": 457,
+   "seconds": 0.948
+  },
+  {
+   "filename": "IMG_20241006_151901.jpg",
+   "label": "leflox 200mg",
+   "read": "Letters, sorts",
+   "width": 1304,
+   "height": 467,
+   "seconds": 0.992
+  },
+  {
+   "filename": "IMG_20241006_152046.jpg",
+   "label": "cefiget 40mg",
+   "read": "Coffeyentung",
+   "width": 1335,
+   "height": 447,
+   "seconds": 0.945
+  },
+  {
+   "filename": "IMG_20241006_152156.jpg",
+   "label": "tab lipiget 10mg",
+   "read": "Joe-Kingper-ro-",
+   "width": 1654,
+   "height": 553,
+   "seconds": 0.955
+  },
+  {
+   "filename": "IMG_20241006_152333.jpg",
+   "label": "cap risek 20mg",
+   "read": "Can Kiss so #",
+   "width": 2150,
+   "height": 600,
+   "seconds": 0.96
+  },
+  {
+   "filename": "IMG_20241006_152453.jpg",
+   "label": "nebil",
+   "read": "Nestists,",
+   "width": 876,
+   "height": 407,
+   "seconds": 0.914
+  },
+  {
+   "filename": "IMG_20241006_152643.jpg",
+   "label": "tab montiget 10mg",
+   "read": "30. Montpellier.",
+   "width": 1780,
+   "height": 484,
+   "seconds": 0.923
+  },
+  {
+   "filename": "IMG_20241006_152937.jpg",
+   "label": "montiget",
+   "read": "montget.",
+   "width": 1252,
+   "height": 419,
+   "seconds": 0.951
+  },
+  {
+   "filename": "IMG_20241006_153027.jpg",
+   "label": "getryl",
+   "read": "getry.",
+   "width": 795,
+   "height": 478,
+   "seconds": 0.905
+  },
+  {
+   "filename": "IMG_20241006_153118.jpg",
+   "label": "covam",
+   "read": "COVAM.",
+   "width": 914,
+   "height": 407,
+   "seconds": 0.911
+  },
+  {
+   "filename": "IMG_20241006_153145.jpg",
+   "label": "fexet",
+   "read": "faxer.",
+   "width": 847,
+   "height": 483,
+   "seconds": 0.93
+  },
+  {
+   "filename": "IMG_20241006_153240.jpg",
+   "label": "starcox 90",
+   "read": "State Crop. 9 0.",
+   "width": 1479,
+   "height": 495,
+   "seconds": 1.044
+  },
+  {
+   "filename": "IMG_20241006_153705.jpg",
+   "label": "leflox",
+   "read": "Inflow",
+   "width": 1026,
+   "height": 537,
+   "seconds": 0.945
+  },
+  {
+   "filename": "IMG_20241006_153802.jpg",
+   "label": "risek",
+   "read": "fijselo",
+   "width": 851,
+   "height": 438,
+   "seconds": 0.964
+  },
+  {
+   "filename": "IMG_20241006_153855.jpg",
+   "label": "lipiget",
+   "read": "tipiget.",
+   "width": 1257,
+   "height": 456,
+   "seconds": 0.944
+  },
+  {
+   "filename": ".trashed-1730798177-IMG_20241006_140831 - Copy (2).jpg",
+   "label": "azitma",
+   "read": "# # for war",
+   "width": 1397,
+   "height": 554,
+   "seconds": 0.916
+  },
+  {
+   "filename": ".trashed-1730798177-IMG_20241006_140831 - Copy (3).jpg",
+   "label": "tonoflox",
+   "read": "# Petition",
+   "width": 1627,
+   "height": 437,
+   "seconds": 0.895
+  },
+  {
+   "filename": "img 10.jpg",
+   "label": "novidate",
+   "read": "regardless",
+   "width": 1893,
+   "height": 398,
+   "seconds": 0.899
+  },
+  {
+   "filename": "img 11.jpg",
+   "label": "getryl",
+   "read": "Gestrifr.",
+   "width": 1126,
+   "height": 619,
+   "seconds": 0.908
+  },
+  {
+   "filename": "img 12.jpg",
+   "label": "covam",
+   "read": "Covarn",
+   "width": 1179,
+   "height": 281,
+   "seconds": 0.878
+  },
+  {
+   "filename": "img 13.jpg",
+   "label": "fixit",
+   "read": "Front.",
+   "width": 1236,
+   "height": 410,
+   "seconds": 0.932
+  },
+  {
+   "filename": "img 14.jpg",
+   "label": "starcox",
+   "read": "Sor les",
+   "width": 1202,
+   "height": 315,
+   "seconds": 0.919
+  },
+  {
+   "filename": "img 15.jpg",
+   "label": "leflox",
+   "read": "2Work",
+   "width": 1268,
+   "height": 472,
+   "seconds": 0.907
+  },
+  {
+   "filename": "img 16.jpg",
+   "label": "cefeget",
+   "read": "defeat : '",
+   "width": 1826,
+   "height": 465,
+   "seconds": 0.914
+  },
+  {
+   "filename": "img 17.jpg",
+   "label": "risek",
+   "read": ". Rule :",
+   "width": 1511,
+   "height": 363,
+   "seconds": 0.891
+  },
+  {
+   "filename": "img 18.jpg",
+   "label": "lipiget",
+   "read": "Lipper.",
+   "width": 1382,
+   "height": 422,
+   "seconds": 0.885
+  },
+  {
+   "filename": "img 19.jpg",
+   "label": "montiget",
+   "read": "actomy",
+   "width": 1198,
+   "height": 705,
+   "seconds": 1.169
+  },
+  {
+   "filename": "img 20.jpg",
+   "label": "distalgesic",
+   "read": "- sab. Distalgarisi",
+   "width": 2078,
+   "height": 451,
+   "seconds": 0.938
+  },
+  {
+   "filename": "img 21.jpg",
+   "label": "tab atcomid",
+   "read": "- DOS- Atcomin'",
+   "width": 1925,
+   "height": 337,
+   "seconds": 0.918
+  },
+  {
+   "filename": "img 22.jpg",
+   "label": "tab atconate",
+   "read": "bus-Ationate!",
+   "width": 1992,
+   "height": 236,
+   "seconds": 0.897
+  },
+  {
+   "filename": "img 23.jpg",
+   "label": "tab mesulid",
+   "read": "sub-Mesulid",
+   "width": 1801,
+   "height": 341,
+   "seconds": 0.936
+  },
+  {
+   "filename": "img 24.jpg",
+   "label": "tab movelate",
+   "read": "sub-Moved",
+   "width": 2209,
+   "height": 338,
+   "seconds": 0.951
+  },
+  {
+   "filename": "img 25.jpg",
+   "label": "tab uriguard",
+   "read": "sub-uvigy-",
+   "width": 2231,
+   "height": 344,
+   "seconds": 0.901
+  },
+  {
+   "filename": "img 26.jpg",
+   "label": "tab na dard",
+   "read": "see - in a card",
+   "width": 1956,
+   "height": 302,
+   "seconds": 0.939
+  },
+  {
+   "filename": "img 27.jpg",
+   "label": "tab atcam",
+   "read": "JUS. At Cam.",
+   "width": 1877,
+   "height": 314,
+   "seconds": 0.918
+  },
+  {
+   "filename": "img 28.jpg",
+   "label": "my-d",
+   "read": "May - D",
+   "width": 1020,
+   "height": 277,
+   "seconds": 0.894
+  },
+  {
+   "filename": "img 29.jpg",
+   "label": "ostium",
+   "read": "ostium",
+   "width": 1017,
+   "height": 248,
+   "seconds": 0.907
+  },
+  {
+   "filename": "img 3 .jpg",
+   "label": "nims",
+   "read": "a b",
+   "width": 1333,
+   "height": 366,
+   "seconds": 0.884
+  },
+  {
+   "filename": "img 4.jpg",
+   "label": "dicloran",
+   "read": "# Staff.",
+   "width": 1915,
+   "height": 514,
+   "seconds": 0.898
+  },
+  {
+   "filename": "img 5.jpg",
+   "label": "breeky",
+   "read": "Health.",
+   "width": 1955,
+   "height": 579,
+   "seconds": 0.911
+  },
+  {
+   "filename": "img 6.jpg",
+   "label": "provas",
+   "read": "B.F.S.",
+   "width": 1637,
+   "height": 396,
+   "seconds": 0.921
+  },
+  {
+   "filename": "img 7.jpg",
+   "label": "movax",
+   "read": "M. O. Vale.",
+   "width": 1732,
+   "height": 315,
+   "seconds": 0.906
+  },
+  {
+   "filename": "img 8.jpg",
+   "label": "caricef",
+   "read": "clothes.",
+   "width": 1748,
+   "height": 346,
+   "seconds": 0.904
+  },
+  {
+   "filename": "img 9.jpg",
+   "label": "bisleri",
+   "read": "rates.",
+   "width": 1629,
+   "height": 324,
+   "seconds": 0.888
+  }
+ ]
+}

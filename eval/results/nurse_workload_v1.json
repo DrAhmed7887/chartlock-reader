@@ -1,0 +1,35 @@
+{
+ "assumptions": [
+  "typing is compared only on notes whose ground truth is AUTO_SYNCED; both methods type every field of those under plain re-entry",
+  "held notes that belong in the record are approved via RD5b (dose + unit, + route if RD1, + time if RD2)",
+  "a refused note that belongs in the record is re-keyed in full (5 fields)",
+  "true duplicates, review holds and unreadable notes need a reject/escalate decision, 0 fields, in both methods",
+  "typed fields only: not effort, time, mismatch retries or reading the photo; no timing study was run"
+ ],
+ "belonging_notes_by_status": {
+  "HELD_FOR_HUMAN": 27,
+  "PENDING_DOSE_CONFIRM": 25,
+  "REFUSED_ESCALATED": 24
+ },
+ "config": "florence_RD1_RD2strict_RD5",
+ "decision_notes_by_truth": {
+  "HELD_FOR_HUMAN": 100,
+  "REFUSED_ESCALATED": 81
+ },
+ "fields_by_status": {
+  "HELD_FOR_HUMAN": 84,
+  "PENDING_DOSE_CONFIRM": 50,
+  "REFUSED_ESCALATED": 120
+ },
+ "fields_per_note_chartlock": 3.34,
+ "fields_per_note_plain_reentry": 5.0,
+ "fields_saved": 126,
+ "fields_typed_chartlock": 254,
+ "fields_typed_plain_reentry": 380,
+ "metric": "fields typed by the nurse from the photo, on notes that belong in the record (proxy, not time)",
+ "n_notes": 257,
+ "notes_needing_a_decision_not_typing": 181,
+ "notes_that_belong_in_record": 76,
+ "notes_touched_by_a_human": 257,
+ "source": "eval/results/reader_rules_v4.json"
+}
