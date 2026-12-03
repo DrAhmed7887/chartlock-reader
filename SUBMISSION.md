@@ -36,7 +36,7 @@ Without the blind dose rule, 4 wrong doses sync on their own; with it, 0 do. On 
 
 ## Demo link and access
 - **Live demo:** https://drahmed7887.github.io/chartlock-reader/ → tab **Read a Paper Note**. No login. Pick a bundled sample (e.g. "Tenfold dose (2)") or upload a photo. First visit downloads the model once; if it cannot load, bundled samples show a labelled replay of a saved read.
-- **Video:** (link added at G4)
+- **Video:** https://youtu.be/5EkocjuKwAk
 
 ## Screenshots
 1. Blind entry: AI dose masked, empty dose box.
