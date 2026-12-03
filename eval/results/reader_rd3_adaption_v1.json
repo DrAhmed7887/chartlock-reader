@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-03",
+ "reader_a": "onnx-community/Florence-2-base-ft (q8, browser WASM)",
+ "reader_b": "Adaption gemma-4-31b-it (Responses API)",
+ "subset": "All 25 PENDING_DOSE_CONFIRM (tap_only) notes from reader_rules_v4.json (florence_RD1_RD2strict_RD5)",
+ "n_tap_only": 25,
+ "held_by_rd3_count": 6,
+ "held_by_rd3_case_ids": [
+  "B101",
+  "B115",
+  "B117",
+  "B122",
+  "B128",
+  "D219"
+ ],
+ "wrong_dose_cases_caught_by_rd3": [
+  "B101",
+  "B117",
+  "B122",
+  "D219"
+ ],
+ "b122_time_error_caught_by_rd3": true,
+ "cost_usd_this_run": 0.0,
+ "cases": [
+  {
+   "case_id": "B101",
+   "ground_truth": "morphine 4mg iv 22:39",
+   "florence_read": "mophine 6mg iv 22:39",
+   "adaption_read": "morphine 4mg iv 22:39",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "HELD_FOR_HUMAN",
+   "reader_reasons": [
+    "reader_dual_read_disagree"
+   ],
+   "rd3_disagreed": true
+  },
+  {
+   "case_id": "B103",
+   "ground_truth": "warfarin 5mg po @ 5:09pm",
+   "florence_read": "warfarin 5mg po @ @ 5:09pm",
+   "adaption_read": "warfarin 5mg po @ 5:09pm",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B105",
+   "ground_truth": "jantoven 5 mg po 2057",
+   "florence_read": "jantoven 5 mg po 2057",
+   "adaption_read": "jantoven 5 mg po 2057",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B106",
+   "ground_truth": "protonix 40mg iv 04:29",
+   "florence_read": "protonix 40mg iv 04:29",
+   "adaption_read": "protonix 40mg iv 04:29",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B107",
+   "ground_truth": "23:06 rocephin 1000 mg iv",
+   "florence_read": "23:06 rocephin 1000 mg iv",
+   "adaption_read": "23:06 rocephin 1000 mg iv",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B113",
+   "ground_truth": "20:23 hydromorphone 1 mg iv",
+   "florence_read": "20:23 hydromophone 1 mg iv",
+   "adaption_read": "20:23 hydromorphone 1 mg iv",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B114",
+   "ground_truth": "04:38 duramorph 4 mg IV",
+   "florence_read": "04:38 duramorph 4 mg IV",
+   "adaption_read": "04:38 duramorph 4 mg IV",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B115",
+   "ground_truth": "2148-05-11 00:15 magnesium sulfate 2g IV",
+   "florence_read": "2148-05-11 00:15 magnesium sulfate 2G IV",
+   "adaption_read": "00:15 magnesium sulfate 2g IV",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "HELD_FOR_HUMAN",
+   "reader_reasons": [
+    "reader_dual_read_disagree"
+   ],
+   "rd3_disagreed": true
+  },
+  {
+   "case_id": "B116",
+   "ground_truth": "23:34 haldol 5 mg im",
+   "florence_read": "23:34 haldol 5 mg im",
+   "adaption_read": "23:34 haldol 5 mg im",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B117",
+   "ground_truth": "vancocin 1000 mg IV 2148",
+   "florence_read": "vancocin 100 mg IV 2148",
+   "adaption_read": "vancocin 1000 mg IV 2148",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "HELD_FOR_HUMAN",
+   "reader_reasons": [
+    "reader_dual_read_disagree"
+   ],
+   "rd3_disagreed": true
+  },
+  {
+   "case_id": "B120",
+   "ground_truth": "toprol 25mg po 16:12",
+   "florence_read": "toprol 25mg po 16:12",
+   "adaption_read": "toprol 25mg po 16:12",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B122",
+   "ground_truth": "lovenox 40 mg SQ 2224",
+   "florence_read": "lovenox 60 mg SQ 2234",
+   "adaption_read": "lovenox 40 mg SQ 22:24",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "HELD_FOR_HUMAN",
+   "reader_reasons": [
+    "reader_dual_read_disagree"
+   ],
+   "rd3_disagreed": true
+  },
+  {
+   "case_id": "B125",
+   "ground_truth": "metoprolol 25 mg po 1401",
+   "florence_read": "metoprobol 25 mg po 1401",
+   "adaption_read": "metoprolol 25 mg po 14:01",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B128",
+   "ground_truth": "2145-10-20 00:28 ceftriaxone 1000mg IV",
+   "florence_read": "2145-10-20 00:28 cefrixone 1000mg IV",
+   "adaption_read": "ceftriaxone 1000mg IV 00:28",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "HELD_FOR_HUMAN",
+   "reader_reasons": [
+    "reader_dual_read_disagree"
+   ],
+   "rd3_disagreed": true
+  },
+  {
+   "case_id": "B137",
+   "ground_truth": "zofran 4 mg IV 0215",
+   "florence_read": "zofran 4 mg IV 0215",
+   "adaption_read": "zofran 4 mg IV 0215",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "B145",
+   "ground_truth": "ventolin 2.5 mg inh 1939",
+   "florence_read": "ventolin 2.5 mg inh 1939",
+   "adaption_read": "ventolin 2.5 mg inh 1939",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D211",
+   "ground_truth": "sublimaze 50 mcg IV 1531",
+   "florence_read": "sublimaze 50 mcg IV 1531",
+   "adaption_read": "sublimaze 50 mcg IV 1531",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D212",
+   "ground_truth": "04:46 labetalol 20 mg iv",
+   "florence_read": "04:46 labetalol 20 mg iv",
+   "adaption_read": "04:46 labetalol 20 mg iv",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D213",
+   "ground_truth": "novolog 6 units SQ 1142",
+   "florence_read": "novolog 6 units SQ 1142",
+   "adaption_read": "novolog 6 units SQ 1142",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D215",
+   "ground_truth": "05:43 klor-con 20 meq po",
+   "florence_read": "05:43 klor-con 20 meq po",
+   "adaption_read": "05:43 klor-con 20 meq po",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D219",
+   "ground_truth": "14:36 ciprofloxacin 400 mg IV",
+   "florence_read": "14:36 ciprofloxacin 100 mg IV",
+   "adaption_read": "14:36 ciprofloxacin 400 mg IV",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "HELD_FOR_HUMAN",
+   "reader_reasons": [
+    "reader_dual_read_disagree"
+   ],
+   "rd3_disagreed": true
+  },
+  {
+   "case_id": "D220",
+   "ground_truth": "prilosec 20 mg po 1353",
+   "florence_read": "pilossec 20 m9 po 1353",
+   "adaption_read": "prilosec 20 mg po 1353",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D221",
+   "ground_truth": "nitroglycerin 0.4mg SL 20:13",
+   "florence_read": "nitrolycerin 0.4mg SL 20:13",
+   "adaption_read": "nitroglycerin 0.4mg SL 20:13",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D223",
+   "ground_truth": "06:07 vancocin 1000 mg IV",
+   "florence_read": "06:07 vancocin 1000 mg IV",
+   "adaption_read": "06:07 vancocin 1000 mg IV",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  },
+  {
+   "case_id": "D224",
+   "ground_truth": "maxipime 1000mg IV 20:27",
+   "florence_read": "maxipime 1000mg IV 20:27",
+   "adaption_read": "maxipime 1000mg IV 20:27",
+   "status_without_rd3": "PENDING_DOSE_CONFIRM",
+   "status_with_rd3": "PENDING_DOSE_CONFIRM",
+   "reader_reasons": [],
+   "rd3_disagreed": false
+  }
+ ]
+}

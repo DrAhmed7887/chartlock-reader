@@ -68,3 +68,10 @@
 {"file": "README.md", "text": "with the same 4 scoring artefacts", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.gemini.amr_dose_misreads_scoring_artefact", "expect": 4}}
 {"file": "README.md", "text": "On the 5 lines neither read matched", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.gemini.amr_pages.drug_not_found_dose_not_assessable", "expect": 5}}
 {"file": "README.md", "text": "On the 5 lines neither read matched", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.claude.amr_pages.drug_not_found_dose_not_assessable", "expect": 5}}
+{"file": "README.md", "text": "matched the whole line exactly on 16 of 89 images", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.adaption_gemma4.realhw_lines.exact_line_match.k", "expect": 16}}
+{"file": "README.md", "text": "the drug name exactly on 26 of 89", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.adaption_gemma4.realhw_lines.drug_exact.k", "expect": 26}}
+{"file": "README.md", "text": "and the dose on 3 of 14", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.adaption_gemma4.realhw_lines.dose_number_exact.k", "expect": 3}}
+{"file": "README.md", "text": "found the drug name on 50 of 59 medication lines", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.adaption_gemma4.amr_drug_found_fuzzy", "expect": 50}}
+{"file": "README.md", "text": "and the exact dose on 46", "json": {"path": "eval/realhw/results/ceiling_v1.json", "key": "models.adaption_gemma4.amr_pages.dose_number_exact_of_all_med_lines.k", "expect": 46}}
+{"file": "README.md", "text": "adding Adaption `gemma-4-31b-it` as Reader B under RD3 held 6 notes", "json": {"path": "eval/results/reader_rd3_adaption_v1.json", "key": "held_by_rd3_count", "expect": 6}}
+{"file": "README.md", "text": "catching all 4 wrong-dose notes plus `B122`'s 10-minute time error", "json": {"path": "eval/results/reader_rd3_adaption_v1.json", "key": "b122_time_error_caught_by_rd3", "expect": true}}

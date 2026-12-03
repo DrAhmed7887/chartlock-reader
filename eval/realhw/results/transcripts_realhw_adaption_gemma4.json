@@ -1,0 +1,725 @@
+{
+ "n": 89,
+ "model": "Adaption gemma-4-31b-it (Responses API, blind)",
+ "meta": {
+  "transcriber": "Adaption gemma-4-31b-it (Responses API, blind)",
+  "model": "gemma-4-31b-it",
+  "provider": "adaptionlabs.ai",
+  "date": "2026-12-03"
+ },
+ "blinded": true,
+ "cases": [
+  {
+   "blind": "line_001.jpg",
+   "filename": "IMG_20241006_151126.jpg",
+   "label": "tab atcam\r",
+   "read": "? Afcam",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_002.jpg",
+   "filename": "IMG_20241006_144753.jpg",
+   "label": "cap caricef 40mg\r",
+   "read": "Eng, casesef.um",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_003.jpg",
+   "filename": "IMG_20241006_150321.jpg",
+   "label": "tab distalgasic\r",
+   "read": "3) Distregio",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_004.jpg",
+   "filename": ".trashed-1730802496-IMG_20241006_151957 - Copy (2).jpg",
+   "label": "cefiget 40mg\r",
+   "read": "Forget you",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_005.jpg",
+   "filename": "img 9.jpg",
+   "label": "bisleri",
+   "read": "Bisten",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_006.jpg",
+   "filename": "IMG_20241006_151807.jpg",
+   "label": "starcox 90\r",
+   "read": "Stancex 90",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_007.jpg",
+   "filename": "IMG_20241006_150507.jpg",
+   "label": "tab atcomid\r",
+   "read": "B Acomode",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_008.jpg",
+   "filename": "IMG_20241006_145439.jpg",
+   "label": "tab mesulid\r",
+   "read": "q Maswed",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_009.jpg",
+   "filename": "IMG_20241006_145141.jpg",
+   "label": "tab atcomid\r",
+   "read": "atomic",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_010.jpg",
+   "filename": "IMG_20241006_152156.jpg",
+   "label": "tab lipiget 10mg\r",
+   "read": "Iv. Lipyget 127",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_011.jpg",
+   "filename": "IMG_20241006_153705.jpg",
+   "label": "leflox\r",
+   "read": "Leflor",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_012.jpg",
+   "filename": "IMG_20241006_151556.jpg",
+   "label": "tab getryl 1mg\r",
+   "read": "Tuv. Getry Long",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_013.jpg",
+   "filename": "IMG_20241006_141949 - Copy.jpg",
+   "label": "tab azimax\r",
+   "read": "M.S. Azima",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_014.jpg",
+   "filename": "img 11.jpg",
+   "label": "getryl\r",
+   "read": "Getting",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_015.jpg",
+   "filename": "IMG_20241006_151057.jpg",
+   "label": "tab na dard\r",
+   "read": "B Medra",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_016.jpg",
+   "filename": "img 13.jpg",
+   "label": "fixit\r",
+   "read": "Faust",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_017.jpg",
+   "filename": "IMG_20241006_143853 - Copy.jpg",
+   "label": "tab novidat\r",
+   "read": "2 b. Novidat.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_018.jpg",
+   "filename": "img 14.jpg",
+   "label": "starcox\r",
+   "read": "Snorcet",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_019.jpg",
+   "filename": "IMG_20241006_144641.jpg",
+   "label": "tab provas\r",
+   "read": "tan Pronus",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_020.jpg",
+   "filename": "img 21.jpg",
+   "label": "tab atcomid\r",
+   "read": "-abs- Atcomic.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_021.jpg",
+   "filename": "img 18.jpg",
+   "label": "lipiget\r",
+   "read": "Lipfed!",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_022.jpg",
+   "filename": ".trashed-1730798177-IMG_20241006_140831 - Copy (2).jpg",
+   "label": "azitma\r",
+   "read": "Azitma",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_023.jpg",
+   "filename": "IMG_20241006_145636.jpg",
+   "label": "movelate\r",
+   "read": "Movements",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_024.jpg",
+   "filename": "IMG_20241006_145250 - Copy.jpg",
+   "label": "tab atconate\r",
+   "read": "de aconsejl",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_025.jpg",
+   "filename": "IMG_20241006_142934 - Copy.jpg",
+   "label": "breeky\r",
+   "read": "Breeky",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_026.jpg",
+   "filename": "IMG_20241006_152937.jpg",
+   "label": "montiget\r",
+   "read": "Montiget",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_027.jpg",
+   "filename": "IMG_20241006_153802.jpg",
+   "label": "risek\r",
+   "read": "Risek",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_028.jpg",
+   "filename": "IMG_20241006_152046.jpg",
+   "label": "cefiget 40mg\r",
+   "read": "Coffee cup",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_029.jpg",
+   "filename": ".trashed-1730798177-IMG_20241006_140831 - Copy (3).jpg",
+   "label": "tonoflox\r",
+   "read": "Tonoflox",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_030.jpg",
+   "filename": "img 20.jpg",
+   "label": "distalgesic\r",
+   "read": "_ab. Distalgasic",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_031.jpg",
+   "filename": "IMG_20241006_153240.jpg",
+   "label": "starcox 90\r",
+   "read": "Star Cor 90.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_032.jpg",
+   "filename": "IMG_20241006_150045.jpg",
+   "label": "tab atcam\r",
+   "read": "Ta AT Cenn",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_033.jpg",
+   "filename": "IMG_20241006_145056.jpg",
+   "label": "tab distalgesic\r",
+   "read": "To Distinguish",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_034.jpg",
+   "filename": "img 24.jpg",
+   "label": "tab movelate\r",
+   "read": "sub- Mov late",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_035.jpg",
+   "filename": "IMG_20241006_150224.jpg",
+   "label": "tab ostium\r",
+   "read": "d oshevv",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_036.jpg",
+   "filename": "IMG_20241006_144408 - Copy.jpg",
+   "label": "tab nims 100mg\r",
+   "read": "the Nimbs 1w?",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_037.jpg",
+   "filename": "img 10.jpg",
+   "label": "novidate\r",
+   "read": "Nowdale",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_038.jpg",
+   "filename": "IMG_20241006_151719.jpg",
+   "label": "tab fexet 60mg\r",
+   "read": "Jab, Fexet 607",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_039.jpg",
+   "filename": "img 23.jpg",
+   "label": "tab mesulid\r",
+   "read": "? Mesulid",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_040.jpg",
+   "filename": "IMG_20241006_152333.jpg",
+   "label": "cap risek 20mg\r",
+   "read": "Cap. Risell 20y",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_041.jpg",
+   "filename": "img 28.jpg",
+   "label": "my-d\r",
+   "read": "My-D",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_042.jpg",
+   "filename": "IMG_20241006_145250.jpg",
+   "label": "tab atconate\r",
+   "read": "de aconable",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_043.jpg",
+   "filename": "img 29.jpg",
+   "label": "ostium\r",
+   "read": "Ostium",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_044.jpg",
+   "filename": "IMG_20241006_151222.jpg",
+   "label": "tab my d\r",
+   "read": "f my y D",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_045.jpg",
+   "filename": "IMG_20241006_152643.jpg",
+   "label": "tab montiget 10mg\r",
+   "read": "Dr. Montenegro",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_046.jpg",
+   "filename": "IMG_20241006_150946.jpg",
+   "label": "tab uriguard\r",
+   "read": "L\u00fcgerd",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_047.jpg",
+   "filename": "img 5.jpg",
+   "label": "breeky\r",
+   "read": "Breeky",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_048.jpg",
+   "filename": "img 17.jpg",
+   "label": "risek\r",
+   "read": "Reste",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_049.jpg",
+   "filename": "IMG_20241006_151638.jpg",
+   "label": "tab covam 5-80mg\r",
+   "read": "Jab. Covam 5/807",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_050.jpg",
+   "filename": "IMG_20241006_153855.jpg",
+   "label": "lipiget\r",
+   "read": "tipget",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_051.jpg",
+   "filename": "img 8.jpg",
+   "label": "caricef\r",
+   "read": "Cancel",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_052.jpg",
+   "filename": "IMG_20241006_150902.jpg",
+   "label": "tab movalate\r",
+   "read": "T, Mevalde",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_053.jpg",
+   "filename": "img 25.jpg",
+   "label": "tab uriguard\r",
+   "read": "sub - Uri guard.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_054.jpg",
+   "filename": "IMG_20241006_150800.jpg",
+   "label": "tab atconate\r",
+   "read": "? At Conec",
+   "seconds": 0.0,
+   "uncertain_mark": true
+  },
+  {
+   "blind": "line_055.jpg",
+   "filename": "img 6.jpg",
+   "label": "provas\r",
+   "read": "Provas",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_056.jpg",
+   "filename": "IMG_20241006_145902.jpg",
+   "label": "uriguard\r",
+   "read": "ujgumi",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_057.jpg",
+   "filename": "IMG_20241006_144902.jpg",
+   "label": "tab bisleri\r",
+   "read": "Tu Bilasi",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_058.jpg",
+   "filename": "img 19.jpg",
+   "label": "montiget\r",
+   "read": "Montiget",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_059.jpg",
+   "filename": "img 3 .jpg",
+   "label": "nims\r",
+   "read": "Nyms.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_060.jpg",
+   "filename": "IMG_20241006_150836.jpg",
+   "label": "tab mesulid\r",
+   "read": "B meshuhid",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_061.jpg",
+   "filename": "IMG_20241006_142328 - Copy.jpg",
+   "label": "tab toniflex\r",
+   "read": "his Townisflox",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_062.jpg",
+   "filename": "IMG_20241006_144505 - Copy.jpg",
+   "label": "tab dicloran\r",
+   "read": "Tas Dichran",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_063.jpg",
+   "filename": "IMG_20241006_142533 - Copy.jpg",
+   "label": "nims\r",
+   "read": "Nirbus",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_064.jpg",
+   "filename": "img 7.jpg",
+   "label": "movax\r",
+   "read": "Mouat.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_065.jpg",
+   "filename": "img 15.jpg",
+   "label": "leflox\r",
+   "read": "Hlbaq",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_066.jpg",
+   "filename": "IMG_20241006_150012.jpg",
+   "label": "na dard\r",
+   "read": "Ncl-da8D",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_067.jpg",
+   "filename": "IMG_20241006_144555.jpg",
+   "label": "tab breaky\r",
+   "read": "Tas Breaky",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_068.jpg",
+   "filename": "img 26.jpg",
+   "label": "tab na dard\r",
+   "read": "ssl - Na dard",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_069.jpg",
+   "filename": "IMG_20241006_153118.jpg",
+   "label": "covam\r",
+   "read": "COVAM.",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_070.jpg",
+   "filename": "img 27.jpg",
+   "label": "tab atcam\r",
+   "read": "dus _ A+Cam",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_071.jpg",
+   "filename": "IMG_20241006_150130.jpg",
+   "label": "tab my d\r",
+   "read": "of my D",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_072.jpg",
+   "filename": "IMG_20241006_143544 - Copy.jpg",
+   "label": "cap caricef\r",
+   "read": "Cap. Cariou",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_073.jpg",
+   "filename": "IMG_20241006_153027.jpg",
+   "label": "getryl\r",
+   "read": "Getsyle",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_074.jpg",
+   "filename": "IMG_20241006_153145.jpg",
+   "label": "fexet\r",
+   "read": "fexet",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_075.jpg",
+   "filename": "IMG_20241006_144119 - Copy.jpg",
+   "label": "tab azitma 500mg\r",
+   "read": "tas Azitnea Soy",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_076.jpg",
+   "filename": "IMG_20241006_142757 - Copy.jpg",
+   "label": "dicloran\r",
+   "read": "Dicloran",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_077.jpg",
+   "filename": "IMG_20241006_150012 - Copy.jpg",
+   "label": "na dard\r",
+   "read": "Ncl-da8D",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_078.jpg",
+   "filename": "img 12.jpg",
+   "label": "covam\r",
+   "read": "Covam",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_079.jpg",
+   "filename": "IMG_20241006_143429 - Copy.jpg",
+   "label": "movax\r",
+   "read": "Mo vana s",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_080.jpg",
+   "filename": "img 22.jpg",
+   "label": "tab atconate\r",
+   "read": "rus Atconate,",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_081.jpg",
+   "filename": "IMG_20241006_151901.jpg",
+   "label": "leflox 200mg\r",
+   "read": "Lether 207",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_082.jpg",
+   "filename": "IMG_20241006_144252 - Copy.jpg",
+   "label": "tab tonoflex p\r",
+   "read": "the tongue P",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_083.jpg",
+   "filename": "img 16.jpg",
+   "label": "cefeget\r",
+   "read": "effect",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_084.jpg",
+   "filename": "IMG_20241006_143810 - Copy.jpg",
+   "label": "bisleri\r",
+   "read": "Bisle kri",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_085.jpg",
+   "filename": "IMG_20241006_143132 - Copy.jpg",
+   "label": "pronaz\r",
+   "read": "Pronaz",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_086.jpg",
+   "filename": "img 4.jpg",
+   "label": "dicloran\r",
+   "read": "Dicloran",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_087.jpg",
+   "filename": "IMG_20241006_152453.jpg",
+   "label": "nebil \r",
+   "read": "Niels",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_088.jpg",
+   "filename": "IMG_20241006_144955.jpg",
+   "label": "tab novidat\r",
+   "read": "tas Novidal",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  },
+  {
+   "blind": "line_089.jpg",
+   "filename": "IMG_20241006_151517.jpg",
+   "label": "tab ostium\r",
+   "read": "ostium",
+   "seconds": 0.0,
+   "uncertain_mark": false
+  }
+ ]
+}

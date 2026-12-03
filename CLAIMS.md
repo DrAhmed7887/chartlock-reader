@@ -25,6 +25,21 @@ V4 = `eval/results/reader_rules_v4.json` (config `florence_RD1_RD2strict_RD5` un
 | Rules signed 1 Dec 2026 (RD1, RD2 strict, RD5, RD5b); RD3 parked | `src/downtime_guard/reader_rules.py` | `RULES`; `tests/test_reader_rules.py` (`test_rule_signoff_statuses`), `eval/reader/READER_RULES.md` |
 | Published evidence quoted in README | external | PMID:28575417, PMID:30859478, PMID:42317837: quotes checked word for word against the abstracts (project research pack, 1 Dec 2026) |
 
+## Real handwriting and ceiling test (reader only)
+
+RH = `eval/realhw/results/realhw_florence_v1.json`, BK = `eval/realhw/results/bakeoff_v1.json`, AMR = `eval/realhw/results/amr_florence_v1.json`, CL = `eval/realhw/results/ceiling_v1.json`. Every public sentence in `README.md` and `SUBMISSION.md` is also pinned in `public_claims.jsonl`.
+
+| Claim | File | Key or test |
+|---|---|---|
+| 89 real handwritten medicine lines; Florence-2 drug exact 3/89 (3.4%, 95% CI 1.2–9.5%) | RH | `summary.n`, `summary.drug_exact` |
+| 14 dose lines: Florence-2 dose exact 1/14, missing 11/14, misread 2/14 | RH | `summary.dose_subset_n`, `summary.dose_number_exact`, `summary.dose_missing_no_number_read`, `summary.dose_misread_different_number` |
+| Small-model bake-off (Florence-2 & TrOCR variants): fuzzy drug matches 0 to 10 of 89 | BK | `models.*.drug_fuzzy_ge_0.85_incl_exact.k` |
+| 62 AMR clinical documents (59 medication lines): Florence-2 drug found 2/59, dose exact 0/59, 57 not assessable | AMR | `summary.n`, `summary.med_lines`, `summary.drug_fuzzy_ge_0.85_incl_exact`, `summary.dose_number_exact_of_all_med_lines`, `summary.drug_not_found_dose_not_assessable` |
+| Blind ceiling — Adaption `gemma-4-31b-it`: exact line 16/89, drug exact 26/89, dose 3/14 right, 5 wrong (1 off by 10×, 1 marked unsure), 6 missing; AMR drug 50/59, dose 46/59 (4 scoring artefacts) | CL | `models.adaption_gemma4.realhw_lines`, `models.adaption_gemma4.realhw_dose_misread_by_factor_10_or_100`, `models.adaption_gemma4.realhw_dose_misread_marked_uncertain`, `models.adaption_gemma4.amr_drug_found_fuzzy`, `models.adaption_gemma4.amr_pages.dose_number_exact_of_all_med_lines` |
+| Blind ceiling — Claude Sonnet: exact line 21/89, drug exact 28/89, dose 7/14 right & 7/14 wrong (all 10×/100×, 1 marked unsure); AMR drug 54/59, dose 50/59 (4 scoring artefacts) | CL | `models.claude.realhw_lines`, `models.claude.realhw_dose_misread_by_factor_10_or_100`, `models.claude.realhw_dose_misread_marked_uncertain`, `models.claude.amr_drug_found_fuzzy`, `models.claude.amr_pages.dose_number_exact_of_all_med_lines`, `models.claude.amr_dose_misreads_scoring_artefact` |
+| Blind ceiling — Gemini 4 Argon: exact line 47/89, drug exact 61/89, dose 10/14 right, 3/14 wrong (all 10×, 1 marked unsure), 1 unreadable; AMR drug 54/59, dose 50/59 (4 scoring artefacts) | CL | `models.gemini.realhw_lines`, `models.gemini.realhw_dose_misread_by_factor_10_or_100`, `models.gemini.realhw_dose_misread_marked_uncertain`, `models.gemini.amr_drug_found_fuzzy`, `models.gemini.amr_pages.dose_number_exact_of_all_med_lines`, `models.gemini.amr_dose_misreads_scoring_artefact` |
+| Optional RD3 dual-reader (Florence-2 + Adaption `gemma-4-31b-it`) on 25 `tap_only` notes: held 6 (`B101`, `B115`, `B117`, `B122`, `B128`, `D219`), catching 4/4 wrong doses + `B122` time error | `eval/results/reader_rd3_adaption_v1.json` | `held_by_rd3_count`, `held_by_rd3_case_ids`, `wrong_dose_cases_caught_by_rd3`, `b122_time_error_caught_by_rd3` |
+
 ## Typed-note engine
 
 | Claim | File | Key or test |
